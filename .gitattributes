@@ -1,0 +1,10 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.pdf binary
+*.png binary
+*.jpg binary
+*.docx binary
+# Extracted source text retains PDF layout whitespace.
+*.txt -whitespace
