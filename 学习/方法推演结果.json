@@ -1,0 +1,111 @@
+{
+  "scope": "8个自造小例的性质检查；非原论文复现，不报告竞赛分数",
+  "passed": 8,
+  "results": [
+    {
+      "name": "分层总量守恒",
+      "observed": {
+        "normal": [
+          75.0,
+          25.0
+        ],
+        "zero_history": [
+          50.0,
+          50.0
+        ]
+      },
+      "conclusion": "占比归一化；零历史需平滑或先验回退。"
+    },
+    {
+      "name": "容量时点",
+      "observed": {
+        "snapshots": [
+          6,
+          4
+        ],
+        "capacity": 6,
+        "sum": 10
+      },
+      "conclusion": "逐时点可行，不应把跨月存量相加判断瞬时占用；均值仍不保证峰值。"
+    },
+    {
+      "name": "固定仓租及分配约束",
+      "observed": {
+        "best_fixed_cost": 13,
+        "assignment": [
+          0,
+          1,
+          0
+        ],
+        "loads": [
+          6,
+          3
+        ],
+        "incorrect_per_category_cost": 18
+      },
+      "conclusion": "一品一仓允许同仓多品类；按仓启用收费，不按品类重复收固定租金。"
+    },
+    {
+      "name": "OOF与元模型评估",
+      "observed": {
+        "base_predictions_exclude_own_label": true,
+        "meta_training_overlap_with_evaluation": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "conclusion": "基模型OOF满足来源隔离，元模型在同一批标签上训练和评分仍非独立验证。"
+    },
+    {
+      "name": "保序回归",
+      "observed": {
+        "equal_weights": [
+          1.5,
+          1.5,
+          4.0
+        ],
+        "unequal_weights": [
+          1.75,
+          1.75,
+          4.0
+        ]
+      },
+      "conclusion": "相邻违序块合并为加权均值，保留原横轴对应关系；不是排序。"
+    },
+    {
+      "name": "在线可见性与可服务时间窗",
+      "observed": {
+        "visible_at_3": [
+          "arrived"
+        ],
+        "earliest_feasible_start": 6,
+        "latest_start": 5
+      },
+      "conclusion": "未到达订单不可见；即使当前空闲，行程后超过最晚开始时刻也不能接单。"
+    },
+    {
+      "name": "裁剪样本分组",
+      "observed": {
+        "bad_split_shared_originals": [
+          "image_A"
+        ],
+        "grouped_split_shared_originals": []
+      },
+      "conclusion": "先划分原图组再裁剪，防止共享原图/背景造成验证污染。"
+    },
+    {
+      "name": "周期及轨迹指标",
+      "observed": {
+        "circular_degrees": 2,
+        "equator_1_degree_km": 111.19492664455873,
+        "dtw": 0,
+        "same_time_mae": 0.25
+      },
+      "conclusion": "周期变量需周期距离；DTW为零仍可能有同一时刻位置误差。"
+    }
+  ]
+}
