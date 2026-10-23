@@ -1,7 +1,8 @@
 """A题统一入口：当前实现只读审计，尚未实现评分训练、生成和迁移。
 
-运行：python -X utf8 A题_代码.py audit
-配置：A题_配置.json；输出：结果/A题/00_数据审计。
+既有审计脚本归档，当前规划阶段不继续运行或扩展。
+后续须在仓库专属Conda环境运行；配置：代码/A题/配置/审计配置.json。
+输出：结果/A题/00_数据审计。
 不联网，不改动原始附件，不用空表单或任意缩放伪造标签。
 """
 from __future__ import annotations
@@ -20,7 +21,7 @@ import numpy as np
 import openpyxl
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[3]
 
 
 def sha256(path: Path) -> str:
@@ -256,7 +257,7 @@ def audit(config_path: Path) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["audit"], help="只读检查A题数据与字段映射")
-    parser.add_argument("--config", type=Path, default=ROOT / "A题_配置.json")
+    parser.add_argument("--config", type=Path, default=ROOT / "代码/A题/配置/审计配置.json")
     args = parser.parse_args()
     result = audit(args.config.resolve())
     print(json.dumps({"source_files": len(result["source_sha256"]),

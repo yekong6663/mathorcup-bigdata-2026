@@ -1,0 +1,9 @@
+name: mathorcup2026
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - conda
+# 当前只建立基础环境；分析规划阶段不安装建模/审计依赖，不运行模型。
+# 实际创建统一使用仓库前缀：代码/.conda/envs/mathorcup2026
