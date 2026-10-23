@@ -8,3 +8,9 @@
 *.docx binary
 # Extracted source text retains PDF layout whitespace.
 *.txt -whitespace
+# Experiment manifests hash exact file bytes. Preserve mixed CSV newlines and
+# PowerShell BOM/line endings so checkout does not invalidate recorded hashes.
+代码/A题/** -text
+赛题/A题/附件/** -text
+结果/A题/01_感官评分/** -text
+结果/A题/02_化合物风味分析/** -text
