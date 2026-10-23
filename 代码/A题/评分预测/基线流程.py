@@ -11,6 +11,7 @@ import joblib
 import numpy as np
 import pandas as pd
 from sklearn.cross_decomposition import PLSRegression
+from sklearn.base import BaseEstimator, TransformerMixin
 from sklearn.dummy import DummyRegressor
 from sklearn.feature_selection import VarianceThreshold
 from sklearn.impute import SimpleImputer
@@ -23,11 +24,32 @@ from threadpoolctl import threadpool_limits
 from 数据处理.准备数据 import ROOT, dump_json, git_head, sha256, write_csv
 
 
+class TrainingQuantileClipper(TransformerMixin, BaseEstimator):
+    """逐列分位数仅由当前训练折估计；保留样本，限制模型输入的外推幅度。"""
+    def __init__(self, lower=0.01, upper=0.99):
+        self.lower = lower
+        self.upper = upper
+
+    def fit(self, X, y=None):
+        self.n_features_in_ = np.asarray(X).shape[1]
+        self.lower_bounds_ = np.quantile(X, self.lower, axis=0)
+        self.upper_bounds_ = np.quantile(X, self.upper, axis=0)
+        binary = np.isin(X, [0, 1]).all(axis=0)
+        self.lower_bounds_[binary] = 0
+        self.upper_bounds_[binary] = 1
+        return self
+
+    def transform(self, X):
+        return np.clip(X, self.lower_bounds_, self.upper_bounds_)
+
+
 def candidates(config: dict) -> list[dict]:
     specs = [{"family": "median"}, {"family": "mean"}]
     for indicator in config["missing_indicator_variants"]:
         specs += [{"family": "ridge", "alpha": a, "indicator": indicator} for a in config["ridge_alphas"]]
         specs += [{"family": "pls", "components": c, "indicator": indicator} for c in config["pls_components"]]
+    if config.get("compare_training_quantile_clipping", False):
+        specs += [{**s, "clip_quantiles": [0.01, 0.99]} for s in list(specs) if s["family"] in ("ridge", "pls")]
     return specs
 
 
@@ -36,8 +58,11 @@ def make_model(spec: dict):
         return DummyRegressor(strategy=spec["family"])
     regressor = (Ridge(alpha=spec["alpha"], solver="cholesky") if spec["family"] == "ridge" else
                  PLSRegression(n_components=spec["components"], scale=False, max_iter=1000, tol=1e-7))
-    return Pipeline([
-        ("imputer", SimpleImputer(strategy="median", add_indicator=spec["indicator"], keep_empty_features=True)),
+    # 截断器保留0/1列边界，以免把稀有缺失标记的1截成0。
+    steps = [("imputer", SimpleImputer(strategy="median", add_indicator=spec["indicator"], keep_empty_features=True))]
+    if "clip_quantiles" in spec:
+        steps.append(("clipper", TrainingQuantileClipper(*spec["clip_quantiles"])))
+    return Pipeline(steps + [
         ("constant_filter", VarianceThreshold()),
         ("scaler", StandardScaler()),
         ("regressor", regressor),
@@ -165,6 +190,10 @@ def train(data: dict, config: dict, config_path: Path, output: Path) -> dict:
                                                   "kept_features": int(chosen.named_steps["constant_filter"].get_support().sum()),
                                                   "scaler_mean": chosen.named_steps["scaler"].mean_.tolist(),
                                                   "scaler_scale": chosen.named_steps["scaler"].scale_.tolist()})
+                    if "clipper" in chosen.named_steps:
+                        clipper = chosen.named_steps["clipper"]
+                        preprocessing_records[-1].update({"clip_lower": clipper.lower_bounds_.tolist(),
+                                                          "clip_upper": clipper.upper_bounds_.tolist()})
                 for rate in config["mask_rates"]:
                     for mask_repeat in range(1, config["mask_repeats"] + 1):
                         mask_seed = config["stress_seed"] + repeat * 10000 + fold * 100 + mask_repeat

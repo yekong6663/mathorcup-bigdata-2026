@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checked_at": "2026-10-24",
+  "source_hashes_unchanged": true,
+  "manifest_artifact_hashes_match": true,
+  "outer_inner_isolation": true,
+  "oof_rows_with_truth": 25000,
+  "metric_recalculation_max_abs_difference": 0.0,
+  "saved_model_roundtrip_matches": true,
+  "unverified_raw_scores_are_missing": true,
+  "checker_sha256": "1d909df13cdbaf510b15907646b593729eaaec56f5d871d6ad550f8a82b8dde7",
+  "note": "产物一致性检查，不是额外独立泛化样本"
+}

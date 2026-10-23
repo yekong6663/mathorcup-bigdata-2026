@@ -1,0 +1,12 @@
+{
+  "source_url": "https://zenodo.org/records/10653704/files/Supplemental%20Files%20and%20Figure%20source%20files.xlsx?download=1",
+  "record": "https://zenodo.org/records/10653704",
+  "article": "https://doi.org/10.1038/s41467-024-46346-0",
+  "published_year": 2024,
+  "downloaded_at": "2026-10-24",
+  "bytes": 5261473,
+  "md5": "52645e38d90aafda272532e19e2fea1c",
+  "sha256": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474",
+  "purpose": "仅核查原始感官评分及标准化元数据，不使用作者模型代码",
+  "rights": "原始数据权利归原作者；来源许可以Zenodo记录为准；不另加开源许可"
+}

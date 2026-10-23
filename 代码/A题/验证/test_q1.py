@@ -8,7 +8,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from 数据处理.准备数据 import align_samples
-from 评分预测.基线流程 import long_predictions, make_model, mask_observed, split_indices, tune
+from 评分预测.基线流程 import TrainingQuantileClipper, long_predictions, make_model, mask_observed, split_indices, tune
 
 
 class Q1InvariantTests(unittest.TestCase):
@@ -63,6 +63,16 @@ class Q1InvariantTests(unittest.TestCase):
         self.assertTrue(frame.prediction_0_6.isna().all())
         self.assertEqual(len(frame), 3)
         self.assertTrue(frame.loc[frame.scale_status.eq("no_supervision"), "prediction_z"].isna().all())
+
+    def test_quantile_clipping_is_train_only_and_keeps_binary_flags(self):
+        X = np.column_stack([np.arange(200, dtype=float), np.zeros(200)])
+        X[0, 1] = 1
+        clipper = TrainingQuantileClipper().fit(X)
+        upper = clipper.upper_bounds_.copy()
+        result = clipper.transform(np.array([[1e9, 1.]]))
+        self.assertAlmostEqual(result[0, 0], 197.01)
+        self.assertEqual(result[0, 1], 1)
+        np.testing.assert_equal(clipper.upper_bounds_, upper)
 
     def test_inner_selection_can_learn_a_known_linear_signal(self):
         rng = np.random.default_rng(123)
