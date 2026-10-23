@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-10-23T19:09:19.443811+08:00",
+  "original_files_unchanged": 22,
+  "official_format_hash_matches": 3,
+  "zip_crc_passed": 7,
+  "rar_full_stream_read_passed": 1,
+  "markdown_local_links_exist": true,
+  "new_scripts_parse": 3,
+  "new_charter_file": {
+    "name": "官方报名通知_当前章程页附件.pdf",
+    "mtime_local": "2026-10-23 19:08:23",
+    "sha256": "a45b950e7284ede52ea3dd1ceb11da83982fa34eebbd23147fc69676eec3a9f0"
+  },
+  "limits": [
+    "题包网盘远程版本未比对",
+    "登录后提交界面未核验",
+    "NetCDF未做变量级解析",
+    "官方文本差异待澄清"
+  ]
+}
