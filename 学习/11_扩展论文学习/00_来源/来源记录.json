@@ -1,0 +1,39 @@
+[
+  {
+    "id": "bigdata2020A",
+    "competition": "大数据竞赛",
+    "year": 2020,
+    "track": "A",
+    "page": "https://mathorcup.org/detail/2394",
+    "url": "https://files.mathorcup.org/uploads/files/20221124/1669255340770816.rar",
+    "file": "00_来源/bigdata2020A.rar",
+    "bytes": 13469175,
+    "sha256": "beacae20739d3968c22f3fece9932c1f03d096795456024b9e3431b6fb36655c",
+    "accessed": "2026-10-23",
+    "rights": "官方仅供赛题学习参考，禁止抄袭；论文权利归原权利人，不新增开源许可。"
+  },
+  {
+    "id": "bigdata2020B",
+    "competition": "大数据竞赛",
+    "year": 2020,
+    "track": "B",
+    "page": "https://mathorcup.org/detail/2394",
+    "url": "https://files.mathorcup.org/uploads/files/20221124/1669255342510947.rar",
+    "file": "00_来源/bigdata2020B.rar",
+    "bytes": 9810391,
+    "sha256": "30d6a5feaa85d1b7b89f3aeb7585651a0d7547b315de7d53d94b3486a946479f",
+    "accessed": "2026-10-23",
+    "rights": "官方仅供赛题学习参考，禁止抄袭；论文权利归原权利人，不新增开源许可。"
+  },
+  {
+    "id": "regular",
+    "competition": "普通MathorCup",
+    "page": "https://m.saikr.com/contest/notice_detail/39400",
+    "url": "https://publicqn.saikr.com/2026/02/09/contest/a2314c164af9390e586c10b7b2e074051770637499572.rar",
+    "file": "00_来源/regular.rar",
+    "bytes": 124521368,
+    "sha256": "37a1b57cb9e8319143d51345cb8ea12f5115c769ca23744d21907edadd6fb776",
+    "accessed": "2026-10-23",
+    "rights": "官方仅供赛题学习参考，禁止抄袭；论文权利归原权利人，不新增开源许可。"
+  }
+]
