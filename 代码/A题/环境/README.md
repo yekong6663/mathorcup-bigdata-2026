@@ -1,0 +1,44 @@
+# 本仓库专属Conda环境
+
+本目录只管理环境，不包含正式建模实现。当前阶段仅分析与规划；环境准备不代表开始运行模型。
+
+**已创建并核验**：Python 3.12.15、Conda 26.9.4。以隔离模式检查了解释器前缀与搜索路径，用户级site-packages关闭；未安装建模依赖、未运行模型。详见[环境核验记录](环境核验记录.json)。
+
+| 项目 | 统一位置 |
+|---|---|
+| 项目环境 | 仓库根目录下`代码/.conda/envs/mathorcup2026/` |
+| 包下载缓存 | `代码/.conda/pkgs/` |
+| 引导工具与下载包 | `代码/.conda/bootstrap/`、`代码/.conda/downloads/` |
+| 临时文件与其他缓存 | `代码/.conda/tmp/`、`代码/.conda/cache/` |
+| 环境声明 | 本目录`environment.yml` |
+| Windows精确包清单 | 本目录`explicit-win-64.txt`，含公开下载URL与SHA-256 |
+| 历史审计依赖 | 本目录`历史审计依赖.txt`，仅记录旧运行环境，当前不自动安装 |
+
+`代码/.conda/`整体由Git忽略。环境的实际创建与核验结果以本目录核验记录为准，单有YAML文件不等于创建成功。
+
+环境使用Conda管理，初始需求为Python 3.12及Conda自身；不在分析规划阶段预装机器学习、深度学习或GIS工具。使用独立前缀，不向系统Python或共享base安装项目依赖。
+
+机器未找到可用的既有Conda安装，因此使用[Conda官方独立引导工具](https://github.com/conda/conda-standalone)创建前缀环境，再使用该环境内的常规Conda管理器。引导包来自conda-forge，并与发布元数据的SHA-256核对；此工具只是建立环境的基础设施，与本届解题资料无关。
+
+后续使用时，从仓库根目录明确设置当前进程的环境与缓存路径：
+
+```powershell
+$projectRoot = (Get-Location).Path
+$projectRuntime = Join-Path $projectRoot '代码\.conda'
+$projectEnv = Join-Path $projectRuntime 'envs\mathorcup2026'
+$env:CONDA_PKGS_DIRS = Join-Path $projectRuntime 'pkgs'
+$env:CONDA_ENVS_PATH = Join-Path $projectRuntime 'envs'
+$env:CONDA_REGISTER_ENVS = 'false'
+$env:TEMP = Join-Path $projectRuntime 'tmp'
+$env:TMP = $env:TEMP
+$env:XDG_CACHE_HOME = Join-Path $projectRuntime 'cache'
+$env:PIP_CACHE_DIR = Join-Path $projectRuntime 'cache\pip'
+$env:PYTHONNOUSERSITE = '1'
+
+# 仅检查解释器；当前不执行建模脚本。
+& (Join-Path $projectEnv 'python.exe') -s --version
+```
+
+以上变量只影响当前PowerShell进程；不改用户/系统PATH，不运行`conda init`，不修改全局Shell配置。后续依赖管理通过环境内Python的`-m conda`或Conda入口，并始终指定本仓库前缀；不要执行没有明确目标的全局`pip install`。
+
+跨机器复建使用`environment.yml`重新求解，精确复建则使用成功创建后导出的显式包清单。路径可因仓库位置改变，仓库内集中管理的约定不变。Conda的前缀环境用法参考[官方create文档](https://docs.conda.io/projects/conda/en/stable/commands/create.html)。
