@@ -1,0 +1,107 @@
+{
+  "性质": "自构造反例与小规模穷举；非原论文真实数据复现",
+  "分布不能证明个体预测": {
+    "观测": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "预测": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "边际分布相同": true,
+    "MAE": 2.0
+  },
+  "整体准确率不能证明少数类召回": {
+    "TN": 90,
+    "FP": 0,
+    "FN": 10,
+    "TP": 0,
+    "accuracy": 0.9,
+    "positive_recall": 0.0,
+    "positive_F1": 0.0,
+    "macro_F1": 0.47368421052631576
+  },
+  "可行性不能证明全局最优": {
+    "候选方案": [
+      {
+        "assignment": [
+          0,
+          0
+        ],
+        "loads": [
+          4,
+          0
+        ],
+        "feasible": true,
+        "cost": 7
+      },
+      {
+        "assignment": [
+          0,
+          1
+        ],
+        "loads": [
+          2,
+          2
+        ],
+        "feasible": true,
+        "cost": 12
+      },
+      {
+        "assignment": [
+          1,
+          0
+        ],
+        "loads": [
+          2,
+          2
+        ],
+        "feasible": true,
+        "cost": 12
+      },
+      {
+        "assignment": [
+          1,
+          1
+        ],
+        "loads": [
+          0,
+          4
+        ],
+        "feasible": true,
+        "cost": 5
+      }
+    ],
+    "贪心方案": {
+      "assignment": [
+        0,
+        0
+      ],
+      "loads": [
+        4,
+        0
+      ],
+      "feasible": true,
+      "cost": 7
+    },
+    "穷举最优": {
+      "assignment": [
+        1,
+        1
+      ],
+      "loads": [
+        0,
+        4
+      ],
+      "feasible": true,
+      "cost": 5
+    },
+    "相对最优值差距": 0.4
+  },
+  "检查通过": true
+}
