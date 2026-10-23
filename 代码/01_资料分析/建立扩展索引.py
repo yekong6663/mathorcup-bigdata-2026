@@ -54,6 +54,15 @@ for year in range(2021,2026):
 lines+=['','## 可恢复的资料处理','',
     '运行命令：`python 代码/01_资料分析/扩充论文资料.py download`、`inventory`、`extract`，再运行`python 代码/01_资料分析/建立扩展索引.py`。提取只读取PDF成员到固定目标，拒绝路径穿越，不执行压缩包内程序。','',
     f"本次论文总页数：{sum(p['pages'] for p in papers)}页；页数是文件物理页，不等于已读页数。各PDF哈希与压缩包原始成员对应关系见[论文索引](论文索引.json)，下载地址和包哈希见[来源记录](00_来源/来源记录.json)。",'']
+if (OUT/'03_重点选读').exists():
+    lines+=['## 重点选读与方法掌握','',
+        '本轮12篇完成关键章节核读，并以12组自造小例检验对应公式/失败条件，未进行原论文真实数据完整复现。其余47篇仍是编目状态。','',
+        '[跨赛事迁移规则](04_跨赛事迁移与执行规则.md) · [推演结果](方法推演结果.json) · [核读页码与片段](关键页核读记录.json) · [校验报告](资料与学习校验报告.json)','',
+        '| 论文 | 重点学习 | 核读物理页 |','|---|---|---|']
+    for p in papers:
+        if p.get('note'):
+            lines.append(f"| {p['id']} | [{p['category']}]({p['note']}) | {','.join(map(str,p['read_pages']))} |")
+    lines+=['','再次验证：先运行`python 代码/07_验证与可视化/普通赛方法推演.py`，再运行`python 代码/01_资料分析/核对扩展学习.py`；目录索引用`建立扩展索引.py`更新。','']
 (OUT/'README.md').write_text('\n'.join(lines),encoding='utf-8')
 print(json.dumps({'新增':len(papers),'按年份':dict(sorted(Counter(p['year'] for p in papers).items())),
     '按赛事':dict(Counter(p['competition'] for p in papers))},ensure_ascii=False))

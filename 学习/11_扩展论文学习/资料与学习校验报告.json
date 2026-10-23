@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-23",
+  "passed": true,
+  "new_papers": 59,
+  "new_hashes_checked": 59,
+  "total_papers": 99,
+  "distinct_hashes": 99,
+  "new_papers_by_competition": {
+    "大数据竞赛": 9,
+    "普通MathorCup": 50
+  },
+  "focused_notes": 12,
+  "formula_probes": 12,
+  "focused_papers_with_full_real_data_reproduction": 0,
+  "text_mapping_issue_papers": [
+    "MC2025-A-01"
+  ],
+  "scope": "12篇关键页核读及自造性质推演；其他47篇完成题名/题型编目，不能标记为深读。"
+}
