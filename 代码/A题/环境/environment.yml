@@ -13,5 +13,7 @@ dependencies:
   - matplotlib-base
   - joblib
   - threadpoolctl
+  - networkx
+  - pypdf
   - libblas=*=*openblas
 # 使用仓库前缀代码/.conda/envs/mathorcup2026；精确版本见explicit-win-64.txt

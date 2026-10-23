@@ -20,11 +20,12 @@ from 评分预测.基线流程 import predict, train
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["prepare", "train", "predict"])
-    parser.add_argument("--config", type=Path, default=ROOT / "代码/A题/配置/第一问配置.json")
+    parser.add_argument("--config", type=Path)
     parser.add_argument("--input", type=Path)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
-    config_path = args.config.resolve()
+    default_name = "第一问稳健配置.json" if args.command == "predict" else "第一问配置.json"
+    config_path = (args.config or ROOT / "代码/A题/配置" / default_name).resolve()
     config = json.loads(config_path.read_text(encoding="utf-8-sig"))
     output = ROOT / config["output_dir"]
     if args.command == "predict":

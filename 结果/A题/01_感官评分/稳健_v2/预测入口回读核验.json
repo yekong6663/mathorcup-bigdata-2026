@@ -1,0 +1,7 @@
+{
+  "model_sha256": "eff71b280ef175aeda71bd4a64b42e8436f098809122ecc58272ee2d50d64857",
+  "input_sha256": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+  "absent_columns_treated_as_missing": [],
+  "scale": "provided_standardized_Z",
+  "warning": "范围提示并非经校准的置信概率；新输入若为训练样本，预测仍是拟合值"
+}

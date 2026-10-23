@@ -1,0 +1,121 @@
+{
+  "status": "completed",
+  "started_at": "2026-10-24T00:31:37.590934+08:00",
+  "protocol": {
+    "protocol_version": "q1-robust-v2",
+    "data_dir": "赛题/A题/附件",
+    "output_dir": "结果/A题/01_感官评分/稳健_v2",
+    "sample_key": "beer",
+    "identifier_columns": [
+      "beer",
+      "beer_id",
+      "tasting_category_fine"
+    ],
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "outer_seeds": [
+      20261024,
+      20261025
+    ],
+    "final_inner_seed": 20261026,
+    "primary_scope": "A_F_prefix_30",
+    "selection_metric": "macro_MAE_in_provided_standardized_scale",
+    "ridge_alphas": [
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "pls_components": [
+      2,
+      5,
+      10,
+      15,
+      20
+    ],
+    "missing_indicator_variants": [
+      false,
+      true
+    ],
+    "mask_rates": [
+      0.1,
+      0.2
+    ],
+    "mask_repeats": 3,
+    "stress_seed": 20261100,
+    "tree_model": "not_in_initial_baseline",
+    "score_0_6_policy": "leave_missing_unless_raw_scale_is_verified",
+    "input_policy": "1.csv_measurements_only_no_style_no_external_scores",
+    "notes": "基线_v1发现极端输入导致外推；新增训练折内1%/99%分位截断候选，其他预算与主指标保持一致。已查看v1外层结果，因此v2为探索性内部交叉验证，不是新独立数据确认。",
+    "compare_training_quantile_clipping": true
+  },
+  "git_head_at_run": "7a8adb66333180b5da68a1fc0c831a0c7c39ec7d",
+  "config_sha256": "8c50a73bd28ccb3ac72efd13399dbed558592c74064b4aa25665acb88d0a1da8",
+  "source_sha256": {
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/3.xlsx": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "赛题/A题/附件/8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "赛题/A题/附件/数据说明.txt": "40813e273e081ae0dc6d6fa76838c5cdbaa721335df3648b4b29d5f76b6378d7",
+    "赛题/A题/2026年MathorCup大数据挑战赛-赛道A初赛.pdf": "494025cf76c5d47af576927fcf6cd3a073d61db5842d56aaf0ad4da5f4660a78"
+  },
+  "code_sha256": {
+    "代码/A题/数据处理/准备数据.py": "78bf064064a86191bafd1ac5f504d60afd645f973502bd93ee28779fe38b7d0b",
+    "代码/A题/数据处理/核查原始来源.py": "6654c4b32f1eee7116b1e3f3b8744d39df3b6af045984457a9c8e0cc63a69e0f",
+    "代码/A题/评分预测/基线流程.py": "ded8de57e7ef9cc64ba05d46816c5bf6935caf8a54e436e84dd7bbc617a1915d"
+  },
+  "python": "3.12.15",
+  "environment_prefix": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "openpyxl": "3.1.5",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "scale": "provided_standardized_Z",
+  "raw_0_6_status": "unresolved",
+  "evaluation_scope": "same_sampled_population_new_beer_not_unseen_style_claim",
+  "caveat": "附件自身的预处理基于何种样本及原始参数不完整；交叉验证仅保证本队拟合步骤的隔离",
+  "elapsed_seconds": 23.536,
+  "finished_at": "2026-10-24T00:32:01.125844+08:00",
+  "final_model_spec": {
+    "family": "ridge",
+    "alpha": 1000.0,
+    "indicator": true,
+    "clip_quantiles": [
+      0.01,
+      0.99
+    ]
+  },
+  "oof_rows_with_truth": 25000,
+  "improved_targets_vs_median": 38,
+  "primary_improved_targets_vs_median": 24,
+  "source_unchanged": true,
+  "artifact_sha256": {
+    "全量拟合评分长表.csv": "3dcbf34cf3ed6ecee0d7cb87db7537595ff1b5b68779f589d84b3f72f4d38e23",
+    "全量训练内层划分.csv": "fc4141fb02274c13d03d6a7ad9007a6d6fba052c117238739509dbcb58ad65a2",
+    "全量训练内层选择.csv": "dd90c4b8c2b4d75df4d2bd0a27a4f4b4c5bcb9fcd9042884a0e6886e1c964e0e",
+    "内层候选误差.csv": "8f35ed8688f44ea0a97a6d3e4e5b2703be604348d8efa1631b733c4bacbe8fa5",
+    "内层样本划分.csv": "3b995cdce049714543435259cc79ea96161cdac7a43b5b59a3884f24ad8e06fb",
+    "分组误差.csv": "5da6370c305018a1f100e7fa761307322d622463e57ad57910ac41b9b515f64d",
+    "化学字段质量.csv": "33c71d0fa636fdacdf16125098206b8e0b3e08bce9363deebb686e5f7a4bb581",
+    "各模型折外预测宽表.csv": "950e9912ab140828c9fa07fb500a3104d324ba6cd2545c5f16f04d85d66f76e7",
+    "外层样本划分.csv": "6d0bcf37272ebc26c01bf5b2af1c120008fc529c37083ce9f0d5f5ce1ab2d926",
+    "外层训练侧选择.csv": "d3d1f7390b23e9c9e5d165eccf36470c06006ceeb435e2ac3e126fa83ade6b70",
+    "感官预测模型.joblib": "eff71b280ef175aeda71bd4a64b42e8436f098809122ecc58272ee2d50d64857",
+    "折内预处理参数.json": "525eac3d0ca5a063a22133fbfd93ba7a350636169ba837a5aa375db37f0b1f72",
+    "折外预测长表.csv": "855c08a89ee6f7710d106210210616325a54e015e2e92fa234ff4f7d16cdedbf",
+    "数据准备核验.json": "1b2e8942e437ef6ed43dfb40bb45f8e6e70f775204d63d9e7bd29527728443d1",
+    "样本对齐清单.csv": "4b0de089b2a02abf49d288c11403bb11d98806aec9561dc7356b559dd59fea42",
+    "模型汇总.csv": "763502f5b9d125920292cd0cb8f0a0ca6a77ddf8ea9d50414b091293b10dc0f6",
+    "目标与尺度字典.csv": "8df54e0649052fb21502d6f58ea9f3bc2da62da54e0a791614fe9a4c8ca38a70",
+    "缺失压力测试.csv": "faeb05e13b52b5c6fe3d1ceca01c079e0a0ba19131c3a8f943c009c72d22f917",
+    "逐维验证.csv": "4772512926b82a1d4c692aa2b3d7def8bb4a83876ba4441417908c1d2dc9ddc8",
+    "逐轮逐维误差.csv": "b7ae63c1b93a535a9a24da3d109f1aa24df1a387507673fb9cbe785977f08296",
+    "风格样本数.csv": "1374c5d2b97c608001093b966e3e20b9f75a1b5857522fd045820bc7d7914452"
+  }
+}

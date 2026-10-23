@@ -1,0 +1,47 @@
+{
+  "code_sha256": "129395425948cd3bcd10ab1a17d346e902b8ee80e9af66672ae3201fd4d04d54",
+  "source_run": "实验运行记录.json",
+  "artifacts": {
+    "图表/代表维度折外预测.pdf": "49ded77c6ad08ca35a7b065677d525b407526f7247f9dda2dc266ede396c0301",
+    "图表/代表维度折外预测.png": "3f1abbd4c43fe739c0be240226e00d24ae8b522b501f86d9b8f7366b5b4e60a2",
+    "图表/代表维度折外预测.svg": "5e323f307183d0c73b49a1358edfe8e45bce9f372df42228718ea7f8fd3e2e40",
+    "图表/逐维改善与失败.pdf": "b4cf5399d1335035ea27dddde1e1852d93ae043ee08c815e4cf4ad0324dced89",
+    "图表/逐维改善与失败.png": "0306f0b30174a356c0c58af19fa7974155783cbfb32d00678e31b6b3b4a915cb",
+    "图表/逐维改善与失败.svg": "3cf0aacb457eed6d149d428711d3d73bde53415eeda414e82caf06ea0a9e60d2",
+    "图表/阶段比较与缺失压力.pdf": "84befa8fcaec7d62f4b4bbd5580a3e15659dcba4c203166d77d50ec09f385164",
+    "图表/阶段比较与缺失压力.png": "fe11f39842f403567e5fb00057019dda6f627c69bd394a90ef53e8bd6f2c7968",
+    "图表/阶段比较与缺失压力.svg": "6ac954d4e2734ba461456807c127954f08a30d134b22acafadfb44e6c2e404b7"
+  },
+  "metric_scope_records": [
+    {
+      "scope": "明确A/F前缀30维（选模范围）",
+      "n_targets": 30,
+      "median_mae": 0.3985532043264,
+      "selected_mae": 0.3641027790234307,
+      "selected_rmse": 0.4886468405280506,
+      "selected_r2": 0.17749892413883409,
+      "relative_mae_reduction": 0.08643871114069812,
+      "improved_targets": 24
+    },
+    {
+      "scope": "Aroma与Taste共45维（补充任务覆盖评价）",
+      "n_targets": 45,
+      "median_mae": 0.38174331759777763,
+      "selected_mae": 0.3529060661102391,
+      "selected_rmse": 0.49079448584245633,
+      "selected_r2": 0.19579313800027995,
+      "relative_mae_reduction": 0.0755409463851382,
+      "improved_targets": 33
+    },
+    {
+      "scope": "全部50维（含Palate与Overall）",
+      "n_targets": 50,
+      "median_mae": 0.39226115918288,
+      "selected_mae": 0.3537232968354808,
+      "selected_rmse": 0.48708959010179015,
+      "selected_r2": 0.2183074912063774,
+      "relative_mae_reduction": 0.0982454200351559,
+      "improved_targets": 38
+    }
+  ]
+}

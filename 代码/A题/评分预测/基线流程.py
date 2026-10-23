@@ -293,6 +293,8 @@ def train(data: dict, config: dict, config_path: Path, output: Path) -> dict:
 
 def predict(model_path: Path, input_path: Path, output_path: Path):
     """仅加载本仓库自产模型；未知来源的joblib文件不得反序列化。"""
+    if output_path.resolve() == input_path.resolve() or output_path.exists():
+        raise ValueError("预测输出必须是新文件，不能覆盖输入或既有实验结果")
     model = joblib.load(model_path)
     frame = pd.read_csv(input_path, dtype={"beer": str})
     if "beer" not in frame or frame.beer.isna().any() or not frame.beer.is_unique:
@@ -304,6 +306,14 @@ def predict(model_path: Path, input_path: Path, output_path: Path):
     with threadpool_limits(limits=1):
         result = np.asarray(model["pipeline"].predict(X)).reshape(len(X), len(model["targets"]))
     long = long_predictions(frame.beer.to_numpy(), model["targets"], result, "new_input_prediction", model["protocol"])
+    training = pd.read_csv(ROOT / "赛题/A题/附件/1.csv", dtype={"beer": str}).set_index("beer")
+    training_kind = {}
+    for i, beer in enumerate(frame.beer):
+        if beer in training.index:
+            original = training.loc[beer, model["features"]].to_numpy(dtype=float)
+            training_kind[beer] = "training_sample_fitted" if np.array_equal(X[i], original, equal_nan=True) else "modified_known_sample_prediction"
+    observed_mask = long.prediction_kind.eq("new_input_prediction") & long.beer.isin(training_kind)
+    long.loc[observed_mask, "prediction_kind"] = long.loc[observed_mask, "beer"].map(training_kind)
     extra = pd.DataFrame({"beer": frame.beer, "missing_features": np.isnan(X).sum(axis=1),
                           "outside_training_range_features": ((X < model["training_min"]) | (X > model["training_max"])).sum(axis=1)})
     extra["support_warning"] = np.where(extra.missing_features.gt(0.2 * X.shape[1]), "high_missingness_use_with_caution", "")
