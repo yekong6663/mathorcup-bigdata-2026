@@ -1,0 +1,26 @@
+{
+  "project": "2026 MathorCup A题",
+  "phase": "规划与只读审计",
+  "data_dir": "赛题/A题/附件",
+  "problem_pdf": "赛题/A题/2026年MathorCup大数据挑战赛-赛道A初赛.pdf",
+  "output_dir": "结果/A题/00_数据审计",
+  "seed": 20261023,
+  "sample_key": "beer",
+  "identifier_columns": ["beer", "beer_id", "tasting_category_fine"],
+  "target_aliases": {
+    "A_ester_fruity": "A_esters_fruity",
+    "F_ester_fruity": "F_esters_fruity",
+    "4vg": "X4vg"
+  },
+  "target_scope_status": "50个汇总字段逐项保留；表单乙醛两项无对应监督列；最终范围待口径核实",
+  "ordinal_calibration_status": "未核实，不生成伪原始0–6标签",
+  "threshold_status": "需逐变量核实单位、转换与阈值来源",
+  "planned_validation": {
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "repeats": 2,
+    "bootstrap_screening": 50,
+    "bootstrap_final": 200,
+    "note": "均为计划预算；稀有风格不强行逐类5折分层；实际训练尚未开始"
+  }
+}

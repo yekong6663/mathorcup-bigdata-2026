@@ -1,0 +1,232 @@
+{
+  "created_at": "2026-10-23T20:16:33.746691+08:00",
+  "phase": "数据审计，不是模型训练或原始评分恢复",
+  "git_head_at_run": "c762429cd1b570e39c12f0bdbaf8d023bac78870",
+  "code_sha256": "36f6557c88e7c8e41636b324d46ade86498e23226f5acdacd2537d20af7d7e56",
+  "config_sha256": "3bbb40b0fbe30424f09989aaeb9c32a92fab96cd1c50191d5d23c7f376204e3b",
+  "python": "3.13.14",
+  "packages": {
+    "pandas": "2.3.1",
+    "numpy": "2.3.1",
+    "openpyxl": "3.1.5",
+    "scipy": "1.16.0"
+  },
+  "source_sha256": {
+    "赛题\\A题\\附件\\1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题\\A题\\附件\\2.csv": "415709ac10f2f730d31f249bd6ac108250bdfbfd62e0055f4d8db9b41ec9cc4c",
+    "赛题\\A题\\附件\\3.xlsx": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+    "赛题\\A题\\附件\\4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "赛题\\A题\\附件\\5.csv": "c512eed108de6f98e0c6ed66497ed2319745d30ca7f6f4acac4f175a4bdcde9a",
+    "赛题\\A题\\附件\\6.csv": "a55004fb0390299a5c8089f0c37d3bfc006e7049963c84d7d9652affabe614ae",
+    "赛题\\A题\\附件\\7.csv": "2083138df46640e20b46f7e76ec32cf9b380fd34e019269afd819edeb546ff5e",
+    "赛题\\A题\\附件\\8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "赛题\\A题\\附件\\数据说明.txt": "40813e273e081ae0dc6d6fa76838c5cdbaa721335df3648b4b29d5f76b6378d7",
+    "赛题\\A题\\2026年MathorCup大数据挑战赛-赛道A初赛.pdf": "494025cf76c5d47af576927fcf6cd3a073d61db5842d56aaf0ad4da5f4660a78"
+  },
+  "sources_unchanged": true,
+  "sample_tables": {
+    "1": {
+      "shape": [
+        250,
+        234
+      ],
+      "measurement_count": 231,
+      "missing_cells": 73,
+      "beer_unique": 250,
+      "beer_id_unique": 250,
+      "constant_columns": [],
+      "all_missing_columns": []
+    },
+    "4": {
+      "shape": [
+        250,
+        53
+      ],
+      "measurement_count": 50,
+      "missing_cells": 0,
+      "beer_unique": 250,
+      "beer_id_unique": 96,
+      "constant_columns": [],
+      "all_missing_columns": []
+    },
+    "7": {
+      "shape": [
+        250,
+        189
+      ],
+      "measurement_count": 186,
+      "missing_cells": 750,
+      "beer_unique": 250,
+      "beer_id_unique": 96,
+      "constant_columns": [
+        "palate_acetaldehyde",
+        "palate_acetate",
+        "palate_dentist"
+      ],
+      "all_missing_columns": [
+        "palate_acetaldehyde",
+        "palate_acetate",
+        "palate_dentist"
+      ]
+    }
+  },
+  "joins_on_beer": {
+    "4": {
+      "one_to_one_rows": 250,
+      "style_matches": true,
+      "beer_id_string_matches": 37
+    },
+    "7": {
+      "one_to_one_rows": 250,
+      "style_matches": true,
+      "beer_id_string_matches": 37
+    }
+  },
+  "style_counts": {
+    "Blond": 31,
+    "Tripel": 28,
+    "Strong ale": 18,
+    "Hoppy": 17,
+    "Stout/Porter": 13,
+    "Brown": 12,
+    "Amber": 12,
+    "Wheat": 12,
+    "Lambic": 11,
+    "Pils/Lager": 11,
+    "Dubbel": 10,
+    "Saison": 10,
+    "Kriek": 10,
+    "Christmas": 9,
+    "Low/No alcohol": 8,
+    "Fruitbeer": 8,
+    "West Flanders ale": 7,
+    "Brett/cofermented": 6,
+    "Flanders old brown": 5,
+    "Scotch": 5,
+    "Brut": 4,
+    "Faro": 3
+  },
+  "form": {
+    "sheet_names": [
+      "beer_1",
+      "beer_2",
+      "beer_3",
+      "beer_4",
+      "beer_5",
+      "beer_6",
+      "beer_7",
+      "beer_8",
+      "beer_9",
+      "beer_10",
+      "beer_11",
+      "beer_12",
+      "summary"
+    ],
+    "summary_target_count": 50,
+    "prefixed_A_F_target_count": 30,
+    "metadata_categories": {
+      "Taste": 30,
+      "Aroma": 15,
+      "Palate": 4,
+      "Overall": 1
+    },
+    "formula_referenced_input_cells": 2448,
+    "nonblank_formula_referenced_inputs": [],
+    "numeric_cached_summary_cells": 612,
+    "numeric_cached_summary_all_zero": true,
+    "unmapped_form_dimensions": [
+      {
+        "label": "Aroma Acetaldehyde",
+        "label_cell": "beer_1!B44",
+        "score_cell": "beer_1!Q45"
+      },
+      {
+        "label": "Flavour Acetaldehyde",
+        "label_cell": "beer_1!R44",
+        "score_cell": "beer_1!AG45"
+      }
+    ],
+    "warning": "输入格为空，缓存零不构成真实0分；未把模板Beer#连接为实测标签。"
+  },
+  "matrices": {
+    "2": {
+      "shape": [
+        231,
+        231
+      ],
+      "missing_cells": 0,
+      "row_column_labels_match": true,
+      "max_asymmetry": 0.0
+    },
+    "5": {
+      "shape": [
+        50,
+        50
+      ],
+      "missing_cells": 0,
+      "row_column_labels_match": true,
+      "max_asymmetry": 0.0
+    },
+    "6": {
+      "shape": [
+        44,
+        50
+      ],
+      "missing_cells": 0,
+      "row_column_labels_match": false,
+      "max_asymmetry": null
+    }
+  },
+  "correlation_diagnostics_full_sample": {
+    "pearson": {
+      "compared_pairs": 22366,
+      "mean_absolute_difference": 0.08825764691472669,
+      "max_absolute_difference": 1.1234263749065518
+    },
+    "spearman": {
+      "compared_pairs": 22366,
+      "mean_absolute_difference": 1.6071844927716035e-16,
+      "max_absolute_difference": 6.661338147750939e-16
+    }
+  },
+  "graph_node_mapping": {
+    "matched": 212,
+    "unmatched_or_ambiguous": [
+      "α-phellandrene",
+      "E-β-ocimene",
+      "Trans-dihydro-β-terpineol",
+      "Cis-β-terpineol",
+      "Cis-dihydro-β-terpineol",
+      "β-cyclohomocitral",
+      "Trans-dihydro-α-terpinyl acetate",
+      "E-β-damascenone",
+      "4,8-α-epoxy-caryophyllane",
+      "E-α-ionone",
+      "β-humulene",
+      "Z-β-farnesene",
+      "E-β-farnesene",
+      "α-terpinyl isobutanoate",
+      "E-β-ionone",
+      "α-calacorene",
+      "α-muurolol",
+      "α-eudesmol",
+      "14-hydroxy-α-humulene"
+    ],
+    "rule": "仅用8.xlsx名称字段的无歧义别名；不依靠列顺序或模糊匹配"
+  },
+  "transform_diagnostic_count": 70,
+  "fixed_transform_positive_pair_matches": 38,
+  "gates": {
+    "sample_join": "passed",
+    "target_mapping": "50字段通过，另有2项乙醛无监督映射；范围待确认",
+    "raw_0_6_calibration": "blocked_pending_evidence",
+    "chemical_units_thresholds": "pending_per_variable_verification",
+    "model_training": "not_started",
+    "conditional_generation": "not_started"
+  },
+  "artifact_sha256": {
+    "目标字段映射.csv": "1ee995c299863235f2919e087a736d1432751a88ec495126918e1718900b315d",
+    "变换候选诊断.csv": "80b9215720e65eb5eaf542a961ff7eef0b92426609a863f11c087691e01d6615",
+    "图节点已核对别名.csv": "203b67300bc4458dac985fc840cab4158ffcea62d057c9e6554b8fe10cef86c0"
+  }
+}
