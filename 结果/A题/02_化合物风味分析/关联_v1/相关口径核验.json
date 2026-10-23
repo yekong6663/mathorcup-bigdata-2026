@@ -1,0 +1,19 @@
+{
+  "matched_nodes": 231,
+  "encoding_repairs": 19,
+  "matrix_checks": {
+    "spearman": {
+      "n_pairs": 26565,
+      "mean_abs_difference": 1.5901103931861018e-16,
+      "max_abs_difference": 6.661338147750939e-16
+    },
+    "pearson": {
+      "n_pairs": 26565,
+      "mean_abs_difference": 0.0876835277015143,
+      "max_abs_difference": 1.123426374906552
+    }
+  },
+  "used_semantics": "Spearman",
+  "conflict": "题面第3页写Pearson，数据说明写Spearman；完整数值核对支持后者",
+  "source_workbook_sha256": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474"
+}

@@ -1,0 +1,112 @@
+﻿group_id,repeat,outer_fold,n_features,features,definition
+r1_f1_g6,1,1,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g14,1,1,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g21,1,1,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g42,1,1,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g92,1,1,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g124,1,1,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g167,1,1,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g173,1,1,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g179,1,1,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g183,1,1,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f1_g201,1,1,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g6,1,2,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g14,1,2,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g21,1,2,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g42,1,2,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g92,1,2,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g124,1,2,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g167,1,2,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g173,1,2,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g179,1,2,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g183,1,2,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f2_g201,1,2,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g6,1,3,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g14,1,3,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g21,1,3,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g32,1,3,2,"[""ethanol..v.v."", ""kcalperc""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g41,1,3,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g91,1,3,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g123,1,3,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g166,1,3,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g172,1,3,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g178,1,3,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g182,1,3,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f3_g200,1,3,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g15,1,4,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g22,1,4,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g33,1,4,2,"[""ethanol..v.v."", ""kcalperc""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g42,1,4,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g92,1,4,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g124,1,4,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g167,1,4,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g173,1,4,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g179,1,4,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g183,1,4,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f4_g201,1,4,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g15,1,5,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g22,1,5,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g33,1,5,2,"[""ethanol..v.v."", ""kcalperc""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g42,1,5,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g92,1,5,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g124,1,5,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g167,1,5,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g173,1,5,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g179,1,5,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g183,1,5,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r1_f5_g201,1,5,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g6,2,1,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g14,2,1,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g21,2,1,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g42,2,1,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g92,2,1,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g124,2,1,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g167,2,1,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g173,2,1,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g179,2,1,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g183,2,1,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f1_g201,2,1,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g6,2,2,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g14,2,2,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g21,2,2,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g32,2,2,2,"[""ethanol..v.v."", ""kcalperc""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g41,2,2,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g91,2,2,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g123,2,2,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g166,2,2,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g172,2,2,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g178,2,2,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g182,2,2,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f2_g200,2,2,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g15,2,3,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g22,2,3,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g33,2,3,2,"[""ethanol..v.v."", ""kcalperc""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g42,2,3,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g92,2,3,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g124,2,3,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g167,2,3,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g173,2,3,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g179,2,3,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g183,2,3,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f3_g201,2,3,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g15,2,4,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g22,2,4,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g33,2,4,2,"[""ethanol..v.v."", ""kcalperc""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g42,2,4,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g92,2,4,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g124,2,4,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g167,2,4,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g173,2,4,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g179,2,4,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g183,2,4,2,"[""alpha.muurolol"", ""tau.muurolol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f4_g201,2,4,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g6,2,5,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g14,2,5,2,"[""isopentyl_acetate"", ""esters_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g21,2,5,2,"[""acetic_acid.g.L."", ""acids_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g42,2,5,2,"[""X2.methyl.1.butanol"", ""isopentyl.formate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g92,2,5,2,"[""linalool"", ""aroma_hops_sum""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g124,2,5,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g167,2,5,2,"[""E.methyl.isoeugenol"", ""butylated.hydroxytoluene""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g173,2,5,2,"[""E.nerolidol"", ""dihydroisocaryophyllene.epoxide""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g179,2,5,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85
+r2_f5_g202,2,5,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",training_fold_Spearman_connected_component_abs_rho_ge_0.85

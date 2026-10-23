@@ -1,0 +1,26 @@
+{
+  "n_nodes": 231,
+  "n_edges": 266,
+  "n_isolates": 101,
+  "n_targets": 50,
+  "n_candidates": 150,
+  "eligible_compounds": 216,
+  "statistical_evidence_counts": {
+    "探索性/低稳定": 83,
+    "有限": 47,
+    "较充分": 20
+  },
+  "chemical_support_counts": {
+    "未获得该目标的直接描述支持": 91,
+    "风味描述词相符（非机理验证）": 26,
+    "风味描述缺口": 14,
+    "综合感官或物性机制待核实": 12,
+    "来源线索相符（非具体风味支持）": 7
+  },
+  "mean_cross_method_jaccard": 0.26799999999999996,
+  "mean_bootstrap_pairwise_jaccard": 0.18824140703517586,
+  "style_sign_reversals": 14,
+  "style_attenuated_candidates": 43,
+  "q1_no_mae_gain_target_count": 12,
+  "missing_flavor_descriptions": 20
+}

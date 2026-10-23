@@ -1,0 +1,8 @@
+{
+  "targets": [
+    "Aroma Acetaldehyde",
+    "Flavour Acetaldehyde"
+  ],
+  "status": "no_supervision_no_top3",
+  "reason": "表单有项目而4.csv无对应感官真值，未伪造候选证据"
+}

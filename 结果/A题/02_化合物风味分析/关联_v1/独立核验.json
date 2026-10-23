@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "source_and_artifact_hashes": true,
+  "top3_unique_eligible": true,
+  "bootstrap_frequency_max_error": 0.0,
+  "bootstrap_jaccard_recomputed": true,
+  "cross_method_jaccard_recomputed": true,
+  "permutation_mean_recomputed": true,
+  "graph_edges_match_source": true,
+  "permutation_groups_use_training_only": true,
+  "q1_prediction_entry_training_samples_labeled_correctly": true,
+  "q1_oof_model_reconstruction": "passed",
+  "checker_sha256": "fd0dca5a494652b0685b311f78d5f9b5490b0ec1b5cca0857641097a8d64b73e",
+  "note": "一致性复算，不是独立样本泛化或因果验证"
+}

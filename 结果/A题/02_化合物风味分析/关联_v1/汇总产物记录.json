@@ -1,0 +1,41 @@
+{
+  "code_sha256": "1ec51f5e7bc93e1e748e52db5195879030dab993b95545fc0407aaf87977d205",
+  "summary": {
+    "n_nodes": 231,
+    "n_edges": 266,
+    "n_isolates": 101,
+    "n_targets": 50,
+    "n_candidates": 150,
+    "eligible_compounds": 216,
+    "statistical_evidence_counts": {
+      "探索性/低稳定": 83,
+      "有限": 47,
+      "较充分": 20
+    },
+    "chemical_support_counts": {
+      "未获得该目标的直接描述支持": 91,
+      "风味描述词相符（非机理验证）": 26,
+      "风味描述缺口": 14,
+      "综合感官或物性机制待核实": 12,
+      "来源线索相符（非具体风味支持）": 7
+    },
+    "mean_cross_method_jaccard": 0.26799999999999996,
+    "mean_bootstrap_pairwise_jaccard": 0.18824140703517586,
+    "style_sign_reversals": 14,
+    "style_attenuated_candidates": 43,
+    "q1_no_mae_gain_target_count": 12,
+    "missing_flavor_descriptions": 20
+  },
+  "figure_titles_embedded": false,
+  "figures": {
+    "图表/化合物相关网络.pdf": "c3959ae96f147d194460a4a06c29585d2497a5fe40f884d5bfb95c64d64a8884",
+    "图表/化合物相关网络.png": "6aac79d8487745e67da0681b30abbb005fe0467c91f948fac1d5c0580028f539",
+    "图表/化合物相关网络.svg": "1db4777542d6d9034aea214a05c96ec8d34e729fba0db6a792053c894134336b",
+    "图表/相关阈值敏感性.pdf": "e5c7a0b16f3b982624e1d039286aa0df8ecca8992c2bd10bd69a6b0dd96d2132",
+    "图表/相关阈值敏感性.png": "a05b80ce29ef061a95969e75678a45c455bf68fe7b9cb9893f5b5d0090f9d1e7",
+    "图表/相关阈值敏感性.svg": "b168764326a4f0997aa9ef6348f95d9277dee5219b452c8e2307df80ede3e5d5",
+    "图表/逐维候选稳定性.pdf": "b8f1c0659f1eab20a707639fc1b0eb3d40ec1cedcc14db9b7297c3bd9bc7e635",
+    "图表/逐维候选稳定性.png": "dee7e7357f7942d4e0d60167eb053527dc693e03b8fdb03f89fa0c270b3104ee",
+    "图表/逐维候选稳定性.svg": "7013867424e650fca3bf3d2f25189eb60f5dca84b227d94f433aac58eb896f0d"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source_sha256": {
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/3.xlsx": "fe4dcabd48431e6d677c095962ea9c447e10e509c4f3f8dd511a48c5541ab587",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "赛题/A题/附件/8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "赛题/A题/附件/数据说明.txt": "40813e273e081ae0dc6d6fa76838c5cdbaa721335df3648b4b29d5f76b6378d7",
+    "赛题/A题/2026年MathorCup大数据挑战赛-赛道A初赛.pdf": "494025cf76c5d47af576927fcf6cd3a073d61db5842d56aaf0ad4da5f4660a78"
+  },
+  "samples": 250,
+  "features": 231,
+  "targets": 50,
+  "primary_targets": 30,
+  "missing_x": 73,
+  "missing_y": 0,
+  "duplicate_profile_extra_rows": 0,
+  "negative_x": 10797,
+  "all_missing_features": [],
+  "constant_features": [],
+  "raw_score_scale": "not_identifiable_from_supplied_attachments",
+  "training_scale": "provided_standardized_Z",
+  "supervision_gaps": 2,
+  "raw_score_0_6_output": "NA_not_fabricated",
+  "source_unchanged": true
+}
