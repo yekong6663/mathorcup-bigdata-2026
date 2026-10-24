@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "target": "学习/A题原始数据核验/2024_原始补充数据.xlsx",
+  "source_url": "https://zenodo.org/records/10653704/files/Supplemental%20Files%20and%20Figure%20source%20files.xlsx?download=1",
+  "bytes": 5261473,
+  "sha256": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474",
+  "existing_file_verified": true,
+  "independent_download_verified": true,
+  "existing_file_overwritten": false,
+  "script_sha256": "8262e742de9f4d2b06222886c0afa252484bcf2251f7b291c615081dd97d3345",
+  "source_record_sha256": "de7ba51c87f9d6ee89070dd310f73169c48268ee44a2bb58f36320d27c85b72d"
+}

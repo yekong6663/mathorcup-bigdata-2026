@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "targets": 50,
+    "candidate_rows": 150,
+    "bootstrap_samples": 1000,
+    "mean_reference_jaccard_1000": 0.2932,
+    "mean_pairwise_jaccard_1000": 0.1907738058058058,
+    "maximum_pairwise_change_vs_200": 0.022227630645721086,
+    "training_group_link_rows": 220,
+    "reference_top3_changed": false
+  },
+  "source_hashes": {
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/运行记录.json": "96dd1cb168c729e093f2824b07b91a3cc699a624a92884dae2f9e2de99308998",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/千次重采样记录.npz": "231abcf89ccdd04b52bb2d54df8775e9eaf5c3080b762e3329cf0ff50510ee03",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/逐维Top3千次复审.csv": "74e2bc7e9bec3287779ab7ce41e2c6705a1ebbd241c902c41209cfc9d780d356",
+    "结果/A题/02_化合物风味分析/关联_v1/逐维集合稳定性.csv": "f2970e9ccaaf79ca03426715ef10b784211f225c053076b141ef30346662b8b1",
+    "结果/A题/02_化合物风味分析/关联_v1/相关组置换诊断.csv": "dd65a222c9f233133c38058b3bb81d081959d78297e5d3f92d812eb84a3aa421",
+    "结果/A题/02_化合物风味分析/关联_v1/训练折置换组定义.csv": "5dd820e6c1148dcf8f7e94e7ff19b506d67722e56d3e66fc1367353b8534cb17"
+  },
+  "code_sha256": "7d12244bd25341bb97267cbfa84c7817ce4f4e6c54a3f4dbae96925a11b5cf4e",
+  "artifacts": {
+    "候选与训练折联合置换对应.csv": "d079db8877bac1dc7d695362d03dd507fbd6a99dd1daabba448a84975d2d1d33",
+    "逐维Top3_当前统一交付.csv": "bb2fd62dec7b31ddea83fe72216449e562d2805e3ecbd14b2cacb31512c41bf6",
+    "逐维集合稳定性_明确次数.csv": "e877555c52dfed7e5a76623e6ec9d14d902fa259d267df0b6028cd8b97b02c00"
+  }
+}

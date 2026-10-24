@@ -1,0 +1,221 @@
+﻿target,feature,rank,repeat,outer_fold,group_id,n_features,members,joint_permutation_mae_increase,meaning
+A_malt_bread,X1.10.di.epi.cubenol,3,1,1,r1_f1_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.005045134597265977,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,1,2,r1_f2_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.00010113370084147144,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,1,3,r1_f3_g178,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.001948291987046802,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,1,4,r1_f4_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0007795609816706461,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,1,5,r1_f5_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0005416069262820456,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,2,1,r2_f1_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0010230741983087376,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,2,2,r2_f2_g178,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.006108121864284122,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,2,3,r2_f3_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.0010507071410490898,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,2,4,r2_f4_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.0023421873490465316,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_malt_bread,X1.10.di.epi.cubenol,3,2,5,r2_f5_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0005350682240709781,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_octanoate,1,1,1,r1_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.01522479120732968,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_octanoate,1,1,2,r1_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.002277052348443287,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_octanoate,1,1,3,r1_f3_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.005555246807516312,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_octanoate,1,2,1,r2_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.009903686174391479,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_octanoate,1,2,2,r2_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.0022984849016117635,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_octanoate,1,2,5,r2_f5_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.004687800662884245,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_decanoate,2,1,1,r1_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.01522479120732968,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_decanoate,2,1,2,r1_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.002277052348443287,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_decanoate,2,1,3,r1_f3_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.005555246807516312,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_decanoate,2,2,1,r2_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.009903686174391479,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_decanoate,2,2,2,r2_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.0022984849016117635,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_hops_noble,ethyl_decanoate,2,2,5,r2_f5_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.004687800662884245,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,1,1,r1_f1_g201,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",-0.0061247731222861205,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,1,2,r1_f2_g201,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",0.005382159028930644,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,1,3,r1_f3_g200,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",0.0021099763385685976,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,1,4,r1_f4_g201,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",0.002874799378480941,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,1,5,r1_f5_g201,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",0.0016362050589596167,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,2,1,r2_f1_g201,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",-0.0006105991076213124,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,2,2,r2_f2_g200,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",0.0006400539126320215,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,2,3,r2_f3_g201,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",0.0013534564035842522,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,2,4,r2_f4_g201,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",0.0006329652952316578,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_isoaa,ethyl.hexadecanoate,2,2,5,r2_f5_g202,2,"[""ethyl.tetradecanoate"", ""ethyl.hexadecanoate""]",0.0021779820779267434,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,1,1,r1_f1_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0003788209091103667,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,1,2,r1_f2_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.006780804564293097,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,1,3,r1_f3_g178,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.004118877688789735,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,1,4,r1_f4_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.003919318758636259,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,1,5,r1_f5_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.008571055164137632,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,2,1,r2_f1_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0009539437224502567,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,2,2,r2_f2_g178,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.008110613727211568,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,2,3,r2_f3_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.004166309678138036,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,2,4,r2_f4_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.00197063275432654,整个训练折相关组的共同贡献，不分摊为某单体贡献
+A_esters_fruity,X1.10.di.epi.cubenol,2,2,5,r2_f5_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.0038690168371812383,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_hops_noble,ethyl_octanoate,3,1,1,r1_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.002547811142275569,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_hops_noble,ethyl_octanoate,3,1,2,r1_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.0031908402116597847,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_hops_noble,ethyl_octanoate,3,1,3,r1_f3_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.0025484851601729752,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_hops_noble,ethyl_octanoate,3,2,1,r2_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",-0.0012484899156736673,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_hops_noble,ethyl_octanoate,3,2,2,r2_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",-0.0018216375527628336,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_hops_noble,ethyl_octanoate,3,2,5,r2_f5_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.004981990339443421,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,1,1,r1_f1_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.020798394499048568,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,1,2,r1_f2_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.009721417062967919,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,1,3,r1_f3_g178,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.001316173058180492,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,1,4,r1_f4_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0018669550268231917,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,1,5,r1_f5_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.014949630056704554,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,2,1,r2_f1_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0031272352049216525,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,2,2,r2_f2_g178,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.007740778238680279,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,2,3,r2_f3_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.005973258826087768,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,2,4,r2_f4_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.004228914489369106,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_all,X1.10.di.epi.cubenol,2,2,5,r2_f5_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.009034266182179429,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,1,1,r1_f1_g14,2,"[""isopentyl_acetate"", ""esters_sum""]",0.008633388631996619,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,1,2,r1_f2_g14,2,"[""isopentyl_acetate"", ""esters_sum""]",0.0011847966162605416,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,1,3,r1_f3_g14,2,"[""isopentyl_acetate"", ""esters_sum""]",0.0014649936009187847,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,1,4,r1_f4_g15,2,"[""isopentyl_acetate"", ""esters_sum""]",0.00428345465543698,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,1,5,r1_f5_g15,2,"[""isopentyl_acetate"", ""esters_sum""]",0.014942518326344977,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,2,1,r2_f1_g14,2,"[""isopentyl_acetate"", ""esters_sum""]",-4.5182742049509894e-05,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,2,2,r2_f2_g14,2,"[""isopentyl_acetate"", ""esters_sum""]",0.006663515838579437,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,2,3,r2_f3_g15,2,"[""isopentyl_acetate"", ""esters_sum""]",0.0020478562208248617,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,2,4,r2_f4_g15,2,"[""isopentyl_acetate"", ""esters_sum""]",0.002039512941527488,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_isoaa,isopentyl_acetate,3,2,5,r2_f5_g14,2,"[""isopentyl_acetate"", ""esters_sum""]",-0.0010853357109406048,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,1,1,r1_f1_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.006156570028837416,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,1,2,r1_f2_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.0035312340343153894,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,1,3,r1_f3_g178,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.0018249069232180836,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,1,4,r1_f4_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.005286381299366183,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,1,5,r1_f5_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.008809862989898254,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,2,1,r2_f1_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",-0.0021435550697034176,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,2,2,r2_f2_g178,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.004257249849626621,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,2,3,r2_f3_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.0019744386003325066,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,2,4,r2_f4_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.0031650815724671767,整个训练折相关组的共同贡献，不分摊为某单体贡献
+F_esters_fruity,X1.10.di.epi.cubenol,1,2,5,r2_f5_g179,2,"[""alloaromadendrene.epoxide"", ""X1.10.di.epi.cubenol""]",0.004602303078074066,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,1,1,r1_f1_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.014032467080558353,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,1,2,r1_f2_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.017155693021919372,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,1,3,r1_f3_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.02422291838206393,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,1,4,r1_f4_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.019599558486544877,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,1,5,r1_f5_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.038290882461950636,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,2,1,r2_f1_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.009663377245817607,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,2,2,r2_f2_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.022169080295789134,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,2,3,r2_f3_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.022946807579023332,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,2,4,r2_f4_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.013109531448521583,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acidity,acetic_acid.g.L.,2,2,5,r2_f5_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.025555636853312337,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_octanoate,1,1,1,r1_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.0005070113564594192,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_octanoate,1,1,2,r1_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.010348001891771453,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_octanoate,1,1,3,r1_f3_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.012470259208103818,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_octanoate,1,2,1,r2_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.01126238457327402,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_octanoate,1,2,2,r2_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.015964066902164897,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_octanoate,1,2,5,r2_f5_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.012370600302246005,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_decanoate,3,1,1,r1_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.0005070113564594192,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_decanoate,3,1,2,r1_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.010348001891771453,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_decanoate,3,1,3,r1_f3_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.012470259208103818,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_decanoate,3,2,1,r2_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.01126238457327402,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_decanoate,3,2,2,r2_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.015964066902164897,整个训练折相关组的共同贡献，不分摊为某单体贡献
+bitternes,ethyl_decanoate,3,2,5,r2_f5_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.012370600302246005,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_decanoate,1,1,1,r1_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",-0.001497773777055489,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_decanoate,1,1,2,r1_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.008820378482970547,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_decanoate,1,1,3,r1_f3_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.009305638479930368,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_decanoate,1,2,1,r2_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",-0.003346523735336215,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_decanoate,1,2,2,r2_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.01660132670436687,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_decanoate,1,2,5,r2_f5_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.008626899876543826,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_octanoate,2,1,1,r1_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",-0.001497773777055489,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_octanoate,2,1,2,r1_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.008820378482970547,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_octanoate,2,1,3,r1_f3_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.009305638479930368,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_octanoate,2,2,1,r2_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",-0.003346523735336215,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_octanoate,2,2,2,r2_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.01660132670436687,整个训练折相关组的共同贡献，不分摊为某单体贡献
+sweetness,ethyl_octanoate,2,2,5,r2_f5_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.008626899876543826,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,1,1,r1_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0010517795401969732,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,1,2,r1_f2_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.005783169376850838,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,1,3,r1_f3_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0008981716024310637,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,1,4,r1_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.004809355776636104,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,1,5,r1_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.007240841483754345,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,2,1,r2_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.008807278380966321,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,2,2,r2_f2_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.004387931991545057,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,2,3,r2_f3_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.004407385960357424,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,2,4,r2_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.001914707700710161,整个训练折相关组的共同贡献，不分摊为某单体贡献
+diacetyl,pentyl.octanoate,3,2,5,r2_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.008629148960757671,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,1,1,r1_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.00034286300536132683,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,1,2,r1_f2_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0008730146034579666,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,1,3,r1_f3_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.001988824062362127,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,1,4,r1_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.0004515953826153329,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,1,5,r1_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.0026249382965975896,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,2,1,r2_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.0044287751913807735,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,2,2,r2_f2_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0013418274784225415,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,2,3,r2_f3_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0017784429759686526,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,2,4,r2_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0023549092496533476,整个训练折相关组的共同贡献，不分摊为某单体贡献
+stale_hops,X2.butyloctanoate,1,2,5,r2_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0033693306532633248,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,1,1,r1_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.00568058264336313,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,1,2,r1_f2_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.00012584279790928132,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,1,3,r1_f3_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.002019167743620531,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,1,4,r1_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.001538919880031231,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,1,5,r1_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.0009233217591979592,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,2,1,r2_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.001395612603128793,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,2,2,r2_f2_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.004397409711177658,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,2,3,r2_f3_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0037345381481764693,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,2,4,r2_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0011410983611419233,整个训练折相关组的共同贡献，不分摊为某单体贡献
+t2n,isopentyl.hexanoate,2,2,5,r2_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-8.458831103532737e-05,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,1,1,r1_f1_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.0027143993991459057,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,1,2,r1_f2_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.005534613742718219,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,1,3,r1_f3_g91,2,"[""linalool"", ""aroma_hops_sum""]",0.00890958974285227,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,1,4,r1_f4_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.006037384294552533,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,1,5,r1_f5_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.020969130642699042,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,2,1,r2_f1_g92,2,"[""linalool"", ""aroma_hops_sum""]",7.299676465331583e-05,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,2,2,r2_f2_g91,2,"[""linalool"", ""aroma_hops_sum""]",0.009421477291784585,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,2,3,r2_f3_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.005434258882124399,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,2,4,r2_f4_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.017192149208385087,整个训练折相关组的共同贡献，不分摊为某单体贡献
+coriander,linalool,1,2,5,r2_f5_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.006140986948663718,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,1,1,r1_f1_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.007266104849424404,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,1,2,r1_f2_g92,2,"[""linalool"", ""aroma_hops_sum""]",-0.0010718715702594194,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,1,3,r1_f3_g91,2,"[""linalool"", ""aroma_hops_sum""]",0.006628120943010685,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,1,4,r1_f4_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.006007932812231398,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,1,5,r1_f5_g92,2,"[""linalool"", ""aroma_hops_sum""]",-0.0016704322143503147,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,2,1,r2_f1_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.0002506184549141588,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,2,2,r2_f2_g91,2,"[""linalool"", ""aroma_hops_sum""]",0.00812282512217849,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,2,3,r2_f3_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.006727710527908737,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,2,4,r2_f4_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.016515636748073943,整个训练折相关组的共同贡献，不分摊为某单体贡献
+clove,linalool,1,2,5,r2_f5_g92,2,"[""linalool"", ""aroma_hops_sum""]",0.0006339117466066136,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,1,1,r1_f1_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.004231085001602431,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,1,2,r1_f2_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",8.506336671563198e-05,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,1,3,r1_f3_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.021875847008176262,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,1,4,r1_f4_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.017275627624558653,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,1,5,r1_f5_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.0011389276119146308,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,2,1,r2_f1_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",-0.005656810083909248,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,2,2,r2_f2_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.007134945915683288,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,2,3,r2_f3_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.017927134474106883,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,2,4,r2_f4_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.011886056827890457,整个训练折相关组的共同贡献，不分摊为某单体贡献
+lactic,acetic_acid.g.L.,2,2,5,r2_f5_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.016191006508556604,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,1,1,r1_f1_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.0007539438695270296,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,1,2,r1_f2_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.0006414160244036182,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,1,3,r1_f3_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.0218970607262449,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,1,4,r1_f4_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.028734729377927325,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,1,5,r1_f5_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.011399995200514735,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,2,1,r2_f1_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",-0.005177690870947038,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,2,2,r2_f2_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.0035580918239007777,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,2,3,r2_f3_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.019006798264132117,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,2,4,r2_f4_g22,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.0032666308389488695,整个训练折相关组的共同贡献，不分摊为某单体贡献
+acetic,acetic_acid.g.L.,2,2,5,r2_f5_g21,2,"[""acetic_acid.g.L."", ""acids_sum""]",0.026601128268050712,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,1,1,r1_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.0003703007506835387,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,1,2,r1_f2_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0013001003452368098,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,1,3,r1_f3_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0007736299374719979,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,1,4,r1_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0003082407971040535,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,1,5,r1_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.0032706452475075197,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,2,1,r2_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.005514566224166839,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,2,2,r2_f2_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0020236840187272676,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,2,3,r2_f3_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0007880713122171868,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,2,4,r2_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0025914547449539583,整个训练折相关组的共同贡献，不分摊为某单体贡献
+barnyard,X2.butyloctanoate,2,2,5,r2_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0017498767534170011,整个训练折相关组的共同贡献，不分摊为某单体贡献
+alcohol,ethanol..v.v.,2,1,3,r1_f3_g32,2,"[""ethanol..v.v."", ""kcalperc""]",0.018003948747131182,整个训练折相关组的共同贡献，不分摊为某单体贡献
+alcohol,ethanol..v.v.,2,1,4,r1_f4_g33,2,"[""ethanol..v.v."", ""kcalperc""]",0.035785729235306526,整个训练折相关组的共同贡献，不分摊为某单体贡献
+alcohol,ethanol..v.v.,2,1,5,r1_f5_g33,2,"[""ethanol..v.v."", ""kcalperc""]",0.014799274099045644,整个训练折相关组的共同贡献，不分摊为某单体贡献
+alcohol,ethanol..v.v.,2,2,2,r2_f2_g32,2,"[""ethanol..v.v."", ""kcalperc""]",0.01753801478776178,整个训练折相关组的共同贡献，不分摊为某单体贡献
+alcohol,ethanol..v.v.,2,2,3,r2_f3_g33,2,"[""ethanol..v.v."", ""kcalperc""]",0.009975182331311505,整个训练折相关组的共同贡献，不分摊为某单体贡献
+alcohol,ethanol..v.v.,2,2,4,r2_f4_g33,2,"[""ethanol..v.v."", ""kcalperc""]",0.019390493521030193,整个训练折相关组的共同贡献，不分摊为某单体贡献
+aftertaste,ethanol..v.v.,3,1,3,r1_f3_g32,2,"[""ethanol..v.v."", ""kcalperc""]",0.0064486191585508505,整个训练折相关组的共同贡献，不分摊为某单体贡献
+aftertaste,ethanol..v.v.,3,1,4,r1_f4_g33,2,"[""ethanol..v.v."", ""kcalperc""]",0.01370987231695513,整个训练折相关组的共同贡献，不分摊为某单体贡献
+aftertaste,ethanol..v.v.,3,1,5,r1_f5_g33,2,"[""ethanol..v.v."", ""kcalperc""]",0.006402019738877917,整个训练折相关组的共同贡献，不分摊为某单体贡献
+aftertaste,ethanol..v.v.,3,2,2,r2_f2_g32,2,"[""ethanol..v.v."", ""kcalperc""]",0.02347054058876984,整个训练折相关组的共同贡献，不分摊为某单体贡献
+aftertaste,ethanol..v.v.,3,2,3,r2_f3_g33,2,"[""ethanol..v.v."", ""kcalperc""]",0.0023714551844275845,整个训练折相关组的共同贡献，不分摊为某单体贡献
+aftertaste,ethanol..v.v.,3,2,4,r2_f4_g33,2,"[""ethanol..v.v."", ""kcalperc""]",0.011045797767319199,整个训练折相关组的共同贡献，不分摊为某单体贡献
+co2,ethyl_octanoate,1,1,1,r1_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.00499764908508693,整个训练折相关组的共同贡献，不分摊为某单体贡献
+co2,ethyl_octanoate,1,1,2,r1_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.0041274384258083606,整个训练折相关组的共同贡献，不分摊为某单体贡献
+co2,ethyl_octanoate,1,1,3,r1_f3_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.006212929386751565,整个训练折相关组的共同贡献，不分摊为某单体贡献
+co2,ethyl_octanoate,1,2,1,r2_f1_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.004041635700009871,整个训练折相关组的共同贡献，不分摊为某单体贡献
+co2,ethyl_octanoate,1,2,2,r2_f2_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",-0.0007776753803738767,整个训练折相关组的共同贡献，不分摊为某单体贡献
+co2,ethyl_octanoate,1,2,5,r2_f5_g6,2,"[""ethyl_decanoate"", ""ethyl_octanoate""]",0.0016685529810534505,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,1,1,r1_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0015341929890305584,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,1,2,r1_f2_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.002152337354571365,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,1,3,r1_f3_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.0007728216004037058,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,1,4,r1_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.008787446886732442,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,1,5,r1_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.001485062359703404,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,2,1,r2_f1_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.004388483632936391,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,2,2,r2_f2_g123,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",-0.005571917574572783,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,2,3,r2_f3_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0045600686266415,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,2,4,r2_f4_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.0018751287983485355,整个训练折相关组的共同贡献，不分摊为某单体贡献
+overall,X2.butyloctanoate,2,2,5,r2_f5_g124,7,"[""isopentyl.hexanoate"", ""X2.butyloctanoate"", ""X2.phenyl.ethyl.butyrate"", ""X.Z..beta.farnesene"", ""pentyl.octanoate"", ""X2.methylbutyl.octanoate"", ""X1.2.dihydro.8.hydroxy..2E..linalool""]",0.004445214236508366,整个训练折相关组的共同贡献，不分摊为某单体贡献

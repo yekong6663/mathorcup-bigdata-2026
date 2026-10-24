@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "jaccard_pairs_per_target": 499500,
+  "targets_checked": 50,
+  "individual_permutation_predictions_checked": 11550,
+  "joint_group_definitions_checked": 111,
+  "missing_stress_records_checked": 120,
+  "candidate_group_links_checked": 220,
+  "max_abs_errors": {
+    "individual_permutation": 1.7700188537084216e-09,
+    "joint_permutation": 4.2191727542273405e-16,
+    "missing_stress": 1.6653345369377348e-16
+  },
+  "source_and_new_artifact_hashes_match": true,
+  "reference_candidates_unchanged": true,
+  "code_sha256": "fc11fb4a420f4b8a5fa1885a72b3fdc0ace28cddfceda1ac7261350edc5da616",
+  "meaning": "复算正确性，不是新增独立数据或因果验证"
+}
