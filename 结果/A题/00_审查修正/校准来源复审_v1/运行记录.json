@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "n_input_fields": 231,
+    "n_calibrated_fields": 70,
+    "field_status_counts": {
+      "not_in_calibrated_sheet": 161,
+      "positive_pairs_all_match_log10": 37,
+      "positive_pair_exceptions_identity": 32,
+      "positive_pairs_all_match_identity": 1
+    },
+    "positive_pair_exceptions": 80,
+    "unspiked_control_base_beers": [
+      "1",
+      "63"
+    ],
+    "complete_raw_0_6_labels_found": false,
+    "zero_or_negative_values_not_inverse_calibrated": true,
+    "source_file_unchanged": true
+  },
+  "source_sha256": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474",
+  "input_sha256": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+  "source_url": "https://zenodo.org/records/10653704",
+  "code_sha256": "f7de59c4708f421144a92fcf70af5af6403f074e72ffd91c0ed54b6eade22b8d",
+  "artifacts": {
+    "恒等与两种对数对照.csv": "54592208755f7aa5a202cb9148cf9e012af8639528b3fb1775b81a1a2082a30e",
+    "正值样本映射例外.csv": "07246a18b5668378210826c08e93f65d3c0ef305f39ff9e7e2c828b83d5409bc",
+    "逐字段变换证据.csv": "5f859f89437d539659c328910e48990170fcde8923f2a718d9f17fdc67789557",
+    "验证实验校准适用性.csv": "8408550cfa21b2644f6cf22aa7426eb94f382ee681d3332345361f4de95119cc"
+  }
+}

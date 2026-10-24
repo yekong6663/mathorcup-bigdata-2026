@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "log10_inverse_fields_checked": 37,
+  "exception_pairs_checked": 80,
+  "source_unchanged": true,
+  "code_sha256": "19797ea6e3608de070b1476e37482bd6b0abf4ce5194027220bbb6b038ba0bd8",
+  "scope": "正值配对逆运算及全部例外集合复核，不证明零值可逆或感官评分可恢复"
+}

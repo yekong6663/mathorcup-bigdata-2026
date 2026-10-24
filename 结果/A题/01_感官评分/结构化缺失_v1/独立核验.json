@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "outer_models_refitted": 10,
+  "scenario_prediction_matrices_checked": 100,
+  "metric_records_checked": 300,
+  "mask_counts_matched": true,
+  "group_and_quantile_training_only": true,
+  "original_missingness_preserved": true,
+  "source_and_artifact_hashes_match": true,
+  "code_sha256": "f611831dc329f3a96e7a6b9bcaf46c180d8bcf306370e1c91c87a0e89dc7f3c9",
+  "interpretation": "合成压力结果的一致性验证，不证明真实检测限或独立泛化"
+}

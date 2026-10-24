@@ -1,0 +1,4 @@
+﻿sheet,rating_rows,date_code_pairs,unique_detail_matches,ambiguous_detail_matches,unmatched_detail_pairs,unspiked_control_codes,spiked_codes,calibration_decision
+Validation Results 1,42,14,14,0,0,7,7,验证实验非250款50维完整原始标签；不能直接拼接训练
+Validation Results 2,26,6,6,0,0,3,3,验证实验非250款50维完整原始标签；不能直接拼接训练
+Validation Results 3,26,8,8,0,0,4,4,验证实验非250款50维完整原始标签；不能直接拼接训练
