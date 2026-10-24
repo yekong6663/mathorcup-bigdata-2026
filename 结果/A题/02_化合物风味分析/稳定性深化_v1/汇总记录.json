@@ -1,0 +1,13 @@
+{
+  "code_sha256": "ed40a11ba8b0ad20f3fc96b083f1dbf23512de8ef241695f8072757fc2414cea",
+  "focus_records": 20,
+  "artifacts": {
+    "图表/单体与相关组稳定性.pdf": "f94dd1f4cbdd8836e9bc4d18ecbefeb23d12cc69ee306b71a70cc1daf8bc4bd5",
+    "图表/单体与相关组稳定性.png": "190edb867d8633aa46269fc25df789e5ae335b33234332e33de478f6e0dc7983",
+    "图表/单体与相关组稳定性.svg": "b531eaac1518093496278eb2faa68c10cb8a3828f35e5fa4c230a11e8c55c286",
+    "图表/重点候选模拟误差.pdf": "743dba9bf4ea266d550f9942f0bcf96a508a442120b69e9f2464cfa96dd46902",
+    "图表/重点候选模拟误差.png": "d09b287fdf8e7843e0903ace3aaeeea6fc74f3ab2c27ff7fed743c12561d4484",
+    "图表/重点候选模拟误差.svg": "08dbfc649df673a6dfa2c0645eaad33b41754d7788c2fde6a679f9d1e07ec19c",
+    "重点20项化学证据复审.csv": "5dd0049aed59b04599924aca27216ff6201605b68403e497884cb56b1f51c621"
+  }
+}

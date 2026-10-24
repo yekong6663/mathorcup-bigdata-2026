@@ -1,0 +1,21 @@
+﻿target,feature,frequency_1000,statistical_evidence_1000,chemical_evidence_type,reasoning,limits,source_url,author_table_row,reported_flavor,unit_in_metadata,negative_input_cells,physical_scale_verified_in_this_review
+A_malt_all,X2.acetylfuran,0.844,较充分,作者描述提供宽泛支持,作者S1包含焦香/烧焦描述，可作为麦芽综合风味的候选解释。,综合麦芽属性不等于单一焦香；缺少本题单体干预、浓度和基质证据。,https://zenodo.org/records/10653704,2.0,"almond, rubber, burnt ",,3,False
+A_esters_all,acetaldehyde,0.846,较充分,跨风味预测代理待解释,作者S1的青苹果/油漆描述不足以直接证明麦芽、酯类综合或酒精感作用；统计关系可作为发酵共变线索。,不把生化通路或同源研究相关性写成单体因果；分别检查各目标的风格敏感性。,https://zenodo.org/records/10653704,4.0,"Green apple, paint ",mg/L,11,False
+F_malt_all,acetaldehyde,0.747,较充分,跨风味预测代理待解释,作者S1的青苹果/油漆描述不足以直接证明麦芽、酯类综合或酒精感作用；统计关系可作为发酵共变线索。,不把生化通路或同源研究相关性写成单体因果；分别检查各目标的风格敏感性。,https://zenodo.org/records/10653704,4.0,"Green apple, paint ",mg/L,11,False
+F_malt_all,X2.acetylfuran,0.611,较充分,作者描述提供宽泛支持,作者S1包含焦香/烧焦描述，可作为麦芽综合风味的候选解释。,综合麦芽属性不等于单一焦香；缺少本题单体干预、浓度和基质证据。,https://zenodo.org/records/10653704,2.0,"almond, rubber, burnt ",,3,False
+F_malt_cara,acetaldehyde,0.686,较充分,跨风味预测代理待解释,作者S1的青苹果/油漆描述不足以直接证明麦芽、酯类综合或酒精感作用；统计关系可作为发酵共变线索。,不把生化通路或同源研究相关性写成单体因果；分别检查各目标的风格敏感性。,https://zenodo.org/records/10653704,4.0,"Green apple, paint ",mg/L,11,False
+F_hops_all,cis.dihydro.beta.terpineol,0.798,较充分,来源线索，具体风味证据缺口,附件提供酒花来源线索，但作者S1缺少可直接支持该候选的具体风味描述。,同属酒花来源不能证明苦味致因，也不能用相近异构体的描述替代。,https://zenodo.org/records/10653704,42.0,,,203,False
+F_esters_all,acetaldehyde,0.927,较充分,跨风味预测代理待解释,作者S1的青苹果/油漆描述不足以直接证明麦芽、酯类综合或酒精感作用；统计关系可作为发酵共变线索。,不把生化通路或同源研究相关性写成单体因果；分别检查各目标的风格敏感性。,https://zenodo.org/records/10653704,4.0,"Green apple, paint ",mg/L,11,False
+acidity,lactic_acid.mg.L.,1.0,较充分,作者描述与酸感相符,作者S1描述为酸性/酸味，适配acidity或lactic目标。,真实酸感还受pH、缓冲与基质影响；原始研究混合加标不足以识别单独乳酸作用。,https://zenodo.org/records/10653704,150.0,"acidic, neutral, pleasant sour",mg/L,0,False
+acidity,acetic_acid.g.L.,0.761,较充分,作者描述与酸感相符,作者S1的醋味描述支持酸感相关解释。,本题变量含负数，未验证逐列逆变换前不得直接按g/L计算阈值比或调配量。,https://zenodo.org/records/10653704,5.0,vinegar ,g/L,243,False
+bitternes,ethyl_octanoate,0.846,较充分,相关组代理与描述冲突,作者S1主要为果香描述；若目标为苦味或CO2感，应优先考虑相关成分组及风格共变，而非直接味觉机理。,联合组入选概率高不能证明单体引起苦味/碳酸感；组大小会影响入选机会。,https://zenodo.org/records/10653704,86.0,"Apple, fruity ",mg/L,231,False
+bitternes,cis.dihydro.beta.terpineol,0.715,较充分,来源线索，具体风味证据缺口,附件提供酒花来源线索，但作者S1缺少可直接支持该候选的具体风味描述。,同属酒花来源不能证明苦味致因，也不能用相近异构体的描述替代。,https://zenodo.org/records/10653704,42.0,,,203,False
+bitternes,ethyl_decanoate,0.726,较充分,相关组代理与描述冲突,作者S1主要为果香描述；若目标为苦味或CO2感，应优先考虑相关成分组及风格共变，而非直接味觉机理。,联合组入选概率高不能证明单体引起苦味/碳酸感；组大小会影响入选机会。,https://zenodo.org/records/10653704,75.0,"caprylic, fruity, apple ",mg/L,250,False
+X4vg,X4VG,1.0,较充分,名称及作者风味描述相符,作者S1记载丁香、烟熏和酚香，与X4vg目标一致。,作者汇总描述不构成本队的浓度响应实验；不能由此替代clove目标的失败解释。,https://zenodo.org/records/10653704,233.0,"clove, smoky, spicy, phenolic, vanilla",mg/L,250,False
+metallic,ethyl_isovalerate,0.618,较充分,负向代理关系，缺乏直接机理,作者S1主要为果香描述，而该候选对metallic的参考系数为负；只能报告条件负关联。,不据负系数宣称该物质能消除金属味。,https://zenodo.org/records/10653704,81.0,"fruity, apple, sweet ",mg/L,250,False
+lactic,lactic_acid.mg.L.,0.996,较充分,作者描述与酸感相符,作者S1描述为酸性/酸味，适配acidity或lactic目标。,真实酸感还受pH、缓冲与基质影响；原始研究混合加标不足以识别单独乳酸作用。,https://zenodo.org/records/10653704,150.0,"acidic, neutral, pleasant sour",mg/L,0,False
+acetic,lactic_acid.mg.L.,0.99,较充分,化学解释存在目标错配,乳酸与酸感有描述联系，但acetic指向乙酸/醋味；本候选更可能反映共同酸化信息，仍是待检验解释。,不能把乳酸第一名解释为它产生乙酸特征；需结合乙酸和风格信息区分。,https://zenodo.org/records/10653704,150.0,"acidic, neutral, pleasant sour",mg/L,0,False
+alcohol,acetaldehyde,0.791,较充分,跨风味预测代理待解释,作者S1的青苹果/油漆描述不足以直接证明麦芽、酯类综合或酒精感作用；统计关系可作为发酵共变线索。,不把生化通路或同源研究相关性写成单体因果；分别检查各目标的风格敏感性。,https://zenodo.org/records/10653704,4.0,"Green apple, paint ",mg/L,11,False
+alcohol,ethanol..v.v.,0.824,较充分,独立啤酒实验提供方向支持,2020年研究对比0%与5%乙醇啤酒，报告酒精温热感等感官差异，可支持酒精感相关解释。,该基质和浓度对比不确定本题系数、不证明其他浓度下线性响应；不能据附件变换值给出添加剂量。,https://pubmed.ncbi.nlm.nih.gov/33257785/,65.0,"warming, strong, alcoholic",v/v,5,False
+body,glycerol,0.732,较充分,同源相关证据，单体机理未确认,原始研究报告甘油与酒体感相关；这是同源数据分析，不能作为独立重复验证。,原作者混合加标涉及多种物质，无法分离甘油效应；其他饮料的黏度结论不能直接移植。,https://pmc.ncbi.nlm.nih.gov/articles/PMC10966102/,111.0,sweet ,g/L,7,False
+co2,ethyl_octanoate,0.702,较充分,相关组代理与描述冲突,作者S1主要为果香描述；若目标为苦味或CO2感，应优先考虑相关成分组及风格共变，而非直接味觉机理。,联合组入选概率高不能证明单体引起苦味/碳酸感；组大小会影响入选机会。,https://zenodo.org/records/10653704,86.0,"Apple, fruity ",mg/L,231,False

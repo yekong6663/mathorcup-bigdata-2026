@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "source_and_artifact_hashes_match": true,
+  "draw_sequence_verified": true,
+  "first200_exact_reuse": true,
+  "all_frequencies_signs_and_groups_recomputed": true,
+  "wilson_score_equation_verified": true,
+  "evidence_rules_recomputed": true,
+  "top3_unchanged": true,
+  "added_fit_indices_reproduced": [
+    200,
+    500,
+    999
+  ],
+  "style_oof_errors_recomputed": true,
+  "raw_score_nonidentifiability_counterexample": true,
+  "checker_sha256": "84a226929949dbb885b7893d578a75c489797b6b80b9e25ea9911182224019a5"
+}

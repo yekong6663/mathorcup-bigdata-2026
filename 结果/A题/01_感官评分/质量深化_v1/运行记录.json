@@ -1,0 +1,41 @@
+{
+  "summary": {
+    "styles": 22,
+    "improved_styles_45": 18,
+    "worse_styles_45": [
+      "Blond",
+      "Amber",
+      "Tripel",
+      "Dubbel"
+    ],
+    "small_styles_n_lt_10": 9,
+    "negative_input_columns": 175,
+    "n_independent_beers": 250,
+    "rounds": 2,
+    "checks": {
+      "A_F_30_selected_mae_recomposition_error": 0.0,
+      "A_F_30_median_mae_recomposition_error": 0.0,
+      "Aroma_Taste_45_selected_mae_recomposition_error": 5.551115123125783e-17,
+      "Aroma_Taste_45_median_mae_recomposition_error": 1.6653345369377348e-16,
+      "all_50_selected_mae_recomposition_error": 0.0,
+      "all_50_median_mae_recomposition_error": 5.551115123125783e-17
+    }
+  },
+  "source_hashes": {
+    "结果/A题/01_感官评分/稳健_v2/各模型折外预测宽表.csv": "950e9912ab140828c9fa07fb500a3104d324ba6cd2545c5f16f04d85d66f76e7",
+    "结果/A题/01_感官评分/稳健_v2/逐维验证.csv": "4772512926b82a1d4c692aa2b3d7def8bb4a83876ba4441417908c1d2dc9ddc8",
+    "结果/A题/02_化合物风味分析/关联_v1/节点身份与化学来源.csv": "9171c5ae6416af94dd0ea0de6484053305cbd930f3ab36d1026e76fe997ca8a4",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c"
+  },
+  "code_sha256": "6e1d79ad030a8b7b1d2a427592ee3b53b39952b76bd53a8e831035d8eae86e7e",
+  "artifacts": {
+    "化学输入量纲状态.csv": "4725f0b04b709373e8f94071be3a2c8a1c3061645aa55ff0504916c9cc035c0c",
+    "逐样本配对误差.csv": "6944a28904eed372c9f6b3b1faee575ba8bb41fb9b5d5fe8877ac2bf01270fc4",
+    "逐风格基线比较.csv": "e91a3b4b0a83ce07fa8eb807d3b188bce1b3499e4218a214a316b50876df781c",
+    "逐风格逐轮误差.csv": "2536f0b0facb9d9ccd8286fd82be1520728ac9efacdf491eaea66def4f92ef71",
+    "图表/逐风格配对误差.pdf": "76375538cd51358df0ded1139801d917da991d0defeab30d52c79e468635cabb",
+    "图表/逐风格配对误差.png": "20d622569646eddd0ccfa8016c62da504020a9cc331f167da684b78c2cc64c28",
+    "图表/逐风格配对误差.svg": "fe262021c5bed46191bc80e7f8674cf91f1fae7d5598f377b3a98a4a28b1b22d"
+  }
+}
