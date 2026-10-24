@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "inner_refits_checked": 6,
+  "folds_checked": 10,
+  "targets_checked": 50,
+  "candidate_acceptance_reproduced": true,
+  "leakage_check": "每个权重仅由对应外层训练集内的验证预测选择",
+  "caution": "多轮探索共用同一数据；核验通过不构成独立泛化保证",
+  "style_table_sha256": "ba04f4d2f85486b019c48e0e6ffa07026b69827a669db0a918f4fb8664d7b856",
+  "code_sha256": "b2a08019a0671389a7326ba1249d47c73961c0eca9a8c9ab28ac16dc7f528a61"
+}
