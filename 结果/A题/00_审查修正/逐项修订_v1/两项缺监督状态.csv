@@ -1,0 +1,3 @@
+﻿target,status,prediction_z,prediction_0_6,model_grade_0_6,q2_top3_status
+A_acetaldehyde_unmapped,no_supervision,,,,not_estimable_without_target_labels
+F_acetaldehyde_unmapped,no_supervision,,,,not_estimable_without_target_labels

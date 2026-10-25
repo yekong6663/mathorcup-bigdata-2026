@@ -1,0 +1,44 @@
+{
+  "summary": {
+    "target_cards": 50,
+    "candidate_rows": 150,
+    "targets_with_prediction_warning": 16,
+    "both_repeats_beat_median": 35,
+    "mae_not_better_targets": [
+      "A_esters_fruity",
+      "A_hops_tropical",
+      "A_hops_woody",
+      "A_malt_burn",
+      "F_esters_flower",
+      "F_hops_tropical",
+      "barnyard",
+      "clove",
+      "coriander",
+      "diacetyl",
+      "orange",
+      "stale_hops"
+    ],
+    "raw_scale_verified": false,
+    "model_refitted": false,
+    "top3_changed": false,
+    "new_independent_validation_claimed": false
+  },
+  "git_head": "a4393a383833beaadaab418bc5b69467301367ff",
+  "code_sha256": "2f9d2f2a485d6d765f7dc42f842088dc1572c825895187638c8d4e5475ccabd7",
+  "source_hashes": {
+    "结果/A题/01_感官评分/稳健_v2/各模型折外预测宽表.csv": "950e9912ab140828c9fa07fb500a3104d324ba6cd2545c5f16f04d85d66f76e7",
+    "结果/A题/01_感官评分/稳健_v2/逐维验证.csv": "4772512926b82a1d4c692aa2b3d7def8bb4a83876ba4441417908c1d2dc9ddc8",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "结果/A题/02_化合物风味分析/审查统一_v1/逐维Top3_当前统一交付.csv": "bb2fd62dec7b31ddea83fe72216449e562d2805e3ecbd14b2cacb31512c41bf6",
+    "结果/A题/01_感官评分/相对等级候选_v1/逐目标方案差异.csv": "84758184ae2aced6a9abe580b1cb806fc2096002562e3e88b965c8beadf4a00f"
+  },
+  "artifacts": {
+    "两项缺监督状态.csv": "9f01b3c8a1a2e1ca0d5659a7d214a887bd4694e6b136e154e60706fefa277778",
+    "第一问逐目标使用提示.csv": "7d3e7d930b612b3a588d4fc98fbf8d4d8f7dd631985fb581a3a119a0ae04cdc7",
+    "第一问逐轮复算.csv": "c378d0da8dfb6809069b6f430d1aaf5b854918f36a12d43c971f1893b3d6024f",
+    "第二问Top3_附预测限制.csv": "c76c83ef9fef1feca0717f2a05e378232245da261cf9fde147f8b3031296e7a6",
+    "图表/预测能力与集合稳定性.pdf": "d6f93797ebe62bb1c7f1275c2867a6aa513a059bf13f67511e60dfc542336953",
+    "图表/预测能力与集合稳定性.png": "cf1dfc1c0a87f404ad3f86de2b386383a23f5888eb056352698f31ace040bddf",
+    "图表/预测能力与集合稳定性.svg": "c6f224f94c516ecd3887c973c06c080f1fe6e582be112a9676d35818ab3e82ad"
+  }
+}

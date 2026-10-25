@@ -1,0 +1,19 @@
+{
+  "updated_date_beijing": "2026-10-25",
+  "q1_q2_executable_revision_status": "completed_and_verified",
+  "verification_record": "结果/A题/00_审查修正/逐项修订_v1/独立核验.json",
+  "prediction_model": "结果/A题/01_感官评分/稳健_v2/感官预测模型.joblib",
+  "q1_target_usage": "结果/A题/00_审查修正/逐项修订_v1/第一问逐目标使用提示.csv",
+  "q2_current_delivery": "结果/A题/00_审查修正/逐项修订_v1/第二问Top3_附预测限制.csv",
+  "raw_score_0_6_verified": false,
+  "relative_grade_policy": "two_candidates_for_comparison_not_formally_adopted",
+  "missing_sensory_targets": ["A_acetaldehyde_unmapped", "F_acetaldehyde_unmapped"],
+  "q3_planning_authorized": true,
+  "q3_plan": "文档/A题_第三问解题思路与执行路径.md",
+  "q3_model_experiments_status": "not_started",
+  "q3_validation_predictor_policy": "refit_on_matching_training_fold_only",
+  "full_data_q1_model_use": "final_candidate_display_only_not_heldout_accuracy",
+  "q2_full_data_explanation_use": "post_hoc_description_only_not_q3_feature_selection",
+  "unknown_physical_constraints_policy": "information_insufficient_never_automatic_pass",
+  "historical_interface": "结果/A题/02_化合物风味分析/分层案例_v1/跨问接口状态.json"
+}

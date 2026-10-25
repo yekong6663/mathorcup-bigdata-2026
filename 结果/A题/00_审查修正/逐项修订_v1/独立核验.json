@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "predictions_recomputed": 25000,
+  "per_repeat_metric_rows_checked": 100,
+  "target_cards_checked": 50,
+  "candidate_rows_preserved": 150,
+  "old_candidate_columns_preserved": 69,
+  "missing_targets_checked": 2,
+  "new_experiment_or_independent_validation": false,
+  "code_sha256": "77d28599564cd236cca51e953bec7c2fa67244e8406b35bfe633d900812421eb"
+}
