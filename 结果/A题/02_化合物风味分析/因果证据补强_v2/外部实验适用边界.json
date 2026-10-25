@@ -1,0 +1,29 @@
+[
+  {
+    "experiment": 1,
+    "rating_rows": 42,
+    "paired_day_units": 20,
+    "participants": 20,
+    "extra_within_day_condition_rows": 2,
+    "randomization_and_order_records_available": false,
+    "single_compound_arm_available": false
+  },
+  {
+    "experiment": 2,
+    "rating_rows": 26,
+    "paired_day_units": 13,
+    "participants": 13,
+    "extra_within_day_condition_rows": 0,
+    "randomization_and_order_records_available": false,
+    "single_compound_arm_available": false
+  },
+  {
+    "experiment": 3,
+    "rating_rows": 26,
+    "paired_day_units": 13,
+    "participants": 13,
+    "extra_within_day_condition_rows": 0,
+    "randomization_and_order_records_available": false,
+    "single_compound_arm_available": false
+  }
+]

@@ -2,6 +2,8 @@
 *.md text eol=lf
 *.py text eol=lf
 *.json text eol=lf
+# Unified patches contain semantic leading spaces on empty context lines.
+*.patch text eol=lf -whitespace
 *.pdf binary
 *.png binary
 *.jpg binary

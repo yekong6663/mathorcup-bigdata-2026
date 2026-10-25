@@ -1,0 +1,369 @@
+﻿experiment,participant_unit,outcome,paired_difference
+1,1,Overall appreciation,1.0
+1,1,Malt,1.0
+1,1,Sweetness,1.0
+1,1,Hops,0.0
+1,1,Bitterness,0.0
+1,1,Esters,1.0
+1,1,Fullness (body),1.0
+1,1,Alcohol (warming),0.0
+1,2,Overall appreciation,-2.0
+1,2,Malt,0.0
+1,2,Sweetness,0.0
+1,2,Hops,-1.0
+1,2,Bitterness,0.0
+1,2,Esters,1.0
+1,2,Fullness (body),0.0
+1,2,Alcohol (warming),2.0
+1,3,Overall appreciation,-2.0
+1,3,Malt,-1.0
+1,3,Sweetness,2.0
+1,3,Hops,-1.0
+1,3,Bitterness,-1.0
+1,3,Esters,0.0
+1,3,Fullness (body),-1.0
+1,3,Alcohol (warming),-1.0
+1,4,Overall appreciation,3.0
+1,4,Malt,0.0
+1,4,Sweetness,0.0
+1,4,Hops,0.0
+1,4,Bitterness,1.0
+1,4,Esters,0.0
+1,4,Fullness (body),2.0
+1,4,Alcohol (warming),-1.0
+1,5,Overall appreciation,-1.0
+1,5,Malt,1.0
+1,5,Sweetness,2.0
+1,5,Hops,-2.0
+1,5,Bitterness,-2.0
+1,5,Esters,0.0
+1,5,Fullness (body),1.0
+1,5,Alcohol (warming),1.0
+1,6,Overall appreciation,0.0
+1,6,Malt,0.0
+1,6,Sweetness,0.0
+1,6,Hops,-2.0
+1,6,Bitterness,0.0
+1,6,Esters,3.0
+1,6,Fullness (body),1.0
+1,6,Alcohol (warming),2.0
+1,7,Overall appreciation,2.0
+1,7,Malt,1.0
+1,7,Sweetness,1.0
+1,7,Hops,2.0
+1,7,Bitterness,2.0
+1,7,Esters,0.0
+1,7,Fullness (body),2.0
+1,7,Alcohol (warming),3.0
+1,8,Overall appreciation,2.0
+1,8,Malt,-1.0
+1,8,Sweetness,0.0
+1,8,Hops,2.0
+1,8,Bitterness,0.0
+1,8,Esters,0.0
+1,8,Fullness (body),2.0
+1,8,Alcohol (warming),2.0
+1,9,Overall appreciation,1.0
+1,9,Malt,1.0
+1,9,Sweetness,5.0
+1,9,Hops,-1.0
+1,9,Bitterness,-1.0
+1,9,Esters,1.0
+1,9,Fullness (body),1.0
+1,9,Alcohol (warming),2.0
+1,10,Overall appreciation,-1.0
+1,10,Malt,-1.0
+1,10,Sweetness,0.0
+1,10,Hops,-1.0
+1,10,Bitterness,2.0
+1,10,Esters,1.0
+1,10,Fullness (body),3.0
+1,10,Alcohol (warming),2.0
+1,11,Overall appreciation,4.0
+1,11,Malt,1.0
+1,11,Sweetness,2.0
+1,11,Hops,2.0
+1,11,Bitterness,2.0
+1,11,Esters,1.0
+1,11,Fullness (body),2.0
+1,11,Alcohol (warming),1.0
+1,12,Overall appreciation,-1.0
+1,12,Malt,1.0
+1,12,Sweetness,1.0
+1,12,Hops,0.0
+1,12,Bitterness,2.0
+1,12,Esters,1.0
+1,12,Fullness (body),1.0
+1,12,Alcohol (warming),2.0
+1,13,Overall appreciation,1.0
+1,13,Malt,0.0
+1,13,Sweetness,0.0
+1,13,Hops,0.0
+1,13,Bitterness,-2.0
+1,13,Esters,1.0
+1,13,Fullness (body),1.0
+1,13,Alcohol (warming),0.0
+1,14,Overall appreciation,2.0
+1,14,Malt,0.0
+1,14,Sweetness,2.0
+1,14,Hops,-1.0
+1,14,Bitterness,-1.0
+1,14,Esters,2.0
+1,14,Fullness (body),2.0
+1,14,Alcohol (warming),2.0
+1,15,Overall appreciation,2.0
+1,15,Malt,0.0
+1,15,Sweetness,1.0
+1,15,Hops,1.0
+1,15,Bitterness,0.0
+1,15,Esters,1.0
+1,15,Fullness (body),2.0
+1,15,Alcohol (warming),2.0
+1,16,Overall appreciation,3.0
+1,16,Malt,3.0
+1,16,Sweetness,1.0
+1,16,Hops,-2.0
+1,16,Bitterness,-2.0
+1,16,Esters,1.0
+1,16,Fullness (body),1.0
+1,16,Alcohol (warming),0.0
+1,17,Overall appreciation,2.0
+1,17,Malt,0.0
+1,17,Sweetness,1.0
+1,17,Hops,-1.0
+1,17,Bitterness,-1.0
+1,17,Esters,2.0
+1,17,Fullness (body),0.0
+1,17,Alcohol (warming),0.0
+1,18,Overall appreciation,2.0
+1,18,Malt,2.0
+1,18,Sweetness,2.0
+1,18,Hops,0.0
+1,18,Bitterness,0.0
+1,18,Esters,2.0
+1,18,Fullness (body),2.0
+1,18,Alcohol (warming),1.0
+1,19,Overall appreciation,1.0
+1,19,Malt,0.0
+1,19,Sweetness,1.0
+1,19,Hops,1.0
+1,19,Bitterness,2.0
+1,19,Esters,0.0
+1,19,Fullness (body),2.0
+1,19,Alcohol (warming),2.0
+1,20,Overall appreciation,2.0
+1,20,Malt,1.0
+1,20,Sweetness,1.0
+1,20,Hops,1.0
+1,20,Bitterness,0.0
+1,20,Esters,0.0
+1,20,Fullness (body),1.0
+1,20,Alcohol (warming),0.0
+2,1,Overall appreciation,2.0
+2,1,Malt,-1.0
+2,1,Sweetness,1.0
+2,1,Hops,1.0
+2,1,Bitterness,-1.0
+2,1,Esters,0.0
+2,1,Fullness (body),1.0
+2,1,Alcohol (warming),0.0
+2,2,Overall appreciation,2.0
+2,2,Malt,-1.0
+2,2,Sweetness,2.0
+2,2,Hops,-2.0
+2,2,Bitterness,-1.0
+2,2,Esters,3.0
+2,2,Fullness (body),4.0
+2,2,Alcohol (warming),0.0
+2,3,Overall appreciation,3.0
+2,3,Malt,0.0
+2,3,Sweetness,1.0
+2,3,Hops,2.0
+2,3,Bitterness,1.0
+2,3,Esters,-1.0
+2,3,Fullness (body),1.0
+2,3,Alcohol (warming),1.0
+2,4,Overall appreciation,-1.0
+2,4,Malt,-1.0
+2,4,Sweetness,-3.0
+2,4,Hops,0.0
+2,4,Bitterness,0.0
+2,4,Esters,1.0
+2,4,Fullness (body),2.0
+2,4,Alcohol (warming),2.0
+2,5,Overall appreciation,1.0
+2,5,Malt,1.0
+2,5,Sweetness,1.0
+2,5,Hops,0.0
+2,5,Bitterness,0.0
+2,5,Esters,2.0
+2,5,Fullness (body),2.0
+2,5,Alcohol (warming),2.0
+2,6,Overall appreciation,1.0
+2,6,Malt,-2.0
+2,6,Sweetness,0.0
+2,6,Hops,2.0
+2,6,Bitterness,2.0
+2,6,Esters,1.0
+2,6,Fullness (body),2.0
+2,6,Alcohol (warming),0.0
+2,7,Overall appreciation,2.0
+2,7,Malt,0.0
+2,7,Sweetness,1.0
+2,7,Hops,-1.0
+2,7,Bitterness,-1.0
+2,7,Esters,2.0
+2,7,Fullness (body),3.0
+2,7,Alcohol (warming),2.0
+2,8,Overall appreciation,1.0
+2,8,Malt,0.0
+2,8,Sweetness,1.0
+2,8,Hops,0.0
+2,8,Bitterness,0.0
+2,8,Esters,1.0
+2,8,Fullness (body),1.0
+2,8,Alcohol (warming),1.0
+2,9,Overall appreciation,1.0
+2,9,Malt,0.0
+2,9,Sweetness,0.0
+2,9,Hops,0.0
+2,9,Bitterness,0.0
+2,9,Esters,-1.0
+2,9,Fullness (body),-1.0
+2,9,Alcohol (warming),0.0
+2,10,Overall appreciation,1.0
+2,10,Malt,0.0
+2,10,Sweetness,1.0
+2,10,Hops,0.0
+2,10,Bitterness,0.0
+2,10,Esters,1.0
+2,10,Fullness (body),2.0
+2,10,Alcohol (warming),1.0
+2,11,Overall appreciation,2.0
+2,11,Malt,0.0
+2,11,Sweetness,1.0
+2,11,Hops,0.0
+2,11,Bitterness,-1.0
+2,11,Esters,3.0
+2,11,Fullness (body),1.0
+2,11,Alcohol (warming),1.0
+2,12,Overall appreciation,-1.0
+2,12,Malt,0.0
+2,12,Sweetness,2.0
+2,12,Hops,-2.0
+2,12,Bitterness,-1.0
+2,12,Esters,0.0
+2,12,Fullness (body),-2.0
+2,12,Alcohol (warming),1.0
+2,13,Overall appreciation,1.0
+2,13,Malt,1.0
+2,13,Sweetness,1.0
+2,13,Hops,0.0
+2,13,Bitterness,0.0
+2,13,Esters,2.0
+2,13,Fullness (body),1.0
+2,13,Alcohol (warming),1.0
+3,1,Overall appreciation,3.0
+3,1,Malt,0.0
+3,1,Sweetness,2.0
+3,1,Hops,-3.0
+3,1,Bitterness,-3.0
+3,1,Esters,2.0
+3,1,Fullness (body),4.0
+3,1,Alcohol (warming),0.0
+3,2,Overall appreciation,-1.0
+3,2,Malt,-1.0
+3,2,Sweetness,2.0
+3,2,Hops,0.0
+3,2,Bitterness,0.0
+3,2,Esters,1.0
+3,2,Fullness (body),1.0
+3,2,Alcohol (warming),0.0
+3,3,Overall appreciation,2.0
+3,3,Malt,2.0
+3,3,Sweetness,1.0
+3,3,Hops,1.0
+3,3,Bitterness,0.0
+3,3,Esters,1.0
+3,3,Fullness (body),1.0
+3,3,Alcohol (warming),-1.0
+3,4,Overall appreciation,1.0
+3,4,Malt,0.0
+3,4,Sweetness,0.0
+3,4,Hops,1.0
+3,4,Bitterness,1.0
+3,4,Esters,0.0
+3,4,Fullness (body),1.0
+3,4,Alcohol (warming),1.0
+3,5,Overall appreciation,1.0
+3,5,Malt,0.0
+3,5,Sweetness,2.0
+3,5,Hops,0.0
+3,5,Bitterness,0.0
+3,5,Esters,0.0
+3,5,Fullness (body),1.0
+3,5,Alcohol (warming),1.0
+3,6,Overall appreciation,1.0
+3,6,Malt,0.0
+3,6,Sweetness,1.0
+3,6,Hops,-1.0
+3,6,Bitterness,0.0
+3,6,Esters,1.0
+3,6,Fullness (body),2.0
+3,6,Alcohol (warming),0.0
+3,7,Overall appreciation,-1.0
+3,7,Malt,0.0
+3,7,Sweetness,2.0
+3,7,Hops,0.0
+3,7,Bitterness,-1.0
+3,7,Esters,2.0
+3,7,Fullness (body),0.0
+3,7,Alcohol (warming),0.0
+3,8,Overall appreciation,2.0
+3,8,Malt,1.0
+3,8,Sweetness,0.0
+3,8,Hops,1.0
+3,8,Bitterness,1.0
+3,8,Esters,3.0
+3,8,Fullness (body),2.0
+3,8,Alcohol (warming),0.0
+3,9,Overall appreciation,1.0
+3,9,Malt,0.0
+3,9,Sweetness,1.0
+3,9,Hops,0.0
+3,9,Bitterness,0.0
+3,9,Esters,0.0
+3,9,Fullness (body),0.0
+3,9,Alcohol (warming),0.0
+3,10,Overall appreciation,1.0
+3,10,Malt,0.0
+3,10,Sweetness,1.0
+3,10,Hops,0.0
+3,10,Bitterness,0.0
+3,10,Esters,2.0
+3,10,Fullness (body),1.0
+3,10,Alcohol (warming),0.0
+3,11,Overall appreciation,1.0
+3,11,Malt,-1.0
+3,11,Sweetness,2.0
+3,11,Hops,-1.0
+3,11,Bitterness,-1.0
+3,11,Esters,2.0
+3,11,Fullness (body),1.0
+3,11,Alcohol (warming),0.0
+3,12,Overall appreciation,2.0
+3,12,Malt,-1.0
+3,12,Sweetness,-2.0
+3,12,Hops,1.0
+3,12,Bitterness,1.0
+3,12,Esters,2.0
+3,12,Fullness (body),2.0
+3,12,Alcohol (warming),0.0
+3,13,Overall appreciation,1.0
+3,13,Malt,0.0
+3,13,Sweetness,1.0
+3,13,Hops,0.0
+3,13,Bitterness,-2.0
+3,13,Esters,1.0
+3,13,Fullness (body),2.0
+3,13,Alcohol (warming),0.0

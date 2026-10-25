@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "experimental_contrasts_recomputed": 24,
+  "participant_difference_cells_recomputed": 368,
+  "candidate_point_estimates_recomputed": 150,
+  "bootstrap_interval_rows_recomputed": 150,
+  "bootstrap_draws_independently_recomputed": 450,
+  "max_point_error": 4.996003610813204e-16,
+  "max_bootstrap_error": 6.661338147750939e-16,
+  "compound_mixture_identity_verified": 7,
+  "legacy_top3_unchanged": true,
+  "individual_causal_proof_claimed": false,
+  "code_sha256": "a651a2ba3f983343b276acb0b3f8a2fc379f58eb2eb7db5ca032e4a7546a1c1f"
+}

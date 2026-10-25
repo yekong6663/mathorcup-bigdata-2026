@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "external_experiments": 3,
+    "external_outcome_contrasts": 24,
+    "observational_candidates_reviewed": 150,
+    "sign_reversal_count": 14,
+    "attenuation_count": 38,
+    "sensitive_union_count": 46,
+    "individual_compound_causal_effects_identified": 0,
+    "new_physical_experiments_conducted": 0
+  },
+  "config_sha256": "137928258fbbef3901fb897ae82b963002222159e91dc3c1a80335af911620f6",
+  "code_sha256": "b9da30b65959305ec549a874baab07415b659a6f2596dceee1dfba459ca49ff6",
+  "source_sha256": {
+    "学习/A题原始数据核验/2024_原始补充数据.xlsx": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474",
+    "学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv": "78525c8cbbbd498578c451b06641969a20ada87d0fe4c67fe1e634ad34569628",
+    "结果/A题/00_审查修正/逐项修订_v1/第二问Top3_附预测限制.csv": "c76c83ef9fef1feca0717f2a05e378232245da261cf9fde147f8b3031296e7a6",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/01_感官评分/原始评分来源_v4/匿名样本身份映射.csv": "f1ea077c3fd108d7da22c4ad67763acdf8151792378b1d153076f179023c0899",
+    "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv": "db34987d4a453c309cf975efa9ace2a5f263d6284f14177bb75eb35b2a21fd03",
+    "结果/A题/02_化合物风味分析/关联_v1/节点身份与化学来源.csv": "9171c5ae6416af94dd0ea0de6484053305cbd930f3ab36d1026e76fe997ca8a4"
+  },
+  "artifacts": {
+    "150项原量表调整敏感性.csv": "3b7c607a50629175340e0034beeef6e302b1e241de92cd5da06615345eb57789",
+    "外部实验匿名配对差值.csv": "8203ab11cf63e2b8ee73d1fbe13b0d7c5ba0c23bd40cfed787599b34ed5da3c3",
+    "外部实验日期与条件映射.csv": "1c06a8eb8f290110d885c459145ba7031e5fbf08725005ae78f28085cfa05804",
+    "外部实验适用边界.json": "e4b3705ace73f87161effb5afaa5831d6abfb5851b5921227018d5cd92215848",
+    "外部混合干预配对结果.csv": "23260fd7c4b43cfce95780c681d4aaab523807f4359d1a9985273eed1ae0dec6",
+    "外部配方成分身份映射.csv": "3f40ed75d2187a518c2adb8b76d06c4ae1d05d1697e944834b3679f98a8c413e",
+    "敏感性调整设计矩阵.csv": "575e87a2d4d003358862f53db5e736c49cf43530efe0a55d1b31c7b8452ac357",
+    "第二问Top3_含因果证据边界.csv": "ef0ac3d035b670674b384618291e35a1d96fec679d7d71a406fc101d50143292",
+    "调整敏感性bootstrap.npz": "515b7aba5efa02f798e74fa6f59ea3bd6e4300214188c3881e7ae800f4afee96"
+  }
+}

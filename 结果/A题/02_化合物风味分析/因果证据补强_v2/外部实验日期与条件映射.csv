@@ -1,0 +1,29 @@
+﻿experiment,day,Code,BaseBeer,BeerStyle,SampleName,SetName,CompoundsConc
+1,2020-07-13,506,63,Blond,Spiked,Best predictors,"Ethanol, ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+1,2020-07-13,913,63,Blond,Control,Best predictors,
+1,2020-07-15,186,63,Blond,Spiked,Best predictors,"Ethanol, ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+1,2020-07-15,477,63,Blond,Control,Best predictors,
+1,2020-07-20,477,63,Blond,Control,Best predictors,
+1,2020-07-20,880,63,Blond,Spiked,Best predictors,"Ethanol, ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+1,2020-07-20,881,63,Blond,Control,Best predictors,
+1,2020-07-20,287,63,Blond,Spiked,Best predictors,"Ethanol, ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+1,2020-07-20,506,63,Blond,Control,Best predictors,
+1,2020-07-20,913,63,Blond,Spiked,Best predictors,"Ethanol, ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+1,2020-07-20,186,63,Blond,Control,Best predictors,
+1,2020-07-20,471,63,Blond,Spiked,Best predictors,"Ethanol, ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+1,2020-08-11,671,63,Blond,Control,Best predictors,
+1,2020-08-11,131,63,Blond,Spiked,Best predictors,"Ethanol, ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+2,2020-08-03,880,63,Blond,Spiked,Best predictors - no ethanol,"Ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+2,2020-08-03,65,63,Blond,Control,Best predictors - no ethanol,
+2,2020-08-05,186,63,Blond,Spiked,Best predictors - no ethanol,"Ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+2,2020-08-05,300,63,Blond,Control,Best predictors - no ethanol,
+2,2020-08-19,535,63,Blond,Spiked,Best predictors - no ethanol,"Ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+2,2020-08-19,476,63,Blond,Control,Best predictors - no ethanol,
+3,2020-08-05,411,1,NABLAB,Spiked,Best predictors - no ethanol,"Ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+3,2020-08-05,153,1,NABLAB,Control,Best predictors - no ethanol,
+3,2020-08-13,131,1,NABLAB,Spiked,Best predictors - no ethanol,"Ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+3,2020-08-13,671,1,NABLAB,Control,Best predictors - no ethanol,
+3,2020-08-17,903,1,NABLAB,Spiked,Best predictors - no ethanol,"Ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+3,2020-08-17,476,1,NABLAB,Control,Best predictors - no ethanol,
+3,2020-08-19,903,1,NABLAB,Spiked,Best predictors - no ethanol,"Ethyl acetate, ethyl hexanoate, isoamyl acetate, phenylethyl acetate, glycerol, lactic acid"
+3,2020-08-19,111,1,NABLAB,Control,Best predictors - no ethanol,
