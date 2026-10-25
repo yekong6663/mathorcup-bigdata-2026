@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "grade_predictions_checked": 50000,
+  "missing_rows_checked": 2000,
+  "training_only_thresholds_verified": true,
+  "tie_and_duplicate_boundary_cases_passed": true,
+  "scheme_and_threshold_sensitivity_recomputed": true,
+  "original_z_predictions_unchanged": true,
+  "raw_scores_remain_missing": true,
+  "code_sha256": "c7221eca04c5565a2368ed068fec0e18b39e491f92d32f267722cfccf203620d",
+  "note": "只能证明相对分级实施正确；不能证明原始0-6评分准确"
+}

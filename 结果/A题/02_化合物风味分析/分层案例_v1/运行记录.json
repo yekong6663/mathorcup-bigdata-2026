@@ -1,0 +1,17 @@
+{
+  "source_sha256": "bb2fd62dec7b31ddea83fe72216449e562d2805e3ecbd14b2cacb31512c41bf6",
+  "code_sha256": "413bb8aa07e46a15c956696753dffb9a54577614d4c576296eac812d410afc29",
+  "targets": [
+    "alcohol",
+    "bitternes",
+    "clove",
+    "acetic",
+    "metallic"
+  ],
+  "candidate_rows": 15,
+  "artifact_sha256": {
+    "五类正反案例原始证据.csv": "7715923b8206a0ab01342c5c88bc87f0156f3a6b1e0575b017f4b15b156c1db9",
+    "跨问接口状态.json": "a860be43f282164f66ca2d6b161a568cf5492abdaf5bc01fcf1f60567f828165"
+  },
+  "report_wording_revision": "逐目标R²明确为两轮平均，案例数值不变"
+}

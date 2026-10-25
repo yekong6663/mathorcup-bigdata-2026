@@ -1,0 +1,23 @@
+{
+  "model_version": "稳健_v2",
+  "model_path": "结果/A题/01_感官评分/稳健_v2/感官预测模型.joblib",
+  "model_sha256": "eff71b280ef175aeda71bd4a64b42e8436f098809122ecc58272ee2d50d64857",
+  "input_key": "beer",
+  "input_semantics": "与附件1.csv相同的字段和已提供变换，不擅自用原始浓度替代",
+  "output_scale": "provided_standardized_Z",
+  "raw_score_0_6_verified": false,
+  "primary_task_scope": "45个已监督香气/味觉；50个全部标签；另2个缺监督项",
+  "grade_policy": "相对等级候选即使制作，也不覆盖原量表预测字段，不自动部署",
+  "explanation_source": "结果/A题/02_化合物风味分析/审查统一_v1/逐维Top3_当前统一交付.csv",
+  "explanation_source_sha256": "bb2fd62dec7b31ddea83fe72216449e562d2805e3ecbd14b2cacb31512c41bf6",
+  "chemical_scale_evidence": "结果/A题/00_审查修正/校准来源复审_v1/逐字段变换证据.csv",
+  "chemical_scale_evidence_sha256": "5f859f89437d539659c328910e48990170fcde8923f2a718d9f17fdc67789557",
+  "inverse_transform_rule": "37列仅正值配对证据，不自动推广到零/负值/新样本；32列例外必须保留",
+  "q3_implementation_status": "awaiting_user_confirmation_of_plan",
+  "forbidden_conclusions": [
+    "Top3直接作为因果控制律",
+    "Z画像当作已还原原始分",
+    "缺失阈值视为约束通过",
+    "模型高分等于实际酿造成功"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "code_sha256": "8728242be7be6fd0670ad5d30b924800b0354daf631125edfca901aabb2a1574",
+  "source_sha256": "55d29c89dd5662d1cf04ad09e7d4ab15df19cdc45f0364253eae7d980845e33f",
+  "artifacts": {
+    "图表/两种相对等级交叉分布.pdf": "0471b341cdcb6f4b3c41807d050b2a271571de62ad30f15e781695f2f5b4bb0a",
+    "图表/两种相对等级交叉分布.png": "de25a950269926884b3ace8ddc28d1539ab563a630642666759987af6265b20f",
+    "图表/两种相对等级交叉分布.svg": "7faa31daee5c3792b3c1ace40a28d6e7a6e33527b9d5e47a53a5693194496827",
+    "方案等级交叉计数.csv": "5eccb92de33544e17ed559fdbf9d2b1c4c2a2f63b2dc084637210106081e4c92"
+  }
+}
