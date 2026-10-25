@@ -1,0 +1,23 @@
+{
+  "snapshot_date_beijing": "2026-10-25",
+  "q1": "主体建模完成；真实0–6及两缺标签项未闭合",
+  "q2": "统计分析与自查完成；稳定性有限，因果未证实",
+  "q3": "详细方案完成；模型实验未启动",
+  "paper": "材料已整理；终稿与提交未完成",
+  "completion_percentages_used": false,
+  "table_artifacts_created": false,
+  "source_hashes": {
+    "代码/A题/配置/前两问交付与第三问阶段状态.json": "a28ef0cb7f400a80ffbd3f2dbf2dc958d2cc7f3a43816828b1a20bf2f1246408",
+    "结果/A题/04_论文图表/学术配色_v2/独立核验.json": "1978726b7c7e6460d4b9aa21ca77d56dc4ab7c5a917f0580f68ca46c0505eee0"
+  },
+  "code_sha256": "1cfd3ab41eed1e70cbd87664c1c106cd3cd77098fe8ec775293fded305facf06",
+  "png_dimensions": [
+    3458,
+    2380
+  ],
+  "artifacts": {
+    "A题整体完成情况.pdf": "16e5e5d55abe8cc01dac9673b976826c9e3ad8ae96e67b1d207b5d7958ee6094",
+    "A题整体完成情况.png": "6c96dc989972fe02de3f8956e560808da2a7d33ece2a99a45e9c069038ea2074",
+    "A题整体完成情况.svg": "39422d927ae71f71338fd0c81308ba3c09e60a4f11387d7fcbf6c7239dd0fb1a"
+  }
+}
