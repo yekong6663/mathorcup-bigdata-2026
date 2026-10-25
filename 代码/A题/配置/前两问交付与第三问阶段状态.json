@@ -9,7 +9,7 @@
   "relative_grade_policy": "two_candidates_for_comparison_not_formally_adopted",
   "missing_sensory_targets": ["A_acetaldehyde_unmapped", "F_acetaldehyde_unmapped"],
   "q3_planning_authorized": true,
-  "q3_plan": "文档/A题_第三问解题思路与执行路径.md",
+  "q3_plan": "文档/03_第三问/A题_第三问解题思路与执行路径.md",
   "q3_model_experiments_status": "not_started",
   "q3_validation_predictor_policy": "refit_on_matching_training_fold_only",
   "full_data_q1_model_use": "final_candidate_display_only_not_heldout_accuracy",
