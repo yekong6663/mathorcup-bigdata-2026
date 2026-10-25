@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "q1_fixed_model_oof_predictions": 25000,
+  "q3_portrait_summary_rows_recomputed": 2100,
+  "q3_full_resample_rows_reconstructed": 300,
+  "q3_heldout_predictor_metric_rows_recomputed": 300,
+  "q3_all_donor_sources_checked": true,
+  "interpretation": "补充复算与同数据探索性对照，不新增独立样本，不改变Q1主模型或Q2排序",
+  "code_sha256": "ce9c56899b0de7b3f9e2f356628db42313fa4ea6cad6b68b69ec161026a62666"
+}

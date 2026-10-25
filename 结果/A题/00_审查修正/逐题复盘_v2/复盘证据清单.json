@@ -1,0 +1,90 @@
+{
+  "date_beijing": "2026-10-25",
+  "verification_snapshots": {
+    "结果/A题/00_审查修正/逐项修订_v1/独立核验.json": {
+      "sha256": "0e4a97593f037cda012ea97512087bfb3583c47115d03a9e4c2cf8f4099a56a0",
+      "record": {
+        "passed": true,
+        "predictions_recomputed": 25000,
+        "per_repeat_metric_rows_checked": 100,
+        "target_cards_checked": 50,
+        "candidate_rows_preserved": 150,
+        "old_candidate_columns_preserved": 69,
+        "missing_targets_checked": 2,
+        "new_experiment_or_independent_validation": false,
+        "code_sha256": "77d28599564cd236cca51e953bec7c2fa67244e8406b35bfe633d900812421eb"
+      }
+    },
+    "结果/A题/01_感官评分/相对等级候选_v1/独立核验.json": {
+      "sha256": "53821c052b279f8f67762802b4f1e9504f543a6117fcce9951ef380c996b8a0e",
+      "record": {
+        "passed": true,
+        "grade_predictions_checked": 50000,
+        "missing_rows_checked": 2000,
+        "training_only_thresholds_verified": true,
+        "tie_and_duplicate_boundary_cases_passed": true,
+        "scheme_and_threshold_sensitivity_recomputed": true,
+        "original_z_predictions_unchanged": true,
+        "raw_scores_remain_missing": true,
+        "code_sha256": "c7221eca04c5565a2368ed068fec0e18b39e491f92d32f267722cfccf203620d",
+        "note": "只能证明相对分级实施正确；不能证明原始0-6评分准确"
+      }
+    },
+    "结果/A题/02_化合物风味分析/关联_v1/独立核验.json": {
+      "sha256": "6c1eb7c72a0064ff341c2f7a5d054f5645f646f96a28cb1f3df3edcdd65532be",
+      "record": {
+        "passed": true,
+        "source_and_artifact_hashes": true,
+        "top3_unique_eligible": true,
+        "bootstrap_frequency_max_error": 0.0,
+        "bootstrap_jaccard_recomputed": true,
+        "cross_method_jaccard_recomputed": true,
+        "permutation_mean_recomputed": true,
+        "graph_edges_match_source": true,
+        "permutation_groups_use_training_only": true,
+        "q1_prediction_entry_training_samples_labeled_correctly": true,
+        "q1_oof_model_reconstruction": "passed",
+        "checker_sha256": "fd0dca5a494652b0685b311f78d5f9b5490b0ec1b5cca0857641097a8d64b73e",
+        "note": "一致性复算，不是独立样本泛化或因果验证"
+      }
+    },
+    "结果/A题/03_生成迁移/首轮生成_v1/独立核验.json": {
+      "sha256": "b92ec2f947108226a882c72133a7429f780abfbfd0730e51efe003bac5288399",
+      "record": {
+        "passed": true,
+        "candidate_rows": 4200,
+        "heldout_metric_groups_recomputed": 36,
+        "split_isolation_checked": true,
+        "resample_rows_reconstructed": 1800,
+        "source_hashes_unchanged": true,
+        "code_and_artifact_hashes_checked": true,
+        "scope": "先导生成产物、训练隔离、来源及分布指标复算；不代表物理可行或迁移完成",
+        "checker_sha256": "eef3f9dc893f796ea21b818fe3e824aebd8d05f0ea8d0e12adc81bff020953f3"
+      }
+    },
+    "结果/A题/03_生成迁移/有界对照_v2/独立核验.json": {
+      "sha256": "f42063b9ccfaa87916a23eaff91b93a74b73eb0d4ae818c71839dd09406d8b26",
+      "record": {
+        "passed": true,
+        "candidate_rows_checked": 6300,
+        "old_rows_preserved": 4200,
+        "new_bounded_rows_checked": 2100,
+        "metric_groups_recomputed": 54,
+        "portrait_rows_recomputed": 3150,
+        "calibration_splits_and_order_statistics_verified": true,
+        "common_correlation_pairs_verified": true,
+        "physical_feasibility_verified": false,
+        "code_sha256": "0e477236e8511faa18e4ca81f05f462bb0da126c51962880d1df6b7d24162c0a"
+      }
+    }
+  },
+  "artifacts": {
+    "固定解释模型逐维折外评价.csv": "700c16b54d11ab5b06540e1c3a0ab19701a3c012d444f863534e795f177b61e0",
+    "本轮深化交付重新核验.json": "dc67269218bbe22cb2c38f0a869f56463b01401de2627d4d288dfa39e7754b0b",
+    "补充核验.json": "3de183db638cc9f91d112e285fb3f23e891203d2c117034809efd5e1546a31a5",
+    "解释对象与选模流程对照.csv": "fa0a817b1eb5ef438dd952c4467db50f68550f498cc99904302853816442b7d4",
+    "首轮逐字段越界诊断.csv": "d75fb41d5a28f53ea1713e8052c372e90e7350b2699db12450f73394a5409eb3"
+  },
+  "physical_gaps_resolved": false,
+  "new_independent_samples": false
+}

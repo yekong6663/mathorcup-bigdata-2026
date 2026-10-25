@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "candidate_rows_checked": 6300,
+  "old_rows_preserved": 4200,
+  "new_bounded_rows_checked": 2100,
+  "metric_groups_recomputed": 54,
+  "portrait_rows_recomputed": 3150,
+  "calibration_splits_and_order_statistics_verified": true,
+  "common_correlation_pairs_verified": true,
+  "physical_feasibility_verified": false,
+  "code_sha256": "0e477236e8511faa18e4ca81f05f462bb0da126c51962880d1df6b7d24162c0a"
+}

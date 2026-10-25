@@ -1,0 +1,11 @@
+{
+  "source_sha256": "8b8e6e89463877157394c02c00d5fc00339fa34ac51868fd485a58b613afdc8e",
+  "code_sha256": "ecce63e479394f92dcb3d8275a21d2dda894ac99363450f016b25d5bb99d346a",
+  "aggregation": "six_overlapping_fold_runs_equal_weight_not_independent_confidence_interval",
+  "physical_feasibility_claimed": false,
+  "artifacts": {
+    "生成分布与支持域对照.pdf": "a97bc9934159260a4539a4f47392c6b4c12426857ad86743bc47f30a97a4f009",
+    "生成分布与支持域对照.png": "04f900e190450716e31d40e9767c3fd7f380f680301988af31f912e0719f65c7",
+    "生成分布与支持域对照.svg": "2ea10fae4b63530364dd78a14cd7a7b159c77ee411eb8d6e847d9902fc9ff751"
+  }
+}

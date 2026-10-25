@@ -1,0 +1,69 @@
+{
+  "status": "completed_pending_independent_check",
+  "config": {
+    "version": "q3-bounded-v2",
+    "output_dir": "结果/A题/03_生成迁移/有界对照_v2",
+    "reference_dir": "结果/A题/03_生成迁移/首轮生成_v1",
+    "pca_components": 5,
+    "mean_shrinkage_kappa": 15,
+    "covariance_diagonal_weight": 0.5,
+    "covariance_epsilon": 1e-06,
+    "support_nn_quantile": 0.95,
+    "support_calibration_fraction": 0.25,
+    "support_alpha": 0.1,
+    "seed": 2026102511,
+    "styles": [
+      "Tripel",
+      "Kriek",
+      "Lambic"
+    ],
+    "samples_per_style": 100,
+    "selection": "single_predeclared_extension_after_v1_diagnostics_no_external_validation_claim",
+    "physical_policy": "information_insufficient",
+    "q1_fixed_spec": {
+      "family": "ridge",
+      "alpha": 1000,
+      "indicator": true,
+      "clip_quantiles": [
+        0.01,
+        0.99
+      ]
+    }
+  },
+  "config_path": "代码/A题/配置/第三问有界生成.json",
+  "config_sha256": "c4e73017cf1de3c0ae8792d9bb729f4219acdfd5cb8466afc853f281137c74fa",
+  "source_hashes": {
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "赛题/A题/附件/8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "学习/A题原始数据核验/2024_原始补充数据.xlsx": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474",
+    "结果/A题/00_审查修正/逐项修订_v1/第一问逐目标使用提示.csv": "7d3e7d930b612b3a588d4fc98fbf8d4d8f7dd631985fb581a3a119a0ae04cdc7",
+    "结果/A题/03_生成迁移/首轮生成_v1/候选谱.npz": "36a0e38699ff1bb0cc406a11e78a49293877573e22ac6b2a0cf5017821727242",
+    "结果/A题/03_生成迁移/首轮生成_v1/候选谱索引.csv": "1e36df88f1b14291bd39813e58fa98f36b1af4e57726339c7cf04446e327d26d",
+    "结果/A题/03_生成迁移/首轮生成_v1/样本划分.csv": "fabf97a02caf5934d43bef7b93919e7fe2ada8a25ce03cd3bc08677f782df256",
+    "结果/A题/00_审查修正/逐题复盘_v2/补充核验.json": "3de183db638cc9f91d112e285fb3f23e891203d2c117034809efd5e1546a31a5"
+  },
+  "git_head_at_run": "e2af5966466cbfc37e30d94d398fc07eeda0f0f0",
+  "code_hashes": {
+    "代码/A题/生成迁移/有界生成对照.py": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34",
+    "代码/A题/生成迁移/首轮生成.py": "67f79cf29e46309c6fa7532554649ef98627a6fe2b501bbd1546031f4491b924",
+    "代码/A题/评分预测/基线流程.py": "ae1e1c491a787b1fe891bed5bb6e923532147127eaceb4f0f66062333559c12e",
+    "代码/A题/数据处理/准备数据.py": "78bf064064a86191bafd1ac5f504d60afd645f973502bd93ee28779fe38b7d0b"
+  },
+  "spectra_count": 6300,
+  "old_spectra_preserved": 4200,
+  "physical_feasibility_claimed": false,
+  "migration_executed": false,
+  "evaluation_type": "adapted_after_v1_same_dataset_exploratory_only",
+  "artifacts": {
+    "候选谱.npz": "1b24267c00e5f525e5af241877500ff0d990c6ede3436bebcbc89e58541e6e85",
+    "候选谱索引.csv": "0f011353ccfc6d8771706ec7efcfa44905ddde43e8530512eb149ae68912a5d0",
+    "全量有界模型.joblib": "61901ec003dc0e3437e9b90eab75a5f4046d810ceb14b2b7fda689e6e5de959f",
+    "内部支持域划分.csv": "80b6b523b11512cf7857736d3421d12bb4edd7f6da9c98081e94ee53e7f15569",
+    "感官画像汇总.csv": "f7189c92e04e917549b2c65447cc43f7f61bf28d04c28e26dbe4f6958febd324",
+    "支持域阈值.csv": "1b742655cbcabaf6a59fcfa03d23b17abd1aca0b0f26ab3f6953232644222f01",
+    "校准得分.csv": "494a7b496906ec57529ffad28eb2e315837fe88f06d8a9646e3807988b07a0e4",
+    "统一留出评价.csv": "8b8e6e89463877157394c02c00d5fc00339fa34ac51868fd485a58b613afdc8e",
+    "逐字段分布误差.csv": "ddc7caff12e3d03599e8417a163cd678d19552cdb46fcf3ecc8eedd255dc6367"
+  }
+}
