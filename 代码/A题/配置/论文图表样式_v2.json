@@ -1,0 +1,41 @@
+{
+  "version": "学术配色_v2",
+  "seed_color": "#3569A8",
+  "palette_source": "用户2026-10-25最新选择：红、蓝、绿、黄；ColorSpace仅作选色流程参考",
+  "colors": {
+    "primary": "#3569A8",
+    "secondary": "#2A8C70",
+    "warning": "#C44E52",
+    "accent": "#D6A739",
+    "baseline": "#8A949E",
+    "text": "#27313D",
+    "background": "#FFFFFF",
+    "grid": "#E6EBEF",
+    "light": "#F7FAFC",
+    "deep": "#173B63"
+  },
+  "fonts": [
+    "Microsoft YaHei",
+    "SimHei",
+    "Arial",
+    "DejaVu Sans"
+  ],
+  "font_size": 9,
+  "tick_size": 8,
+  "axes_linewidth": 0.7,
+  "line_width": 1.5,
+  "grid_linewidth": 0.45,
+  "png_dpi": 300,
+  "table_rules_pt": [
+    1.2,
+    0.6,
+    1.2
+  ],
+  "embedded_figure_titles": false,
+  "embedded_table_captions": false,
+  "table_vertical_rules": false,
+  "data_policy": "读取已核验结果，不重训、不改变实验数值；旧图及实验哈希保留",
+  "q2_stability_version": "1000次当前统一结果；旧200次只作为明确标记的对照",
+  "output_dir": "结果/A题/04_论文图表/学术配色_v2",
+  "table_policy": "仅在正式Word/LaTeX论文中直接排版三线表；本轮不生成任何表格图片、HTML或LaTeX表格"
+}

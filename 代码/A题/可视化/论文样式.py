@@ -3,23 +3,30 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from cycler import cycler
+import json
+from pathlib import Path
 
-BLUE = "#26799E"
-ORANGE = "#C77936"
-GRAY = "#909AA4"
-TEAL = "#378C84"
+CONFIG = json.loads((Path(__file__).resolve().parents[1]/'配置/论文图表样式_v2.json').read_text(encoding='utf-8'))
+COLORS = CONFIG['colors']
+# BLUE / ORANGE兼容已有调用名称；当前语义为主要结果 / 警示，不再限定色名。
+PRIMARY = BLUE = COLORS['primary']
+ORANGE = COLORS['warning']
+GRAY = COLORS['baseline']
+TEAL = COLORS['secondary']
 
 def configure():
     plt.rcParams.update({
-        "font.sans-serif": ["Microsoft YaHei", "SimHei", "DejaVu Sans"],
+        "font.family": "sans-serif", "font.sans-serif": CONFIG['fonts'],
         "axes.unicode_minus": False, "svg.fonttype": "none", "pdf.fonttype": 42,
-        "figure.dpi": 140, "savefig.dpi": 300, "font.size": 10,
+        "figure.dpi": 140, "savefig.dpi": CONFIG['png_dpi'], "font.size": CONFIG['font_size'],
+        "xtick.labelsize": CONFIG['tick_size'], "ytick.labelsize": CONFIG['tick_size'],
+        "axes.linewidth": CONFIG['axes_linewidth'], "lines.linewidth": CONFIG['line_width'],
         "axes.spines.top": False, "axes.spines.right": False,
-        "axes.edgecolor": "#909AA4", "axes.labelcolor": "#283340",
-        "xtick.color": "#46525E", "ytick.color": "#46525E",
+        "axes.edgecolor": GRAY, "axes.labelcolor": COLORS['text'], "text.color": COLORS['text'],
+        "xtick.color": COLORS['text'], "ytick.color": COLORS['text'],
         "axes.prop_cycle": cycler(color=[BLUE, ORANGE, TEAL, GRAY]),
         "legend.frameon": False, "axes.axisbelow": True,
-        "grid.color": "#E4E8EC", "grid.linewidth": .6,
+        "grid.color": COLORS['grid'], "grid.linewidth": CONFIG['grid_linewidth'],
         "figure.facecolor": "white", "axes.facecolor": "white",
     })
 

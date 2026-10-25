@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "figures_checked": 12,
+  "image_files_checked": 36,
+  "source_files_checked": 14,
+  "tables_generated": 0,
+  "font_layout_warning_count": 0,
+  "checks": [
+    {
+      "figure": "阶段比较与缺失压力",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "逐维改善与失败",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "代表维度折外预测",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "逐风格配对误差",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "保守预测逐维对照",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "两种相对等级交叉分布",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "化合物相关网络",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "相关阈值敏感性",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "逐维候选稳定性",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "重点候选模拟误差",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "单体与相关组稳定性",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    },
+    {
+      "figure": "预测能力与集合稳定性",
+      "png_300dpi": true,
+      "svg_parsed": true,
+      "pdf_embedded_font_count": 2
+    }
+  ],
+  "verifier_sha256": "a658b8832db673c5ca8e0e63e7c26c82550e4d7f64d12f490cae02687000c4b4"
+}

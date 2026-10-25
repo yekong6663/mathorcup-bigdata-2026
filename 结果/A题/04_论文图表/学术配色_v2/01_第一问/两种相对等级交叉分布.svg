@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="395.545222pt" height="339.59952pt" viewBox="0 0 395.545222 339.59952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-25T09:24:45.586300</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 339.59952 
+L 395.545222 339.59952 
+L 395.545222 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 32.234824 303.532508 
+L 328.567332 303.532508 
+L 328.567332 7.2 
+L 32.234824 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p0427961e1e)">
+    <image xlink:href="data:image/png;base64,
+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mAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAICYBgAAAADTskwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAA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pAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAgpgEAAADAtCzTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgEtMAAAAAIBLTAAAAACAS0wAAAAAgGtbjZuu3AAAAluPjp8u5T4C93Dm76QdZLMs0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAACIxDQAAAAAiMQ0AAAAAIjENAAAAAAQ0wAAAABgWpZpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQiWkAAAAAEIlpAAAAABCJaQAAAAAQDetxs62PAQAAAPb1+48UwXJZpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAEAkpgEAAABAJKYBAAAAQCSmAQAAAICYBgAAAADTskwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACASEwDAAAAgEhMAwAAAIBITAMAAACAo+YvPa0yL2cvdP0AAAAASUVORK5CYII=" id="imagee6c25873e1" transform="scale(1 -1) translate(0 -296.4)" x="32.16" y="-7.19952" width="296.4" height="296.4"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mc5bb96c77a" d="M 0 0 
+L 0 3 
+" style="stroke: #27313d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc5bb96c77a" x="53.401432" y="303.532508" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="53.401432" y="316.528602" transform="rotate(-0 53.401432 316.528602)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mc5bb96c77a" x="95.734647" y="303.532508" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="95.734647" y="316.528602" transform="rotate(-0 95.734647 316.528602)">1</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mc5bb96c77a" x="138.067863" y="303.532508" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="138.067863" y="316.528602" transform="rotate(-0 138.067863 316.528602)">2</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mc5bb96c77a" x="180.401078" y="303.532508" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="180.401078" y="316.528602" transform="rotate(-0 180.401078 316.528602)">3</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mc5bb96c77a" x="222.734294" y="303.532508" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="222.734294" y="316.528602" transform="rotate(-0 222.734294 316.528602)">4</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mc5bb96c77a" x="265.067509" y="303.532508" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="265.067509" y="316.528602" transform="rotate(-0 265.067509 316.528602)">5</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mc5bb96c77a" x="307.400725" y="303.532508" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="307.400725" y="316.528602" transform="rotate(-0 307.400725 316.528602)">6</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="180.401078" y="330.118758" transform="rotate(-0 180.401078 330.118758)">方案A：七等分相对等级</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <defs>
+       <path id="m8a265fc099" d="M 0 0 
+L -3 0 
+" style="stroke: #27313d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m8a265fc099" x="32.234824" y="282.365901" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #27313d" x="25.734824" y="285.613947" transform="rotate(-0 25.734824 285.613947)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m8a265fc099" x="32.234824" y="240.032685" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #27313d" x="25.734824" y="243.280732" transform="rotate(-0 25.734824 243.280732)">1</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m8a265fc099" x="32.234824" y="197.69947" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #27313d" x="25.734824" y="200.947516" transform="rotate(-0 25.734824 200.947516)">2</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m8a265fc099" x="32.234824" y="155.366254" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #27313d" x="25.734824" y="158.614301" transform="rotate(-0 25.734824 158.614301)">3</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m8a265fc099" x="32.234824" y="113.033039" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #27313d" x="25.734824" y="116.281086" transform="rotate(-0 25.734824 116.281086)">4</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m8a265fc099" x="32.234824" y="70.699823" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #27313d" x="25.734824" y="73.94787" transform="rotate(-0 25.734824 73.94787)">5</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m8a265fc099" x="32.234824" y="28.366608" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #27313d" x="25.734824" y="31.614655" transform="rotate(-0 25.734824 31.614655)">6</text>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="14.762813" y="155.366254" transform="rotate(-90 14.762813 155.366254)">方案B：尾端稀少相对等级</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 32.234824 303.532508 
+L 32.234824 7.2 
+" style="fill: none; stroke: #8a949e; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 32.234824 303.532508 
+L 328.567332 303.532508 
+" style="fill: none; stroke: #8a949e; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="53.401432" y="284.600276" transform="rotate(-0 53.401432 284.600276)">2.8%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="53.401432" y="242.26706" transform="rotate(-0 53.401432 242.26706)">2.6%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="95.734647" y="242.26706" transform="rotate(-0 95.734647 242.26706)">1.6%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="95.734647" y="199.933845" transform="rotate(-0 95.734647 199.933845)">3.3%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="138.067863" y="199.933845" transform="rotate(-0 138.067863 199.933845)">7.3%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="138.067863" y="157.600629" transform="rotate(-0 138.067863 157.600629)">2.8%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="180.401078" y="157.600629" transform="rotate(-0 180.401078 157.600629)">22.0%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="222.734294" y="157.600629" transform="rotate(-0 222.734294 157.600629)">5.9%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="222.734294" y="115.267414" transform="rotate(-0 222.734294 115.267414)">24.6%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="265.067509" y="115.267414" transform="rotate(-0 265.067509 115.267414)">15.5%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="265.067509" y="72.934198" transform="rotate(-0 265.067509 72.934198)">6.9%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="307.400725" y="72.934198" transform="rotate(-0 307.400725 72.934198)">4.5%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="307.400725" y="30.600983" transform="rotate(-0 307.400725 30.600983)">0.3%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 346.112203 281.30757 
+L 358.706335 281.30757 
+L 358.706335 29.424938 
+L 346.112203 29.424938 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_8">
+     <g id="line2d_15">
+      <defs>
+       <path id="m1448f21a3b" d="M 0 0 
+L 3 0 
+" style="stroke: #27313d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#m1448f21a3b" x="358.706335" y="281.30757" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #27313d" x="365.206335" y="284.555617" transform="rotate(-0 365.206335 284.555617)">0</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m1448f21a3b" x="358.706335" y="230.128557" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #27313d" x="365.206335" y="233.376604" transform="rotate(-0 365.206335 233.376604)">5</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m1448f21a3b" x="358.706335" y="178.949543" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #27313d" x="365.206335" y="182.19759" transform="rotate(-0 365.206335 182.19759)">10</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m1448f21a3b" x="358.706335" y="127.77053" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #27313d" x="365.206335" y="131.018577" transform="rotate(-0 365.206335 131.018577)">15</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m1448f21a3b" x="358.706335" y="76.591517" style="fill: #27313d; stroke: #27313d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #27313d" x="365.206335" y="79.839564" transform="rotate(-0 365.206335 79.839564)">20</text>
+     </g>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #27313d" x="386.06446" y="155.366254" transform="rotate(-90 386.06446 155.366254)">折外目标预测占比（%）</text>
+    </g>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAADUAAAQZCAYAAABlx0IuAAAHbElEQVR4nO3dgYlbQRAE0XLR+adrMAZdFOKYYl8EB+vW9P+jlf/8/ff/Q4wESZAE7ZNLFM2TkiAJ2odeqCRIgiRob04dIUEStN6UonlSEiRBIzioJEiCJGjBSJE8KQmSIAla8HOC5ElJkATtE5y+EiRBErRgpEielARJ0IKRInlSEiRBe93vCAmSoL05dYQESdCC37cieVISJEF73e8ICZKgBccUyZOSIAnae5d+hARJkATt3co5QoIkaG/4HiFBErSXqSMkSIL2ut8REiRBe0u3IyRIgvYWBEdIkATtLbKPkCAJ2ntHcYQESdBe9ztCgiRor/sdIUESJEF7hfYICZKgvUJ7hARJ0N7PSx4hQRK0N6eOkCAJ2nueOkKCJGjvZeYREiRBe93vCAmSoL3ud4QESdDeBZYjJEiC9ubUERIkQRK090FxhARJ0AheH5UgCZKgvTl1hARJ0HpTiuZJSZAE7S2yj5AgCdrrfkdIkATtdb8jJEiC9ubUERIkQXvPU0dIkARJkARJkARJ0F6hPUKCJGjv285HSJAE7c2pIyRIgvYydYQESdBe9ztCgiRob04dIUEStPflkCMkSIL2ft30CAmSoL3ud4QESdBe9ztCgiRIgva+mXmEBEnQ3vA9QoIkaO8h8QgJkqC97neEBEnQXvc7QoIkaMEfYiR5UhIkQXvd7wgJkqAFxxTJk5IgCdp773eEBEnQ3gWWIyRIgiRob/geIUEStJepIyRIgvYK7RESJEF7S7cjJEiC9hYER0iQBO0tso+QIAnae0dxhARJ0F73O0KC/O0/4Bv2ut8REiRBe3PqCAmSIAnae0g8QoIkaK/QHiFBEiRBEiRBErTX/Y6QIAna635HSJAE7b3MPEKCJGiv+x0hQRK0d4HlCAmSoL05dYQESdBepo6QIAmSoBG8PipBEiRBe8P3CAmSoPWmFM2TkiAJ2ltkHyFBErTX/Y6QIAna635HSJAE7XW/IyRIgva63xESJEESJEESJEF73e8ICZIgCdp78XKEBEnQ3kPiERIkQXuF9ggJkqC97neEBEnQXvc7QoIkaO9G9hESJEEL3gkjeVISJEF73e8ICZKgve53hARJ0N6cOkKCJEiCFnxGJHlSEiRBe4vsIyRIgvYK7RESJEF73e8ICZKgve53hARJ0N4i+4jkPz8J2ut+R0iQBO11vyMkSIL25tQREiRBe+/Sj5AgCZKgvUJ7hARJ0F6hPUKCJGiv0B4hQRK0918KHiFBErQ3p46QIAnay9QREiRBezeyj5AgCdqbU0dIkATtvUs/QoIkaG/ne4QESZAE7RXaIyRIgiRIgiRIgvYK7RESJEF7mTpCgiRoL1NHSJAE7WXqCAmSoL1MHSFBErSXqSMkSIL2MnWEBEnQ3i8xHiFBEiRBezcIjpAgCdortEdIkATtZeoICZKgvUwdIUEStJepIyRIgvYydYQESdDepbAjJEiCRjBUEiRBErTX/Y6QIAna2/keIUESJEF7w/cICZKgvUwdIUEStJepIyTI3/4DvmEvU0dIkAQtuB8geVISJEF7c+oICZKgvUX2ERIkQXtLtyMkSIL2ut8REiRBe5k6QoIkSIL2PiiOkCAJ2svUERIkQXtLtyMkSIL25tQREiRBe0u3IyRIgvbm1BESJEF7i+wjJEiC9ubUERIkQXuZOkKCJGgvU0dIkARJ0N7S7QgJkqC94XuEBEnQ3tLtCAmSoL05dYQESdBepo6QIAnaW2QfIUEStDenjpAgCdp7l36EBEnQ3pw6QoIkaC9TR0iQBEnQ3tLtCAmSoL3he4QESdBepo6QIAnay9QREiRBe4vsIyRIgvaWbkdIkATtdb8jJEiC9jJ1hARJ0F6mjpAgCdrb+R4hQRIkQXvD9wgJkqC9TB0hQRK0l6kjJEiC9qFHgiRIgvbm1BESJEF7mTpCgiRoL1NHSJAE7S3djpAgCdqbU0dIkATtZeoICZIgCdr7oDhCgiRob+l2hARJ0N6cOkKCJGgvU0dIkATtZeoICZKgvaXbERIkQXtz6ggJkqC9TB0hQRK096txR0iQBO3NqSMkSIIkaO9nkI+QIAnaG75HSJAE7WXqCAmSoL2l2xESJEF7c+oICZKgvUwdIUEStLd0O0KCJGhvTh0hQRK0l6kjJEiC9na+R0iQBEnQ3vA9QoIkaG/pdoQESdDenDpCgiRoL1NHSJAE7S3djpAgCdqbU0dIkATtZeoICZKgvUwdIUES9BbZV0iQBO3NqSMkSIIkaG+RfYQESdDeguAICZKgvUJ7hARJ0F6mjpAgCdrL1BESJEF7mTpCgiRoL1NHSJAE7d3IPkKCJGhvP3WEBEnQ3n7qCAmSIAnae0g8QoIkaC9TR0iQBO1l6ggJkqC9TB0hQRK0l6kjJEiC9pZuR0iQBO0t3Y6QIAnaW7odIUEStPc8dYQESdBepo6QIAnay9QREiRBErT3QXGEBEnQXqaOkCAJ2svUERIkQYMPNRIkQRK0t3Q7QoIkaK/7HSFBErSXqSMkSIL2MnWEBPnbf8A3/AAyFkP63xVqRQAAAABJRU5ErkJggg==" id="imageac0cad974b" transform="scale(1 -1) translate(0 -251.76)" x="346.08" y="-29.28" width="12.72" height="251.76"/>
+   <g id="LineCollection_1"/>
+   <g id="patch_6">
+    <path d="M 346.112203 281.30757 
+L 352.409269 281.30757 
+L 358.706335 281.30757 
+L 358.706335 29.424938 
+L 352.409269 29.424938 
+L 346.112203 29.424938 
+L 346.112203 281.30757 
+z
+" style="fill: none; stroke: #8a949e; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0427961e1e">
+   <rect x="32.234824" y="7.2" width="296.332508" height="296.332508"/>
+  </clipPath>
+ </defs>
+</svg>
