@@ -1,0 +1,88 @@
+{
+  "status": "pilot_completed_pending_independent_check",
+  "config": {
+    "version": "q3-generation-pilot-v1",
+    "output_dir": "结果/A题/03_生成迁移/首轮生成_v1",
+    "outer_seeds": [
+      2026102501,
+      2026102502
+    ],
+    "outer_folds": 3,
+    "styles": [
+      "Tripel",
+      "Kriek",
+      "Lambic"
+    ],
+    "samples_per_style": 100,
+    "pca_components": 5,
+    "mean_shrinkage_kappa": 15,
+    "covariance_diagonal_weight": 0.5,
+    "covariance_epsilon": 1e-06,
+    "projection_seed": 2026102503,
+    "projection_count": 64,
+    "final_seed": 2026102504,
+    "support_nn_quantile": 0.95,
+    "q1_fixed_spec": {
+      "family": "ridge",
+      "alpha": 1000,
+      "indicator": true,
+      "clip_quantiles": [
+        0.01,
+        0.99
+      ]
+    },
+    "model_selection": "none_fixed_pilot_configuration_not_best_model_claim",
+    "feature_scale": "supplied_1csv_coordinate_no_unverified_inverse_transform",
+    "derived_policy": "joint_statistical_model_only_unknown_formulas_not_physical_validation",
+    "physical_policy": "unknown_conditions_never_automatic_pass",
+    "interpretation": "exploratory_internal_validation_after_prior_full_dataset_method_development",
+    "migration_status": "not_in_this_generation_pilot"
+  },
+  "config_sha256": "47635306c5aeaad1d5cef0f2248dda4121788b728dba99558f9576bdb760436b",
+  "git_head_at_run": "ed15c4f5a5f3e3f58983caad4416544e165d94c9",
+  "source_hashes": {
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "赛题/A题/附件/8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "学习/A题原始数据核验/2024_原始补充数据.xlsx": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474",
+    "结果/A题/00_审查修正/逐项修订_v1/第一问逐目标使用提示.csv": "7d3e7d930b612b3a588d4fc98fbf8d4d8f7dd631985fb581a3a119a0ae04cdc7"
+  },
+  "code_hashes": {
+    "代码/A题/生成迁移/首轮生成.py": "67f79cf29e46309c6fa7532554649ef98627a6fe2b501bbd1546031f4491b924",
+    "代码/A题/评分预测/基线流程.py": "ae1e1c491a787b1fe891bed5bb6e923532147127eaceb4f0f66062333559c12e",
+    "代码/A题/数据处理/准备数据.py": "78bf064064a86191bafd1ac5f504d60afd645f973502bd93ee28779fe38b7d0b"
+  },
+  "environment": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026",
+  "elapsed_seconds": 3.018018000000666,
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "openpyxl": "3.1.5"
+  },
+  "field_status_counts": {
+    "not_in_calibrated_sheet": 161,
+    "positive_pairs_all_match_log10": 37,
+    "positive_pair_exceptions_identity": 32,
+    "positive_pairs_all_match_identity": 1
+  },
+  "calibration_source_differences": 0,
+  "calibration_exceptions": 80,
+  "spectra_rows": 4200,
+  "physical_success_claimed": false,
+  "migration_executed": false,
+  "artifacts": {
+    "候选谱.npz": "36a0e38699ff1bb0cc406a11e78a49293877573e22ac6b2a0cf5017821727242",
+    "候选谱索引.csv": "1e36df88f1b14291bd39813e58fa98f36b1af4e57726339c7cf04446e327d26d",
+    "全量先导模型.joblib": "3eace9bc1d120cb7a5a7b0e3ca0711d76cd39a9aa4723a9239c314f965c65050",
+    "同折预测器误差.csv": "c9efd124202a31827ccf8ad78d9fd19ba9b60504fbfbacb1916657b1f206b9ac",
+    "字段合同.csv": "576f3b7f6c17b4bec41d675c99b410186d28f6ebe77a0159847dcb8437883dcf",
+    "感官画像汇总.csv": "82b538c88617f5a5cbdd849facee3b938b7482282a0afb849d2b7409d279578a",
+    "拟合摘要.csv": "0a2a31377578ba275cf4800cb5c1d20c73ef4bf65eb1c970eb544a414febc4a2",
+    "指定缺陷核验入口.csv": "ab16fba70ace6e356a204ee6cc61b9db9968f956a13cf2f32decbe007659b574",
+    "样本划分.csv": "fabf97a02caf5934d43bef7b93919e7fe2ada8a25ce03cd3bc08677f782df256",
+    "留出分布评价.csv": "5eca265aaec676dea4909c5c3c0fa26a0d59c3f52b782aa11b795ba156e38148",
+    "附件校准例外.csv": "218c613b5946aae1b6288445c5b780ab1c1b424c511c759edeb1eb31c17f4dcd"
+  }
+}

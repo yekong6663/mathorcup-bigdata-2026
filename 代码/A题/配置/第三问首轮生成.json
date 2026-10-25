@@ -1,0 +1,23 @@
+{
+  "version": "q3-generation-pilot-v1",
+  "output_dir": "结果/A题/03_生成迁移/首轮生成_v1",
+  "outer_seeds": [2026102501, 2026102502],
+  "outer_folds": 3,
+  "styles": ["Tripel", "Kriek", "Lambic"],
+  "samples_per_style": 100,
+  "pca_components": 5,
+  "mean_shrinkage_kappa": 15,
+  "covariance_diagonal_weight": 0.5,
+  "covariance_epsilon": 0.000001,
+  "projection_seed": 2026102503,
+  "projection_count": 64,
+  "final_seed": 2026102504,
+  "support_nn_quantile": 0.95,
+  "q1_fixed_spec": {"family": "ridge", "alpha": 1000, "indicator": true, "clip_quantiles": [0.01, 0.99]},
+  "model_selection": "none_fixed_pilot_configuration_not_best_model_claim",
+  "feature_scale": "supplied_1csv_coordinate_no_unverified_inverse_transform",
+  "derived_policy": "joint_statistical_model_only_unknown_formulas_not_physical_validation",
+  "physical_policy": "unknown_conditions_never_automatic_pass",
+  "interpretation": "exploratory_internal_validation_after_prior_full_dataset_method_development",
+  "migration_status": "not_in_this_generation_pilot"
+}

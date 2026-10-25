@@ -1,0 +1,6 @@
+﻿feature,role,unit_metadata,chemical_name,threshold_mean_metadata,threshold_median_metadata,transformation,transform_status,positive_pairs,exceptions,zero_calibrated,source_version_differences,derived_formula,generation_scale,physical_check_status,evidence
+DMS,measured_or_aggregate,ug/L,Dimethyl sulfide,17.25,19.0,log10,positive_pairs_all_match_log10,249.0,0.0,1.0,0.0,not_applicable_or_not_identified,supplied_coordinate,information_insufficient,8.xlsx/Sensory thresholds; positive-pair comparison only
+X4VG,measured_or_aggregate,mg/L,4-vinylguaiacol,0.206333333,0.2,log10,positive_pairs_all_match_log10,82.0,0.0,168.0,0.0,not_applicable_or_not_identified,supplied_coordinate,information_insufficient,8.xlsx/Sensory thresholds; positive-pair comparison only
+X2.3.butanedione,measured_or_aggregate,mg/L,Diacetyl,0.29925,0.09,identity,positive_pair_exceptions_identity,241.0,3.0,9.0,0.0,not_applicable_or_not_identified,supplied_coordinate,information_insufficient,8.xlsx/Sensory thresholds; positive-pair comparison only
+X.E..2.nonenal,measured_or_aggregate,mg/L,E-2-nonenal,,,identity,positive_pair_exceptions_identity,249.0,2.0,0.0,0.0,not_applicable_or_not_identified,supplied_coordinate,information_insufficient,8.xlsx/Sensory thresholds; positive-pair comparison only
+Stale hops,sensory_not_unique_chemical,,,,,,,,,,,,,information_insufficient,
