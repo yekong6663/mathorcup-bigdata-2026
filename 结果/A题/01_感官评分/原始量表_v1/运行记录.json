@@ -1,0 +1,38 @@
+{
+  "status": "completed",
+  "raw_scale_verified": true,
+  "elapsed_seconds": 7.197231999998621,
+  "final_spec": {
+    "family": "pls",
+    "components": 10,
+    "indicator": true,
+    "clip_quantiles": [
+      0.01,
+      0.99
+    ]
+  },
+  "config_sha256": "1b695ac4e4f12499478d6e42df347040ce0d5a0289f872f6b7394d55de966066",
+  "source_audit_sha256": "f27c21e9c00a9c5174d117ae2cfe14c098e3e59acb7a71de7b0bff4c171bdbe0",
+  "source_x_sha256": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+  "oof_selected_rows": 25000,
+  "code_sha256": {
+    "代码/A题/评分预测/原始量表建模.py": "d7046872cd844917a71944cbe3d60a86cb7c3188e021ca4638575dad5ed101a0",
+    "代码/A题/评分预测/基线流程.py": "ae1e1c491a787b1fe891bed5bb6e923532147127eaceb4f0f66062333559c12e"
+  },
+  "artifacts": {
+    "主范围各真实等级表现.csv": "57bf97fa2ae696bee462a9b72803e8231c4584bd9c6787ecf6369985b6b35d52",
+    "全量内层候选误差.csv": "e5c59f05f2db04901a6a712504aa35960d9de999fe7f681912e3b8ff62ab7ba1",
+    "全量内层划分.csv": "f4154984a76d01d4a0824fb12f4a83be1f8599c75e9347c528c19af50ad5f115",
+    "全量拟合真实量表评分.csv": "a71fc2585bfd35ad03e98d3b983a931481ef233f0a2f62a29f25d0fda517071c",
+    "内层候选误差.csv": "b5da6b1e4b9310256bc636fa8de0283aa07d6a5dc77d6a134ce5a02b9f9dd524",
+    "内层样本划分.csv": "08dfc27d87ccb925d2fa3a94cc5b7058deec6ba946c58c0315024a89b77dc0b9",
+    "各模型原始量表折外预测.csv": "e6815a081783dbddf99d795344af934eaac008ce9f75a2f7d7ab9fcaf8646fa7",
+    "外层样本划分.csv": "6d0bcf37272ebc26c01bf5b2af1c120008fc529c37083ce9f0d5f5ce1ab2d926",
+    "外层选择.csv": "1ad4f6d843f643ed8394f17a54bedc76034601844420f30cfd1039fa710dce99",
+    "折内预处理参数.json": "06ef11ee131a10d66f33bfb48350ccc492a9fcca9fdd43c41e219cf3956e818e",
+    "模型汇总.csv": "f2ba375d068087a3a0cfe8b53c37c383ad44bcf016fa88fd5125ce686e9d5e08",
+    "真实量表感官预测模型.joblib": "d207a391aeda5d41c8a00914aeb62c4a7107b01c73a12ee8bb4f66a126058a58",
+    "真实量表缺失压力测试.csv": "4fc753dbca3a2ba58f6e79c0d0be6c43909c5f71c1eaed31c44ee6d38192a73d",
+    "逐轮逐维指标.csv": "2e146426f3deab7be8a85959e13c67a361862bfa31f25bfd8801a896c2692be6"
+  }
+}

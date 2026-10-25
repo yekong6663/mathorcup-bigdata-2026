@@ -1,0 +1,10 @@
+{
+  "model_sha256": "d207a391aeda5d41c8a00914aeb62c4a7107b01c73a12ee8bb4f66a126058a58",
+  "input_sha256": "11bf8ae715bc79cfb4276c9d3f567ccc61d87abcfb25459311a26469e06af018",
+  "missing_columns": [],
+  "missing_targets": [
+    "A_acetaldehyde_unmapped",
+    "F_acetaldehyde_unmapped"
+  ],
+  "grade_semantics": "nearest_integer_half_up_of_predicted_panel_mean"
+}

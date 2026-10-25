@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "source_version": "Zenodo v4 23624915",
+    "ratings": 2197,
+    "tasters": 16,
+    "beers": 250,
+    "targets": 50,
+    "individual_score_cells": 109850,
+    "raw_integer_range": [
+      0,
+      6
+    ],
+    "raw_missing": 0,
+    "identity_fingerprint_targets": 38,
+    "identity_matched_beers": 250,
+    "max_identity_error": 2.8338009281556642e-08,
+    "min_second_match_distance": 0.500252014826208,
+    "disjoint_19_dimension_identity_checks_passed": true,
+    "direct_id_join_correct_beers": 0,
+    "score_label_cells": 12500,
+    "minimum_ratings_per_beer": 3,
+    "maximum_ratings_per_beer": 31,
+    "distinct_repeated_trials_extra_rows": 98,
+    "constant_taster_target_pairs": 15,
+    "unresolved_z_constant_convention_targets": 12,
+    "record_vs_rater_mean_abs_difference": 0.00322263801070005,
+    "record_vs_rater_max_abs_difference": 0.4605128205128204,
+    "raw_scale_verified": true,
+    "all_old_z_inverse_parameters_verified": false,
+    "missing_targets": [
+      "A_acetaldehyde_unmapped",
+      "F_acetaldehyde_unmapped"
+    ]
+  },
+  "source_sha256": "78525c8cbbbd498578c451b06641969a20ada87d0fe4c67fe1e634ad34569628",
+  "attachment_y_sha256": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+  "code_sha256": "d350595f37cc8b1e00da718f2978b2224a6b2b5f699890e0212ded320753c8ff",
+  "artifacts": {
+    "匿名样本身份映射.csv": "f1ea077c3fd108d7da22c4ad67763acdf8151792378b1d153076f179023c0899",
+    "标准化重建诊断.csv": "94df641cf194f048b12ac546312d70bc52a4d8f9a2f2c0bc578151cd0805234c",
+    "真实0至6评分均值宽表.csv": "db34987d4a453c309cf975efa9ace2a5f263d6284f14177bb75eb35b2a21fd03",
+    "真实0至6评分标签长表.csv": "edb08a1df8dca3fd34e752b0f1888de9337a992c660286c9e52d4be596964e78",
+    "逐品评者中心尺度.csv": "375e574c0e73a23a9dd61739696a5f59d535e99ca889a43bc7584abf1e8a004d"
+  }
+}

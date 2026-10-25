@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "summary": {
+    "scope": "Aroma_Taste_45_two_oof_mean",
+    "mae_0_6": 0.4527654599193792,
+    "grade_accuracy": 0.5770666666666666,
+    "grade_within_one": 0.9583111111111111,
+    "scored_beers": 250,
+    "main_targets": 45,
+    "all_supervised_targets": 50,
+    "missing_targets": 2,
+    "warning": "等级基于真实量表品评均分；不是逐人整数评分准确率。两轮折外均值的指标不等于逐轮指标均值。"
+  },
+  "source_oof_sha256": "e6815a081783dbddf99d795344af934eaac008ce9f75a2f7d7ab9fcaf8646fa7",
+  "code_sha256": "0a8a0c38ec4c3423e340648c46c5074a811ec4b744e04638b5a7c5cdb2dc1cbd",
+  "artifacts": {
+    "附件样本真实量表评分长表.csv": "306bee081763c5045df7e81ed64b4c21bf68e9e0b1046bef66cc5acd24796e16",
+    "原始量表逐目标使用提示.csv": "90ffc819cd7285838d75f6ccb4da5bc10be3a0dbf62d0ff2bccb41bb954d9c0b",
+    "附件样本45维连续评分.csv": "16281a23df73808f69e545f67ba415e00c74449e111e7ba037d42ab92fb0dca8",
+    "附件样本45维整数等级.csv": "34426c3b0a96e51a96cd92b2409a53e8511e17788d6d58676787a02a13a44c01"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "test_rows_are_not_competition_results": true,
+  "prediction_kinds_checked": 3,
+  "missing_column_checked": "acetaldehyde",
+  "rounding_boundary_checks_passed": true,
+  "overwrite_prevented": true,
+  "code_sha256": "d4630ece34c43576b3d46845ce70681641939fe99ce139f9652040da42ef22f4"
+}

@@ -1,0 +1,23 @@
+{
+  "protocol_version": "q1-raw-score-v1",
+  "output_dir": "结果/A题/01_感官评分/原始量表_v1",
+  "source_audit_dir": "结果/A题/01_感官评分/原始评分来源_v4",
+  "reuse_outer_folds": "结果/A题/01_感官评分/稳健_v2/外层样本划分.csv",
+  "primary_scope": "Aroma_Taste_45",
+  "selection_metric": "macro_MAE_in_observed_panel_mean_0_6",
+  "inner_folds": 3,
+  "ridge_alphas": [10.0, 100.0, 1000.0],
+  "pls_components": [2, 5, 10],
+  "missing_indicator_variants": [true],
+  "compare_training_quantile_clipping": true,
+  "final_inner_seed": 2026102606,
+  "inner_seed_base": 2026102506,
+  "clip_prediction": [0.0, 6.0],
+  "integer_grade_rule": "floor(clipped_panel_mean_prediction + 0.5)",
+  "aggregation": "equal_observation_mean_including_distinct_repeat_trials",
+  "mask_rates": [0.1, 0.2],
+  "mask_repeats": 3,
+  "stress_seed": 2026102519,
+  "scope_note": "50维训练，45个Aroma/Taste维度作为内层选择和主评价；缺失的两项乙醛不伪造。品评者均分为聚合敏感性备选。",
+  "validation_note": "复用既有两轮5折啤酒级外层划分，原始品评记录先按啤酒聚合；不把2197条品评当独立啤酒。不将本次探索性内部CV称为新独立测试。"
+}

@@ -1,0 +1,15 @@
+﻿candidate,spec,raw_primary_mae
+0,"{""family"": ""median""}",0.516463217897781
+1,"{""family"": ""mean""}",0.5456212223074706
+2,"{""alpha"": 10.0, ""family"": ""ridge"", ""indicator"": true}",0.5940144845753719
+3,"{""alpha"": 100.0, ""family"": ""ridge"", ""indicator"": true}",0.4862456460614959
+4,"{""alpha"": 1000.0, ""family"": ""ridge"", ""indicator"": true}",0.4779029754415197
+5,"{""components"": 2, ""family"": ""pls"", ""indicator"": true}",0.506367753035748
+6,"{""components"": 5, ""family"": ""pls"", ""indicator"": true}",0.48167141646500716
+7,"{""components"": 10, ""family"": ""pls"", ""indicator"": true}",0.47288165778089863
+8,"{""alpha"": 10.0, ""clip_quantiles"": [0.01, 0.99], ""family"": ""ridge"", ""indicator"": true}",0.5715238951853703
+9,"{""alpha"": 100.0, ""clip_quantiles"": [0.01, 0.99], ""family"": ""ridge"", ""indicator"": true}",0.4707925297549336
+10,"{""alpha"": 1000.0, ""clip_quantiles"": [0.01, 0.99], ""family"": ""ridge"", ""indicator"": true}",0.46977130656691524
+11,"{""clip_quantiles"": [0.01, 0.99], ""components"": 2, ""family"": ""pls"", ""indicator"": true}",0.5026708834023593
+12,"{""clip_quantiles"": [0.01, 0.99], ""components"": 5, ""family"": ""pls"", ""indicator"": true}",0.4731114571063846
+13,"{""clip_quantiles"": [0.01, 0.99], ""components"": 10, ""family"": ""pls"", ""indicator"": true}",0.4593958582808372
