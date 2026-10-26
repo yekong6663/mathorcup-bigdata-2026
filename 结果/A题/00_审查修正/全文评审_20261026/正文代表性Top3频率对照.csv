@@ -1,0 +1,16 @@
+﻿target,rank,feature,frequency_200,frequency_1000
+acidity,1,lactic_acid.mg.L.,1.0,1.0
+acidity,2,acetic_acid.g.L.,0.765,0.761
+acidity,3,perillyl.acetate,0.115,0.12
+bitternes,1,ethyl_octanoate,0.86,0.846
+bitternes,2,cis.dihydro.beta.terpineol,0.735,0.715
+bitternes,3,ethyl_decanoate,0.73,0.726
+X4vg,1,X4VG,1.0,1.0
+X4vg,2,delta.terpinyl.acetate,0.305,0.274
+X4vg,3,ethyl_isovalerate,0.16,0.144
+dms,1,SO2.mg.L.,0.54,0.542
+dms,2,caryophylla.4.12..8.13..dien.5.alpha.ol,0.255,0.263
+dms,3,X.Z..dihydro.apofarnesal,0.09,0.103
+alcohol,1,acetaldehyde,0.815,0.791
+alcohol,2,ethanol..v.v.,0.845,0.824
+alcohol,3,ethyl_hexanoate,0.31,0.376

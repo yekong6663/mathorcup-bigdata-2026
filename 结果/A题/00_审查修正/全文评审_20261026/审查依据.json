@@ -1,0 +1,186 @@
+{
+  "review_type": "evidence_inventory_and_reviewer_assessment_not_full_model_rerun",
+  "git_head": "e6bc54d559753bebf059e0e8949472326e24427b",
+  "source_files": [
+    {
+      "path": "赛题/A题/2026年MathorCup大数据挑战赛-赛道A初赛.pdf",
+      "size": 178332,
+      "sha256": "494025cf76c5d47af576927fcf6cd3a073d61db5842d56aaf0ad4da5f4660a78"
+    },
+    {
+      "path": "赛题/A题/附件/数据说明.txt",
+      "size": 614,
+      "sha256": "40813e273e081ae0dc6d6fa76838c5cdbaa721335df3648b4b29d5f76b6378d7"
+    },
+    {
+      "path": "赛题/2026年MathorCup数学应用挑战赛—大数据挑战赛论文格式及提交规范.pdf",
+      "size": 162444,
+      "sha256": "75beb9a6acbe000bce28b9ded9acfd3cf385a05c32901932e50b3ea851597e41"
+    },
+    {
+      "path": "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md",
+      "size": 54189,
+      "sha256": "4588ab8f65b22aa6844e876b7c7fad95344c88aab9811fd0e9732388b8901611"
+    },
+    {
+      "path": "Deepseek 的建议/07_论文正文初稿v0.1.md",
+      "size": 54253,
+      "sha256": "1a2ddb53e4de791fc90f2f69b3339b5fa810517bd0a9a009e99f5680589cf5d9"
+    },
+    {
+      "path": "Deepseek 的建议/02_现有方案改进建议.md",
+      "size": 39602,
+      "sha256": "a7f6142fc44ca417b95c4dc13497c1f25e1fbeba9e42184f4b5a161630966eda"
+    },
+    {
+      "path": "Deepseek 的建议/09_推进思路系统性复审.md",
+      "size": 25314,
+      "sha256": "7de5af5141afa27ea05124439b6232c3430f325639589dd72da955d4d167dde9"
+    },
+    {
+      "path": "Deepseek 的建议/06_附录C_学习库评委审美提炼.md",
+      "size": 81578,
+      "sha256": "5ee4dc4db9c1e11876487d9d918408fed750d7444268af692820d0b5c9e22dbd"
+    },
+    {
+      "path": "代码/A题/配置/前两问交付与第三问阶段状态.json",
+      "size": 8529,
+      "sha256": "b2e908da82dc2630e13be78a0b9d1a4e9a5f58e8cd2d45ad2af9499e37cd54b6"
+    },
+    {
+      "path": "结果/A题/01_感官评分/原始量表_v1/模型汇总.csv",
+      "size": 1278,
+      "sha256": "f2ba375d068087a3a0cfe8b53c37c383ad44bcf016fa88fd5125ce686e9d5e08"
+    },
+    {
+      "path": "结果/A题/01_感官评分/原始量表_v1/主范围各真实等级表现.csv",
+      "size": 381,
+      "sha256": "57bf97fa2ae696bee462a9b72803e8231c4584bd9c6787ecf6369985b6b35d52"
+    },
+    {
+      "path": "结果/A题/02_化合物风味分析/因果证据补强_v2/第二问Top3_含因果证据边界.csv",
+      "size": 337112,
+      "sha256": "ef0ac3d035b670674b384618291e35a1d96fec679d7d71a406fc101d50143292"
+    },
+    {
+      "path": "结果/A题/03_生成迁移/有界对照_v2/统一留出评价.csv",
+      "size": 10054,
+      "sha256": "8b8e6e89463877157394c02c00d5fc00339fa34ac51868fd485a58b613afdc8e"
+    },
+    {
+      "path": "结果/A题/03_生成迁移/延续创新_v2/方法对照.csv",
+      "size": 2491,
+      "sha256": "47be0fbc3f5197199db72809eefd3141e4d79d8ae2436859bd1b169a530cc067"
+    },
+    {
+      "path": "结果/A题/03_生成迁移/延续创新_v2/等代价汇总.csv",
+      "size": 911,
+      "sha256": "d71881bd3edec8692302c21ae5d237e38ecfbb9e4ee309ccbc0a2eb49b884a2a"
+    },
+    {
+      "path": "结果/A题/03_生成迁移/延续创新_v2/按源谱完整性敏感性.csv",
+      "size": 1303,
+      "sha256": "40519484972ae7a5f875eb8110822f72b4bbee481f65f8786f4ad935e8896dd2"
+    },
+    {
+      "path": "结果/A题/03_生成迁移/延续创新_v2/独立核验.json",
+      "size": 606,
+      "sha256": "9e331d2953e315c02a226ce1bb11b250888eff950781053e0eb57bb631094493"
+    },
+    {
+      "path": "结果/A题/03_生成迁移/延续创新_v2/延续任务验收.json",
+      "size": 4015,
+      "sha256": "87a765ea413b71064a80e11fb3ba717c71f7665006e0ec732c04f2ec21282150"
+    },
+    {
+      "path": "结果/A题/03_生成迁移/题意与阈值复审_v1/阈值分母与未知项汇总.csv",
+      "size": 1401,
+      "sha256": "11c5c9ec9b018398db9bd063202723fc1f47e7d0c52120362fdd949082808f18"
+    },
+    {
+      "path": "代码/A题/README.md",
+      "size": 7237,
+      "sha256": "cb7217b628d95bfc751bedb9d19fb7424c0f39bee029f32dd73b43c3d4c31c34"
+    },
+    {
+      "path": "文档/03_第三问/README.md",
+      "size": 1481,
+      "sha256": "6434d62a2ec793f04c4f35c6d9658ba3c5c991b8c1fe0da031ef640e6897a1cf"
+    },
+    {
+      "path": "文档/00_综合规划与审查/README.md",
+      "size": 2164,
+      "sha256": "d9c336e83d44f3b8a13f97445c7d1833f1185423128de25100705230060307c0"
+    }
+  ],
+  "verified_stage_records": [
+    {
+      "stage": "q1",
+      "hash_match": true,
+      "verification_passed": true,
+      "path": "结果/A题/01_感官评分/原始量表_v1/独立核验.json"
+    },
+    {
+      "stage": "q2",
+      "hash_match": true,
+      "verification_passed": true,
+      "path": "结果/A题/02_化合物风味分析/因果证据补强_v2/独立核验.json"
+    },
+    {
+      "stage": "q3_generation",
+      "hash_match": true,
+      "verification_passed": true,
+      "path": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json"
+    },
+    {
+      "stage": "q3_migration",
+      "hash_match": true,
+      "verification_passed": true,
+      "path": "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json"
+    },
+    {
+      "stage": "q3_continuation",
+      "hash_match": true,
+      "verification_passed": true,
+      "path": "结果/A题/03_生成迁移/延续创新_v2/独立核验.json"
+    },
+    {
+      "stage": "q3_equal_cost",
+      "hash_match": true,
+      "verification_passed": true,
+      "path": "结果/A题/03_生成迁移/延续创新_v2/等代价核验.json"
+    }
+  ],
+  "active_paper_synchronized": true,
+  "abstract_already_contains_qp_gain": true,
+  "q1_primary_mae": 0.4564578585708896,
+  "q1_primary_grade_accuracy": 0.5768888888888888,
+  "q2_evidence_counts": {
+    "探索性/低稳定": 83,
+    "有限": 47,
+    "较充分": 20
+  },
+  "q2_chemical_support": {
+    "未获得该目标的直接描述支持": 91,
+    "风味描述词相符（非机理验证）": 26,
+    "风味描述缺口": 14,
+    "综合感官或物性机制待核实": 12,
+    "来源线索相符（非具体风味支持）": 7
+  },
+  "q3_equal_cost_mean_reduction": 0.6553176579233431,
+  "q3_equal_cost_gain_percentage_points": 8.093370229804288,
+  "physical_feasibility_verified": false,
+  "submission_ready": false,
+  "review_document": "文档/00_综合规划与审查/A题_全文评审视角综合审查与题意对照_20261026.md",
+  "review_document_sha256": "be37306f808cd7e2292309ba513286144e2a4f5b8161ac47530645cb368c9ca2",
+  "requirement_count": 26,
+  "issue_counts": {
+    "high": 7,
+    "medium": 10,
+    "low": 3
+  },
+  "review_local_links": 15,
+  "source_checks_passed": true,
+  "does_not_mean_all_requirements_satisfied": true,
+  "script_sha256": "08b475680abc0ae298df0d9eaaef4951278ee247eeaaf328ddf2ee483852e847"
+}
