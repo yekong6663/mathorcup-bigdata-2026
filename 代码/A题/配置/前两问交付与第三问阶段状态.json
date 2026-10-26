@@ -1,8 +1,8 @@
 {
-  "updated_date_beijing": "2026-10-26",
+  "updated_date_beijing": "2026-10-27",
   "q1_q2_executable_revision_status": "completed_and_verified",
   "verification_record": "结果/A题/00_审查修正/逐项修订_v1/独立核验.json",
-  "prediction_model": "结果/A题/01_感官评分/原始量表_v1/真实量表感官预测模型.joblib",
+  "prediction_model": "结果/A题/01_感官评分/缺失与尾部改进_v1/改进候选模型.joblib",
   "q1_target_usage": "结果/A题/01_感官评分/原始量表_v1/原始量表逐目标使用提示.csv",
   "q2_current_delivery": "结果/A题/02_化合物风味分析/因果证据补强_v2/第二问Top3_含因果证据边界.csv",
   "q2_historical_delivery": "结果/A题/00_审查修正/逐项修订_v1/第二问Top3_附预测限制.csv",
@@ -14,10 +14,10 @@
   "raw_score_0_6_verified": true,
   "raw_score_verified_target_count": 50,
   "raw_score_source": "https://zenodo.org/records/23624915",
-  "q1_current_report": "文档/01_第一问/A题_真实0至6评分来源核实与交付.md",
-  "q1_current_delivery": "结果/A题/01_感官评分/原始量表_v1/附件样本真实量表评分长表.csv",
-  "q1_current_verification": "结果/A题/01_感官评分/原始量表_v1/独立核验.json",
-  "q1_label_semantics": "observed_panel_mean_0_6_with_half_up_integer_grade",
+  "q1_current_report": "文档/01_第一问/A题_乙醛缺项核查与缺失尾部改进结果.md",
+  "q1_current_delivery": "结果/A题/01_感官评分/缺失与尾部改进_v1/附件样本改进折外预测长表.csv",
+  "q1_current_verification": "结果/A题/01_感官评分/缺失与尾部改进_v1/独立核验.json",
+  "q1_label_semantics": "observed_panel_mean_0_6_continuous_and_inner_selected_ordinal_decision",
   "q1_historical_z_model": "结果/A题/01_感官评分/稳健_v2/感官预测模型.joblib",
   "q2_target_scale": "historical_provided_Z_not_new_raw_PLS_explanation",
   "q3_existing_portrait_scale": "raw_panel_mean_0_6_fold_matched_refit_verified_historical_Z_retained",
@@ -41,7 +41,7 @@
   "unknown_physical_constraints_policy": "information_insufficient_never_automatic_pass",
   "historical_interface": "结果/A题/02_化合物风味分析/分层案例_v1/跨问接口状态.json",
   "latest_review_verification": "结果/A题/00_审查修正/系统性自查_v3/修订最终核验.json",
-  "q1_current_prediction_entry": "代码/A题/评分预测/原始量表安全预测.py",
+  "q1_current_prediction_entry": "代码/A题/评分预测/改进量表安全预测.py",
   "full_task_completed": false,
   "q3_generation_experiment": "结果/A题/03_生成迁移/有界对照_v2",
   "q3_generation_verification": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json",
@@ -70,9 +70,9 @@
   "stage_evidence": {
     "q1": {
       "execution_state": "verified",
-      "verification": "结果/A题/01_感官评分/原始量表_v1/独立核验.json",
-      "sha256": "6a4f2fd094f04c0ec92d597770a8ae88ded8d469d64e931163c572d9df1e7918",
-      "meaning": "computational_verification_only_not_full_task_coverage"
+      "verification": "结果/A题/01_感官评分/缺失与尾部改进_v1/独立核验.json",
+      "sha256": "4b976e8dad2e633bb2782dd6dc62e8696778cab276a339f47dfa598b4efd8e3d",
+      "meaning": "internal_missingness_and_tail_improvement_two_labels_unresolved"
     },
     "q2": {
       "execution_state": "verified",
@@ -109,6 +109,12 @@
       "verification": "结果/A题/00_审查修正/联合审查落实_v2/独立核验.json",
       "sha256": "3bd8e613d2f6c67a45a836450873d6e98401cd8cd12655b625b15bd5ba9dff42",
       "meaning": "posthoc_diagnostics_reveal_missingness_and_predictor_dependence_not_external_validation"
+    },
+    "q1_frozen_baseline": {
+      "execution_state": "verified",
+      "verification": "结果/A题/01_感官评分/原始量表_v1/独立核验.json",
+      "sha256": "6a4f2fd094f04c0ec92d597770a8ae88ded8d469d64e931163c572d9df1e7918",
+      "meaning": "computational_verification_only_not_full_task_coverage"
     }
   },
   "requested_review_task": {
@@ -147,8 +153,8 @@
     "physical_feasibility_verified": false,
     "causal_effects_identified": false
   },
-  "q1_structured_missing_diagnostic": "completed_raw_scale_not_performance_repair",
-  "q1_low_tail_q020_mae": 0.523288,
+  "q1_structured_missing_diagnostic": "baseline_diagnostic_retained_new_training_augmentation_validated",
+  "q1_low_tail_q020_mae": 0.4573461167339365,
   "q1_target_contract": "结果/A题/00_审查修正/联合审查落实_v2/第一问/当前目标字段交付合同.csv",
   "q3_cross_predictor_robustness_verified": false,
   "q3_extra_ridge_five_prediction_pass": 3,
@@ -162,5 +168,20 @@
     "q3_independent_affine_sources": 33,
     "paper_embedded_figures": 9,
     "new_raw_scale_figures": 2
-  }
+  },
+  "q1_baseline_prediction_model": "结果/A题/01_感官评分/原始量表_v1/真实量表感官预测模型.joblib",
+  "q1_current_target_usage": "文档/01_第一问/A题_乙醛缺项核查与缺失尾部改进结果.md",
+  "q1_target_usage_scope": "original_frozen_model_only_current_metrics_in_new_report",
+  "q1_target_contract_scope": "target_coverage_unchanged_baseline_performance_fields_historical",
+  "q1_improvement": {
+    "report": "文档/01_第一问/A题_乙醛缺项核查与缺失尾部改进结果.md",
+    "checks_passed": 7,
+    "missing_labels_recovered": false,
+    "tail_exact_before": 0.1346153846153846,
+    "tail_exact_after": 0.2087912087912088,
+    "grade6_improved": false,
+    "third_question_predictor_replaced": false,
+    "validation_scope": "exploratory_internal"
+  },
+  "q3_predictor_version_policy": "frozen_original_raw_PLS_refit_per_q3_fold_not_q1_augmented_Ridge"
 }

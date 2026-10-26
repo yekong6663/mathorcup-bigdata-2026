@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "local_links": 36,
+  "code_syntax": 9,
+  "oof_rows": 26000,
+  "fitted_rows": 13000,
+  "missing_labels_still_unknown": true,
+  "all_seven_performance_checks_passed": true,
+  "grade6_improved": false,
+  "q3_model_unchanged": true,
+  "files": {
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md": "c54153a26c57cbf685be063d9c0e45afc87da9fbe78fbdb733bc50de5bcdc8b4",
+    "文档/01_第一问/A题_乙醛缺项核查与缺失尾部改进结果.md": "3b039bc37732b58acaf692105b54e7abfeb33fed071640fedbae32c5a50440bc",
+    "代码/A题/评分预测/缺失与尾部模型.py": "bfe9e4839d1eed786bf6a0b557909a629d6fc43b009424890b28595b739f2dc0",
+    "代码/A题/评分预测/运行缺失与尾部改进.py": "942a6a5e78358700513b260121b977524d01e3cfa877db5d788178253b3b030c",
+    "代码/A题/评分预测/改进量表安全预测.py": "b73afe610b623a943e5720fcdd8362bbc64355db27b84ce12563778320f64fa0",
+    "代码/A题/数据处理/复核乙醛标签可获得性.py": "a7657b4a902fafa9ac657bb594dab05ba6f57af9400d61c547e5a0b25ce117e6",
+    "代码/A题/验证/核验缺失与尾部改进.py": "ce0cce690b99949b558402931db3cf55e3d9ebce602e2a2ca52fe8569445f7f0",
+    "代码/A题/验证/核验改进预测接口.py": "1fbdc51d94c97356d804ee3d6d48ab79f449b3132970c1a3b94f7417f25012f2",
+    "代码/A题/验证/同步第一问改进正文.py": "3b32ce2f1350e469adfad8058e727ed88e3cf46af1d7bd589c6cf5b3a7635d7a",
+    "代码/A题/验证/核验第一问改进交付.py": "59144fe72f6e50d7a7588cbded069a26927602ebb3b90ffd8eb2a7e51bf92a90",
+    "代码/A题/可视化/绘制第一问改进与导出.py": "33266223ad71ab12e8576c82e43d53f917b8d8c8656068ab4706f8fe8eb9748c"
+  },
+  "outcome": "low_tail_internal_failure_repaired_tail_partial_improvement_labels_unresolved"
+}

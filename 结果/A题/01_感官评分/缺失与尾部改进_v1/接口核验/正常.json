@@ -1,0 +1,23 @@
+{
+  "model_sha256": "6fa5527651d5541317a550a87cabab0281b4d8f9f46004bab5fa8deb54e0f970",
+  "input_sha256": "0ae102bb3c8c5ee72d443a7fc56ef440d9fd00fb4aa196f5d6b3eaf936068ddc",
+  "selected_family": "aug_ridge100",
+  "thresholds": [
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    4.5,
+    5.5
+  ],
+  "missing_targets": [
+    "A_acetaldehyde_unmapped",
+    "F_acetaldehyde_unmapped"
+  ],
+  "score_meaning": "predicted_panel_mean_0_6",
+  "grade_meaning": "inner_selected_rounding_fallback",
+  "scope": "exploratory_internal_validation_no_q3_predictor_replacement",
+  "missing_columns": [],
+  "warning": "稀有5/6级仍弱；未覆盖任意缺失机制或任意缺失率；乙醛缺项不是零分。",
+  "output_sha256": "34ca7b708561de26f9b7a81a0ae46fa1fab1758ab3af8d243205ad170f2facb8"
+}

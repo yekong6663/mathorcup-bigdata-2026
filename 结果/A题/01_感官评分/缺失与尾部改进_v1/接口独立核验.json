@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "cases": [
+    "正常",
+    "部分缺失",
+    "重复身份",
+    "空身份",
+    "未知字段",
+    "全缺失",
+    "无穷",
+    "非数值",
+    "空数据",
+    "重复列"
+  ],
+  "overwrite_rejected": true,
+  "missing_targets_abstained": true,
+  "script_sha256": "1fbdc51d94c97356d804ee3d6d48ab79f449b3132970c1a3b94f7417f25012f2",
+  "entry_sha256": "b73afe610b623a943e5720fcdd8362bbc64355db27b84ce12563778320f64fa0"
+}

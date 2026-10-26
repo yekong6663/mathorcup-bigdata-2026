@@ -1,0 +1,71 @@
+﻿source,sheet,cell,text
+赛题/A题/附件/8.xlsx,Sensory thresholds,A50,acetaldehyde
+赛题/A题/附件/8.xlsx,Sensory thresholds,B50,acetaldehyde
+赛题/A题/附件/8.xlsx,Sensory thresholds,C50,Acetaldehyde
+赛题/A题/附件/8.xlsx,Sensory thresholds,D50,Acetaldehyde
+赛题/A题/附件/8.xlsx,Sensory thresholds,I50,"pungent, rotten-apples, green apple"
+赛题/A题/附件/8.xlsx,Sensory thresholds,A61,phenylacetaldehyde
+赛题/A题/附件/8.xlsx,Sensory thresholds,B61,phenylacetaldehyde
+赛题/A题/附件/8.xlsx,Sensory thresholds,C61,Phenylacetaldehyde
+赛题/A题/附件/8.xlsx,Sensory thresholds,D61,Phenylacetaldehyde
+赛题/A题/附件/8.xlsx,Sensory names,F77,Acetaldehyde
+赛题/A题/附件/8.xlsx,Sensory names,G77,Acetaldehyde
+赛题/A题/附件/8.xlsx,GBM importance MDI,B2,acetaldehyde
+赛题/A题/附件/8.xlsx,GBM importance MDI,B84,phenylacetaldehyde
+赛题/A题/附件/8.xlsx,GBM SHAP Values,E1,acetaldehyde
+赛题/A题/附件/8.xlsx,GBM SHAP Values,CI1,phenylacetaldehyde
+赛题/A题/附件/8.xlsx,Calibrated chemical dataset,D1,acetaldehyde
+赛题/A题/附件/8.xlsx,Calibrated chemical dataset,BF1,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S1,D1,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S1,CH1,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S2,B1,Acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S2,CF1,Phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S2,A2,Acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S2,A84,Phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S3,B44,"Acetaldehyde (green apples, peel)"
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S3,R44,"Acetaldehyde (green apples, peel)"
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S6,A30,Acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S7,D1,aroma_acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S7,BN1,palate_acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S7,DX1,taste_acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S1,A4,acetaldehyde 
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S1,E4,"Green apple, paint "
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S1,A208,phenylacetaldehyde 
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S5,A18,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S5,A19,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S5,A77,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,A50,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,B50,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,C50,Acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,D50,Acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,I50,"pungent, rotten-apples, green apple"
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,A61,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,B61,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,C61,Phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,D61,Phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory names,F77,Acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory names,G77,Acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM importance MDI,B2,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM importance MDI,B84,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM SHAP Values,E1,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM SHAP Values,CI1,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Calibrated chemical dataset,D1,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Calibrated chemical dataset,BF1,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C2,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C84,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C233,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C315,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C464,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C546,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C695,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C777,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C926,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C1008,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C1157,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,C1239,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM model on merged dataset,A2,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM model on merged dataset,A84,phenylacetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM model with style informatio,A2,acetaldehyde
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM model with style informatio,A84,phenylacetaldehyde
+赛题/A题/附件/1.csv,csv,header,acetaldehyde
+赛题/A题/附件/1.csv,csv,header,phenylacetaldehyde

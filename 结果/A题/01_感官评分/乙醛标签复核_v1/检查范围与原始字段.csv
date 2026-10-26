@@ -1,0 +1,380 @@
+﻿source,sheet,field,kind
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,date,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,beer_name,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,beer_category,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,taster,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,Beer,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_malt_all,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_malt_grain,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_malt_bread,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_malt_cara,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_malt_burn,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_hops_all,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_hops_citrus,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_hops_tropical,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_hops_noble,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_hops_woody,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_esters_all,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_esters_ethac,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_esters_isoaa,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_esters_flower,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,A_ester_fruity,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_malt_all,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_malt_grain,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_malt_bread,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_malt_cara,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_malt_burn,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_hops_all,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_hops_citrus,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_hops_tropical,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_hops_noble,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_hops_woody,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_esters_all,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_esters_ethac,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_esters_isoaa,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_esters_flower,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,F_ester_fruity,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,body,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,bitternes,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,co2,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,aftertaste,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,alcohol,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,sweetness,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,acidity,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,dms,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,metallic,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,X4vg,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,t2n,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,diacetyl,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,stale_hops,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,orange,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,coriander,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,clove,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,lactic,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,acetic,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,barnyard,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,overall,raw_panel_column
+学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv,csv,comments,raw_panel_column
+赛题/A题/附件/8.xlsx,Sensory thresholds,262x11,all_cells_scanned
+赛题/A题/附件/8.xlsx,Sensory names,102x8,all_cells_scanned
+赛题/A题/附件/8.xlsx,GBM importance MDI,232x2,all_cells_scanned
+赛题/A题/附件/8.xlsx,GBM SHAP Values,501x236,all_cells_scanned
+赛题/A题/附件/8.xlsx,Calibrated chemical dataset,251x73,all_cells_scanned
+赛题/A题/附件/8.xlsx,Beer Prices,251x11,all_cells_scanned
+赛题/A题/附件/8.xlsx,Sheet2,1x1,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S1,251x234,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S2,232x232,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S3,101x33,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S4,251x53,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S5,52x51,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S6,45x51,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary File S7,251x189,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S1,236x6,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S2,51x13,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S3,51x11,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S4,7x11,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S5,83x4,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S6,99x4,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Supplementary Table S7,23x4,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory thresholds,262x11,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Sensory names,102x8,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Validation Results 1,43x16,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Validation Results 2,27x16,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Validation Results 3,27x16,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Validation Concentrations,6x9,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Validation Details,159x11,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM importance MDI,232x2,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM SHAP Values,501x236,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Calibrated chemical dataset,251x73,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Beer Prices,251x11,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,Performance of 100 models,101x4,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,100 models feature importance,1387x103,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM model on merged dataset,233x3,all_cells_scanned
+学习/A题原始数据核验/2024_原始补充数据.xlsx,GBM model with style informatio,254x3,all_cells_scanned
+赛题/A题/附件/1.csv,csv,beer,chemical_input
+赛题/A题/附件/1.csv,csv,beer_id,chemical_input
+赛题/A题/附件/1.csv,csv,tasting_category_fine,chemical_input
+赛题/A题/附件/1.csv,csv,acetaldehyde,chemical_input
+赛题/A题/附件/1.csv,csv,CS2,chemical_input
+赛题/A题/附件/1.csv,csv,DES,chemical_input
+赛题/A题/附件/1.csv,csv,DMS,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl_2.methyl_butyrate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl_acetate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl_decanoate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl_hexanoate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl_isovalerate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl_octanoate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl_propionate,chemical_input
+赛题/A题/附件/1.csv,csv,H2S,chemical_input
+赛题/A题/附件/1.csv,csv,isoamyl_alcohol,chemical_input
+赛题/A题/附件/1.csv,csv,isobutanol,chemical_input
+赛题/A题/附件/1.csv,csv,isobutyl_acetate,chemical_input
+赛题/A题/附件/1.csv,csv,isopentyl_acetate,chemical_input
+赛题/A题/附件/1.csv,csv,MeSH,chemical_input
+赛题/A题/附件/1.csv,csv,octyl_acetate,chemical_input
+赛题/A题/附件/1.csv,csv,phenethyl_acetate,chemical_input
+赛题/A题/附件/1.csv,csv,phenethyl_alcohol,chemical_input
+赛题/A题/附件/1.csv,csv,X4VG,chemical_input
+赛题/A题/附件/1.csv,csv,SO2.mg.L.,chemical_input
+赛题/A题/附件/1.csv,csv,acetic_acid.g.L.,chemical_input
+赛题/A题/附件/1.csv,csv,ammonia.mg.L.,chemical_input
+赛题/A题/附件/1.csv,csv,color.EBC.,chemical_input
+赛题/A题/附件/1.csv,csv,betaglucan.mg.L.,chemical_input
+赛题/A题/附件/1.csv,csv,lactic_acid.mg.L.,chemical_input
+赛题/A题/附件/1.csv,csv,glycerol,chemical_input
+赛题/A题/附件/1.csv,csv,iron,chemical_input
+赛题/A题/附件/1.csv,csv,pH,chemical_input
+赛题/A题/附件/1.csv,csv,protein.g.L.,chemical_input
+赛题/A题/附件/1.csv,csv,bitterness,chemical_input
+赛题/A题/附件/1.csv,csv,GFS,chemical_input
+赛题/A题/附件/1.csv,csv,ethanol..v.v.,chemical_input
+赛题/A题/附件/1.csv,csv,CO2.PSI.,chemical_input
+赛题/A题/附件/1.csv,csv,unfermentables,chemical_input
+赛题/A题/附件/1.csv,csv,kcalperc,chemical_input
+赛题/A题/附件/1.csv,csv,X1.propanol,chemical_input
+赛题/A题/附件/1.csv,csv,X2.3.butanedione,chemical_input
+赛题/A题/附件/1.csv,csv,X3.methylbutanal,chemical_input
+赛题/A题/附件/1.csv,csv,propylene.glycol,chemical_input
+赛题/A题/附件/1.csv,csv,propyl.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,n.pentanol,chemical_input
+赛题/A题/附件/1.csv,csv,X2.methyl.1.butanol,chemical_input
+赛题/A题/附件/1.csv,csv,isopentyl.formate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.isobutyrate,chemical_input
+赛题/A题/附件/1.csv,csv,X3.methyl.2.butenal,chemical_input
+赛题/A题/附件/1.csv,csv,X2.methyltetrahydrofuran.3.one,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.butyrate,chemical_input
+赛题/A题/附件/1.csv,csv,butyl.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,methylpyrazine,chemical_input
+赛题/A题/附件/1.csv,csv,furfural,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.lactate,chemical_input
+赛题/A题/附件/1.csv,csv,X3Z.hexenol,chemical_input
+赛题/A题/附件/1.csv,csv,n.hexanol,chemical_input
+赛题/A题/附件/1.csv,csv,styrene,chemical_input
+赛题/A题/附件/1.csv,csv,X2.furanmethanol,chemical_input
+赛题/A题/附件/1.csv,csv,X3.methyl.2.hexanol,chemical_input
+赛题/A题/附件/1.csv,csv,X3.furanmethanol,chemical_input
+赛题/A题/附件/1.csv,csv,X2.acetylfuran,chemical_input
+赛题/A题/附件/1.csv,csv,X2.6.dimethyl.pyrazine,chemical_input
+赛题/A题/附件/1.csv,csv,amyl.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.tiglate,chemical_input
+赛题/A题/附件/1.csv,csv,benzaldehyde,chemical_input
+赛题/A题/附件/1.csv,csv,X5.methylfurfural,chemical_input
+赛题/A题/附件/1.csv,csv,n.heptanol,chemical_input
+赛题/A题/附件/1.csv,csv,X1.octen.3.ol,chemical_input
+赛题/A题/附件/1.csv,csv,X3.methylthio.propanol,chemical_input
+赛题/A题/附件/1.csv,csv,isomaltol,chemical_input
+赛题/A题/附件/1.csv,csv,X6.methyl.5.hepten.2.one,chemical_input
+赛题/A题/附件/1.csv,csv,X2.pentyl.furan,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.hex..3E..enoate,chemical_input
+赛题/A题/附件/1.csv,csv,alpha.phellandrene,chemical_input
+赛题/A题/附件/1.csv,csv,dehydroxy.cis.linalool.oxide,chemical_input
+赛题/A题/附件/1.csv,csv,hexyl.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,isopentyl.butanoate,chemical_input
+赛题/A题/附件/1.csv,csv,X2.ethyl.1.hexanol,chemical_input
+赛题/A题/附件/1.csv,csv,beta.phellandrene,chemical_input
+赛题/A题/附件/1.csv,csv,limonene,chemical_input
+赛题/A题/附件/1.csv,csv,eucalyptol,chemical_input
+赛题/A题/附件/1.csv,csv,benzyl.alcohol,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.hex..2E..enoate,chemical_input
+赛题/A题/附件/1.csv,csv,phenylacetaldehyde,chemical_input
+赛题/A题/附件/1.csv,csv,X.E..beta.ocimene,chemical_input
+赛题/A题/附件/1.csv,csv,prenyl.isobutyrate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.furoate,chemical_input
+赛题/A题/附件/1.csv,csv,ortho.cresol,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.5.methylhexanoate,chemical_input
+赛题/A题/附件/1.csv,csv,X2.acetylpyrrole,chemical_input
+赛题/A题/附件/1.csv,csv,isoamyl.lactate,chemical_input
+赛题/A题/附件/1.csv,csv,n.octanol,chemical_input
+赛题/A题/附件/1.csv,csv,cis.linalool.oxide,chemical_input
+赛题/A题/附件/1.csv,csv,meta.cymenene,chemical_input
+赛题/A题/附件/1.csv,csv,terpinolene,chemical_input
+赛题/A题/附件/1.csv,csv,linalool,chemical_input
+赛题/A题/附件/1.csv,csv,nonan.2.ol,chemical_input
+赛题/A题/附件/1.csv,csv,n.nonanal,chemical_input
+赛题/A题/附件/1.csv,csv,X2.methyl.benzofuran,chemical_input
+赛题/A题/附件/1.csv,csv,heptyl.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,X4.methyl.1.pentanol,chemical_input
+赛题/A题/附件/1.csv,csv,neo.allo.ocimene,chemical_input
+赛题/A题/附件/1.csv,csv,x.methyl.1.octanol,chemical_input
+赛题/A题/附件/1.csv,csv,trans.dihydro.beta.terpineol,chemical_input
+赛题/A题/附件/1.csv,csv,cis.beta.terpineol,chemical_input
+赛题/A题/附件/1.csv,csv,y.methyl.1.octanol,chemical_input
+赛题/A题/附件/1.csv,csv,camphor,chemical_input
+赛题/A题/附件/1.csv,csv,isobutyl.hexanoate,chemical_input
+赛题/A题/附件/1.csv,csv,nerol.oxide,chemical_input
+赛题/A题/附件/1.csv,csv,X.E..2.nonenal,chemical_input
+赛题/A题/附件/1.csv,csv,cis.dihydro.beta.terpineol,chemical_input
+赛题/A题/附件/1.csv,csv,X4.ethyl.phenol,chemical_input
+赛题/A题/附件/1.csv,csv,isoborneol,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.benzoate,chemical_input
+赛题/A题/附件/1.csv,csv,n.nonanol,chemical_input
+赛题/A题/附件/1.csv,csv,terpinen.4.ol,chemical_input
+赛题/A题/附件/1.csv,csv,diethyl.succinate,chemical_input
+赛题/A题/附件/1.csv,csv,vinyl.caprylate,chemical_input
+赛题/A题/附件/1.csv,csv,X1.alpha.terpineol,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl..E..linalool,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.nicotinate,chemical_input
+赛题/A题/附件/1.csv,csv,citronellol,chemical_input
+赛题/A题/附件/1.csv,csv,nerol,chemical_input
+赛题/A题/附件/1.csv,csv,hydroxy.methyl.furfural,chemical_input
+赛题/A题/附件/1.csv,csv,E.ocimenone,chemical_input
+赛题/A题/附件/1.csv,csv,cumin.aldehyde,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.phenylacetate,chemical_input
+赛题/A题/附件/1.csv,csv,isopentyl.hexanoate,chemical_input
+赛题/A题/附件/1.csv,csv,geraniol,chemical_input
+赛题/A题/附件/1.csv,csv,beta.cyclohomocitral,chemical_input
+赛题/A题/附件/1.csv,csv,E.cinnamaldehyde,chemical_input
+赛题/A题/附件/1.csv,csv,n.decanol,chemical_input
+赛题/A题/附件/1.csv,csv,neryl.formate,chemical_input
+赛题/A题/附件/1.csv,csv,X4.ethyl.guaiacol,chemical_input
+赛题/A题/附件/1.csv,csv,X2.undecanone,chemical_input
+赛题/A题/附件/1.csv,csv,trans.dihydro.alpha.terpinyl.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,terpinen.4.ol.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,X2.undecanol,chemical_input
+赛题/A题/附件/1.csv,csv,delta.terpinyl.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,X.E.E..2.4.decadienal,chemical_input
+赛题/A题/附件/1.csv,csv,methyl.geranate,chemical_input
+赛题/A题/附件/1.csv,csv,car.3.en.2.one,chemical_input
+赛题/A题/附件/1.csv,csv,dimethoxy..E..citral,chemical_input
+赛题/A题/附件/1.csv,csv,X2.butyloctanoate,chemical_input
+赛题/A题/附件/1.csv,csv,X4.methoxysalicylaldehyde,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.hydrocinnamate,chemical_input
+赛题/A题/附件/1.csv,csv,eugenol,chemical_input
+赛题/A题/附件/1.csv,csv,gamma.nonalactone,chemical_input
+赛题/A题/附件/1.csv,csv,methyl.para.anisate,chemical_input
+赛题/A题/附件/1.csv,csv,X.E..beta.damascenone,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl..9..decenoate,chemical_input
+赛题/A题/附件/1.csv,csv,vanillin,chemical_input
+赛题/A题/附件/1.csv,csv,geosmin,chemical_input
+赛题/A题/附件/1.csv,csv,dodecanal,chemical_input
+赛题/A题/附件/1.csv,csv,X4.8.alpha.epoxy.caryophyllane,chemical_input
+赛题/A题/附件/1.csv,csv,E.caryophyllene,chemical_input
+赛题/A题/附件/1.csv,csv,X.E..alpha.ionone,chemical_input
+赛题/A题/附件/1.csv,csv,perillyl.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,beta.humulene,chemical_input
+赛题/A题/附件/1.csv,csv,X2.phenyl.ethyl.butyrate,chemical_input
+赛题/A题/附件/1.csv,csv,X.Z..beta.farnesene,chemical_input
+赛题/A题/附件/1.csv,csv,pentyl.octanoate,chemical_input
+赛题/A题/附件/1.csv,csv,X.E..beta.farnesene,chemical_input
+赛题/A题/附件/1.csv,csv,X2.methylbutyl.octanoate,chemical_input
+赛题/A题/附件/1.csv,csv,alpha.humulene,chemical_input
+赛题/A题/附件/1.csv,csv,neryl.propanoate,chemical_input
+赛题/A题/附件/1.csv,csv,X9.epi..E..caryophyllene,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl..E..cinnamate,chemical_input
+赛题/A题/附件/1.csv,csv,linalool.isovalerate,chemical_input
+赛题/A题/附件/1.csv,csv,alpha.terpinyl.isobutanoate,chemical_input
+赛题/A题/附件/1.csv,csv,n.dodecanol,chemical_input
+赛题/A题/附件/1.csv,csv,germacrene.D,chemical_input
+赛题/A题/附件/1.csv,csv,X.E..beta.ionone,chemical_input
+赛题/A题/附件/1.csv,csv,valencene,chemical_input
+赛题/A题/附件/1.csv,csv,neryl.isobutanoate,chemical_input
+赛题/A题/附件/1.csv,csv,E.methyl.isoeugenol,chemical_input
+赛题/A题/附件/1.csv,csv,X.Z..dihydro.apofarnesal,chemical_input
+赛题/A题/附件/1.csv,csv,butylated.hydroxytoluene,chemical_input
+赛题/A题/附件/1.csv,csv,X.E..dihydro.apofarnesal,chemical_input
+赛题/A题/附件/1.csv,csv,Z.nerolidol,chemical_input
+赛题/A题/附件/1.csv,csv,X.E..ortho.methoxy.cinnamaldehyde,chemical_input
+赛题/A题/附件/1.csv,csv,alpha.calacorene,chemical_input
+赛题/A题/附件/1.csv,csv,E.nerolidol,chemical_input
+赛题/A题/附件/1.csv,csv,dihydroisocaryophyllene.epoxide,chemical_input
+赛题/A题/附件/1.csv,csv,caryophyllene.alcohol,chemical_input
+赛题/A题/附件/1.csv,csv,neryl.isovalerate,chemical_input
+赛题/A题/附件/1.csv,csv,spathulenol,chemical_input
+赛题/A题/附件/1.csv,csv,caryophyllene.oxide,chemical_input
+赛题/A题/附件/1.csv,csv,humulene.epoxide.II,chemical_input
+赛题/A题/附件/1.csv,csv,alloaromadendrene.epoxide,chemical_input
+赛题/A题/附件/1.csv,csv,X1.10.di.epi.cubenol,chemical_input
+赛题/A题/附件/1.csv,csv,isopropyl.laurate,chemical_input
+赛题/A题/附件/1.csv,csv,caryophylla.4.12..8.13..dien.5.alpha.ol,chemical_input
+赛题/A题/附件/1.csv,csv,gamma.eudesmol,chemical_input
+赛题/A题/附件/1.csv,csv,alpha.muurolol,chemical_input
+赛题/A题/附件/1.csv,csv,X1.2.dihydro.8.hydroxy..2E..linalool,chemical_input
+赛题/A题/附件/1.csv,csv,tau.cadinol,chemical_input
+赛题/A题/附件/1.csv,csv,selin.11.en.4.alpha.ol,chemical_input
+赛题/A题/附件/1.csv,csv,alpha.eudesmol,chemical_input
+赛题/A题/附件/1.csv,csv,X14.hydroxy.9.epi..E..caryophyllene,chemical_input
+赛题/A题/附件/1.csv,csv,tau.muurolol,chemical_input
+赛题/A题/附件/1.csv,csv,n.tetradecanol,chemical_input
+赛题/A题/附件/1.csv,csv,foeniculin,chemical_input
+赛题/A题/附件/1.csv,csv,cadalene,chemical_input
+赛题/A题/附件/1.csv,csv,X2.3.dihydro.farnesol,chemical_input
+赛题/A题/附件/1.csv,csv,X2E.6Z.farnesal,chemical_input
+赛题/A题/附件/1.csv,csv,caryophyllene.acetate,chemical_input
+赛题/A题/附件/1.csv,csv,X14.hydroxy.alpha.humulene,chemical_input
+赛题/A题/附件/1.csv,csv,X2Z.6E.farnesal,chemical_input
+赛题/A题/附件/1.csv,csv,X2Z.6Z.farnesol,chemical_input
+赛题/A题/附件/1.csv,csv,X2Z.6E.farnesol,chemical_input
+赛题/A题/附件/1.csv,csv,ambroxide,chemical_input
+赛题/A题/附件/1.csv,csv,benzyl.benzoate,chemical_input
+赛题/A题/附件/1.csv,csv,X2E.6E.methyl.farnesoate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.tetradecanoate,chemical_input
+赛题/A题/附件/1.csv,csv,X2.ethylhexylsalicylate,chemical_input
+赛题/A题/附件/1.csv,csv,isopropyl.tetradecanoate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.pentadecanoate,chemical_input
+赛题/A题/附件/1.csv,csv,methyl.hexadecanoate,chemical_input
+赛题/A题/附件/1.csv,csv,Z.Z.geranyl.linalool,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.hexadecanoate,chemical_input
+赛题/A题/附件/1.csv,csv,manool.oxide,chemical_input
+赛题/A题/附件/1.csv,csv,X13.epi.manool.oxide,chemical_input
+赛题/A题/附件/1.csv,csv,isopropyl.hexadecanoate,chemical_input
+赛题/A题/附件/1.csv,csv,manool,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.octadecanoate,chemical_input
+赛题/A题/附件/1.csv,csv,ethyl.pentanoate,chemical_input
+赛题/A题/附件/1.csv,csv,X2.ethyl.3.methylpyrazine,chemical_input
+赛题/A题/附件/1.csv,csv,esters_sum,chemical_input
+赛题/A题/附件/1.csv,csv,aroma_hops_sum,chemical_input
+赛题/A题/附件/1.csv,csv,acids_sum,chemical_input
+赛题/A题/附件/1.csv,csv,sulfur_sum,chemical_input
+赛题/A题/附件/4.csv,csv,beer,standardized_panel_target
+赛题/A题/附件/4.csv,csv,beer_id,standardized_panel_target
+赛题/A题/附件/4.csv,csv,tasting_category_fine,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_malt_all,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_malt_grain,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_malt_bread,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_malt_cara,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_malt_burn,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_hops_all,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_hops_citrus,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_hops_tropical,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_hops_noble,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_hops_woody,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_esters_all,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_esters_ethac,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_esters_isoaa,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_esters_flower,standardized_panel_target
+赛题/A题/附件/4.csv,csv,A_esters_fruity,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_malt_all,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_malt_grain,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_malt_bread,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_malt_cara,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_malt_burn,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_hops_all,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_hops_citrus,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_hops_tropical,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_hops_noble,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_hops_woody,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_esters_all,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_esters_ethac,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_esters_isoaa,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_esters_flower,standardized_panel_target
+赛题/A题/附件/4.csv,csv,F_esters_fruity,standardized_panel_target
+赛题/A题/附件/4.csv,csv,acidity,standardized_panel_target
+赛题/A题/附件/4.csv,csv,bitternes,standardized_panel_target
+赛题/A题/附件/4.csv,csv,sweetness,standardized_panel_target
+赛题/A题/附件/4.csv,csv,X4vg,standardized_panel_target
+赛题/A题/附件/4.csv,csv,diacetyl,standardized_panel_target
+赛题/A题/附件/4.csv,csv,dms,standardized_panel_target
+赛题/A题/附件/4.csv,csv,metallic,standardized_panel_target
+赛题/A题/附件/4.csv,csv,stale_hops,standardized_panel_target
+赛题/A题/附件/4.csv,csv,t2n,standardized_panel_target
+赛题/A题/附件/4.csv,csv,orange,standardized_panel_target
+赛题/A题/附件/4.csv,csv,coriander,standardized_panel_target
+赛题/A题/附件/4.csv,csv,clove,standardized_panel_target
+赛题/A题/附件/4.csv,csv,lactic,standardized_panel_target
+赛题/A题/附件/4.csv,csv,acetic,standardized_panel_target
+赛题/A题/附件/4.csv,csv,barnyard,standardized_panel_target
+赛题/A题/附件/4.csv,csv,alcohol,standardized_panel_target
+赛题/A题/附件/4.csv,csv,aftertaste,standardized_panel_target
+赛题/A题/附件/4.csv,csv,body,standardized_panel_target
+赛题/A题/附件/4.csv,csv,co2,standardized_panel_target
+赛题/A题/附件/4.csv,csv,overall,standardized_panel_target

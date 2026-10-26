@@ -1,0 +1,83 @@
+{
+  "status": "completed",
+  "seconds": 24.409461975097656,
+  "config": {
+    "version": "q1-missing-tail-v1",
+    "output_dir": "结果/A题/01_感官评分/缺失与尾部改进_v1",
+    "seed": 2026102671,
+    "inner_folds": 3,
+    "candidates": [
+      "baseline",
+      "aug_pls",
+      "aug_ridge100",
+      "aug_ridge1000",
+      "blend_pls"
+    ],
+    "training_augmentation": [
+      "clean",
+      "low10",
+      "low20",
+      "random20",
+      "block20"
+    ],
+    "evaluation_scenarios": [
+      "clean",
+      "low10",
+      "low20",
+      "random20",
+      "block20"
+    ],
+    "inner_clean_mae_tolerance": 0.01,
+    "ordinal_tail_weights": [
+      1,
+      2,
+      4
+    ],
+    "ordinal_grid_step": 0.05,
+    "ordinal_inner_accuracy_tolerance": 0.02,
+    "ordinal_inner_precision_tolerance": 0.05,
+    "acceptance": {
+      "clean_mae_increase_at_most": 0.01,
+      "low20_mae_improvement_at_least": 0.02,
+      "low20_mae_below_median_by": 0.01,
+      "other_scenario_mae_increase_at_most": 0.02,
+      "tail_exact_accuracy_gain_at_least": 0.05,
+      "overall_grade_accuracy_loss_at_most": 0.02,
+      "high_grade_precision_loss_at_most": 0.05
+    },
+    "scope": "existing_repeated_beer_folds_exploratory_internal_validation_not_new_external_test",
+    "no_imputed_sensory_labels": true,
+    "downstream_q3_model_unchanged": true
+  },
+  "inputs": {
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv": "db34987d4a453c309cf975efa9ace2a5f263d6284f14177bb75eb35b2a21fd03",
+    "结果/A题/01_感官评分/原始量表_v1/外层样本划分.csv": "6d0bcf37272ebc26c01bf5b2af1c120008fc529c37083ce9f0d5f5ce1ab2d926",
+    "结果/A题/01_感官评分/原始量表_v1/附件样本45维连续评分.csv": "16281a23df73808f69e545f67ba415e00c74449e111e7ba037d42ab92fb0dca8",
+    "代码/A题/配置/第一问缺失与尾部改进.json": "00d2594de205e7d56b8f9e2ba8a2d19529ef8bb71f1ac946dde2c0dbcdb612a2",
+    "代码/A题/评分预测/运行缺失与尾部改进.py": "942a6a5e78358700513b260121b977524d01e3cfa877db5d788178253b3b030c",
+    "代码/A题/评分预测/缺失与尾部模型.py": "bfe9e4839d1eed786bf6a0b557909a629d6fc43b009424890b28595b739f2dc0"
+  },
+  "artifacts": {
+    "全量训练选择.json": "c9e9ee8b392087fb7174367e41b3e786ede7ef46670f5cecf2263420756163ba",
+    "内层选择与训练规则.json": "ce601a7187b2c750a3f2ec1ca5718ccd68768247c3fa84b9aa2474377e1a52bc",
+    "场景汇总.csv": "1b49206b938088980f344a6223ecb46deb0a95547af536a10ed1523a7373db1b",
+    "折外索引.csv": "14678450f33e7a6eed06693f0d4463797c8f6d91c6032f4c60416a5c042c4612",
+    "折外预测.npz": "e61f441d00f4e0f3bb507b427bb7a9472a0211d1250c9addc0d5155b72fb6873",
+    "改进候选模型.joblib": "6fa5527651d5541317a550a87cabab0281b4d8f9f46004bab5fa8deb54e0f970",
+    "逐折指标.csv": "bf208bf33f5bd5cb0f31b94451f28b008d1685650f17ff26f33fc8b29dbc5e4c",
+    "逐等级指标.csv": "4c73e9ed66f9c6dde2336bdb554702042de6838e6d7b60d5fb9982a3e342f0e6",
+    "逐酒款配对bootstrap.csv": "d5e94557548faf69249e4a37cbc63f0ca2d01696b619e9c48fabae05eebe3753",
+    "预设验收.json": "fb7025302b471ffa20addabbd105945089e225a87eae86b6d67b78c95b3c14db",
+    "折内模型/r1_f1.joblib": "008d3dbcd5abe6798301cd56e7d51e445247ed9d9c847d96caebcb0fcee6f2b0",
+    "折内模型/r1_f2.joblib": "069cc39ee31fbcd69f3bee240f9562ed7d643ed4cc33a09929df5819ba7e44c1",
+    "折内模型/r1_f3.joblib": "2034091bba43b70daa7a3da33f45e0a6e8e462ab47b6a53e6d46f927f5a6d335",
+    "折内模型/r1_f4.joblib": "8526ddbe1c213cca46de3ef63cab5a38d0573ea9a372e99b3f230b9202bfa634",
+    "折内模型/r1_f5.joblib": "38ffde20cb649e359372fb9186c8f2d1919009963e4d39964f2346a53f375196",
+    "折内模型/r2_f1.joblib": "626b47a442b9f7bbee035e9c946bca16c162161a599376151008483a1aade01d",
+    "折内模型/r2_f2.joblib": "738d22ddd042bb980f4c71a0c85d8758b0fd34348eed5bae6195daffb424ff58",
+    "折内模型/r2_f3.joblib": "11a654b5c36103a0738d86703896f81cf099e9dbf1ae004979475854a1a70628",
+    "折内模型/r2_f4.joblib": "2852d986894a4b3f437e75cde759de6fe4deb5ef69a6e83311f31b31dbfe3275",
+    "折内模型/r2_f5.joblib": "d1ad76aae632cdf0d20d58a074625ae8a0014d856d0910417835276a4afd724f"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "clean_mae": true,
+    "low20_improves": true,
+    "low20_beats_median": true,
+    "other_scenarios": true,
+    "tail_exact": true,
+    "overall_accuracy": true,
+    "high_precision": true
+  },
+  "all_passed": true,
+  "missing_labels_resolved": false,
+  "external_validation": false,
+  "q3_model_changed": false
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "rows": 17500,
+  "outer_folds": 10,
+  "maximum_prediction_difference": 0.0,
+  "maximum_batch_difference": 1.7763568394002505e-15,
+  "ordinal_dp_bruteforce_passed": true,
+  "all_seven_acceptance_checks_passed": true,
+  "tail_exact_gain_ci95": [
+    0.0496678471069627,
+    0.0994399693579089
+  ],
+  "bootstrap_unit": "beer_with_both_repeats",
+  "missing_labels_recovered": false,
+  "manifest_sha256": "5fded6bcf62b442b613c54810db3041f0a620c3f5231617f021408be7f8640f4",
+  "checker_sha256": "ce0cce690b99949b558402931db3cf55e3d9ebce602e2a2ca52fe8569445f7f0",
+  "scope": "fixed_internal_experiment_not_independent_external_validation"
+}

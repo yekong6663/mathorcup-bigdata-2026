@@ -1,0 +1,12 @@
+{
+  "oof_rows": 26000,
+  "missing_label_rows": 1000,
+  "figures_have_no_embedded_titles": true,
+  "source_prediction_sha256": "e61f441d00f4e0f3bb507b427bb7a9472a0211d1250c9addc0d5155b72fb6873",
+  "outputs": {
+    "附件样本改进折外预测长表.csv": "953f8d4dca70b49d171424b497f1f4595b87a0996b521878580c35f05b31c996",
+    "图像/缺失鲁棒性与高等级改善.pdf": "fe219bd9f92fddc5484e16ea6a36ac9fb6853c0bc32087c0bb2cc6983c422d8b",
+    "图像/缺失鲁棒性与高等级改善.png": "c2ee1a2d45ec106f4531d4609e313c8d4e217b1d8bc8f24ae1e69a36c90a9bb9",
+    "图像/缺失鲁棒性与高等级改善.svg": "ac61064442a1662daf691b331f8e80effbfc6b9f3704b8c3fd77e662c50f9b2c"
+  }
+}

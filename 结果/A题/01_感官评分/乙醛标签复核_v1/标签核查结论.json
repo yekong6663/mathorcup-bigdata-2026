@@ -1,0 +1,22 @@
+{
+  "checked_date": "2026-10-27",
+  "labels_recovered": false,
+  "raw_rows": 2197,
+  "raw_header_matches": 0,
+  "trained_panel_dictionary_matches": 0,
+  "all_cell_matches": 70,
+  "remote_record": "https://zenodo.org/records/23624915",
+  "remote_md5_observed": "a8f911d8c0061e096abf3b087678e164",
+  "local_raw_md5": "a8f911d8c0061e096abf3b087678e164",
+  "conclusion": "在所核查原始评分及品评字典中没有乙醛两项监督；命中浓度、相关矩阵或描述不构成标签。",
+  "label_generation_policy": "abstain_not_zero_not_concentration_proxy",
+  "rejected_proxy": "RateBeer aroma_apple/taste_apple: different_raters_construct_scale_and_no_paired_0_6_calibration",
+  "no_global_claim": "不推断所有外部来源都不存在；当前不能识别两项感官响应。",
+  "inputs": {
+    "学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv": "78525c8cbbbd498578c451b06641969a20ada87d0fe4c67fe1e634ad34569628",
+    "赛题/A题/附件/8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "学习/A题原始数据核验/2024_原始补充数据.xlsx": "e0a10635c4fbc3c62dc7e06e553cce9fad98c768ea6af5c8adc8a836098d1474",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c"
+  }
+}
