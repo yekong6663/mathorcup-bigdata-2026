@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="830.016pt" height="468.216pt" viewBox="0 0 830.016 468.216" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-26T07:04:50.582228</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 468.216
+L 830.016 468.216
+L 830.016 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.47328 347.212911
+L 264.79872 347.212911
+Q 270.23616 347.212911 270.23616 341.627483
+L 270.23616 32.334425
+Q 270.23616 26.748997 264.79872 26.748997
+L 21.47328 26.748997
+Q 16.03584 26.748997 16.03584 32.334425
+L 16.03584 341.627483
+Q 16.03584 347.212911 21.47328 347.212911
+z
+" clip-path="url(#p91a10ee0da)" style="fill: #ffffff; stroke: #3569a8; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 293.34528 347.212911
+L 536.67072 347.212911
+Q 542.10816 347.212911 542.10816 341.627483
+L 542.10816 32.334425
+Q 542.10816 26.748997 536.67072 26.748997
+L 293.34528 26.748997
+Q 287.90784 26.748997 287.90784 32.334425
+L 287.90784 341.627483
+Q 287.90784 347.212911 293.34528 347.212911
+z
+" clip-path="url(#p91a10ee0da)" style="fill: #ffffff; stroke: #2a8c70; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 565.21728 347.212911
+L 808.54272 347.212911
+Q 813.98016 347.212911 813.98016 341.627483
+L 813.98016 32.334425
+Q 813.98016 26.748997 808.54272 26.748997
+L 565.21728 26.748997
+Q 559.77984 26.748997 559.77984 32.334425
+L 559.77984 341.627483
+Q 559.77984 347.212911 565.21728 347.212911
+z
+" clip-path="url(#p91a10ee0da)" style="fill: #ffffff; stroke: #d6a739; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 29.62944 255.053354
+L 256.64256 255.053354
+" clip-path="url(#p91a10ee0da)" style="fill: none; stroke: #8a949e; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 301.50144 255.053354
+L 528.51456 255.053354
+" clip-path="url(#p91a10ee0da)" style="fill: none; stroke: #8a949e; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 573.37344 255.053354
+L 800.38656 255.053354
+" clip-path="url(#p91a10ee0da)" style="fill: none; stroke: #8a949e; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #3569a8" x="29.62944" y="55.787106" transform="rotate(-0 29.62944 55.787106)">第一问 · 真实量表预测</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(29.62944 101.867652)">真实0–6来源与250款身份已核实</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(29.62944 122.979488)">嵌套验证、缺失压力测试已完成</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(29.62944 144.123121)">45维MAE：0.4565</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(29.62944 165.127535)">中位数基线：0.5168</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(29.62944 186.319293)">50维中40维平均误差降低</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #c44e52" transform="translate(29.62944 289.147394)">待完善：2项标签缺监督</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #c44e52" transform="translate(29.62944 308.221916)">高等级预测与缺失机制验证</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2a8c70" x="301.50144" y="55.787106" transform="rotate(-0 301.50144 55.787106)">第二问 · 统计候选解释</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(301.50144 101.878824)">231节点、266条秩关联边</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(301.50144 122.985504)">150条候选及稳定性核验</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(301.50144 144.086168)">补充原量表调整敏感性</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(301.50144 165.159332)">复算3组外部混合干预</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(301.50144 186.233355)">24项比较中5项通过Holm校正</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #c44e52" transform="translate(301.50144 289.194152)">待完善：新原量表模型解释</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #c44e52" transform="translate(301.50144 308.222736)">现有证据未识别单体因果</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #d6a739" x="573.37344" y="55.787106" transform="rotate(-0 573.37344 55.787106)">第三问 · 生成与迁移</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(573.37344 101.873668)">已核验6300条候选谱</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(573.37344 123.006129)">含2100条新增有界谱</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(573.37344 144.074996)">6次划分、3种风格、3种方法</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(573.37344 164.557769)">Tripel三项分布指标优于基线</text>
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #27313d" transform="translate(573.37344 186.282339)">其他风格结果有优有劣</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #c44e52" transform="translate(573.37344 289.147394)">待执行：跨风格迁移</text>
+    <text style="font-size: 10.5px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; fill: #c44e52" transform="translate(573.37344 308.212072)">原量表画像、缺陷与物理验收</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #3569a8" x="24.192" y="373.743692" transform="rotate(-0 24.192 373.743692)">本轮复审：82项核验通过；新增预测入口通过13项正常及异常用例。</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #27313d" x="24.192" y="401.670831" transform="rotate(-0 24.192 401.670831)">下一步：统一原量表接口 → 迁移及缺陷分项验收 → 更新论文与图表 → 交付复现。</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei', 'SimHei', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #8a949e" x="24.192" y="429.597969" transform="rotate(-0 24.192 429.597969)">所有完成状态仅限已保存且经核验的结果；不将统计支持、数值有界等同于物理可酿造。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p91a10ee0da">
+   <rect x="7.2" y="7.2" width="815.616" height="453.816"/>
+  </clipPath>
+ </defs>
+</svg>

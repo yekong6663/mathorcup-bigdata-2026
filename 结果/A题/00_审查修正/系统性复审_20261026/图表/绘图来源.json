@@ -1,0 +1,12 @@
+{
+  "source": "结果/A题/00_审查修正/系统性复审_20261026/执行路径核验.json",
+  "source_sha256": "767426282a4e18f3f320040f0e36495fddc61a5c01285bc80161d4eb7350bb1e",
+  "code_sha256": "a1c3acf00d0d3f930ef05c1ea2b3d0785bb74f9692453d6bb7c35ecf868a8abb",
+  "embedded_figure_title": false,
+  "table_images_created": false,
+  "artifacts": {
+    "A题当前完成情况.pdf": "eb4fff41dc13a08ba2afe8c13a50ac2affa1e8b548e8f735d6f8abbae478948c",
+    "A题当前完成情况.png": "9e9ec588a9beddce46fab2b2db689ada0bdafcdabca6010c356322cee1f1a81a",
+    "A题当前完成情况.svg": "31e6b1b2b6b295e404675345e64cc3a32a963344444416c776b87b1dd5058761"
+  }
+}

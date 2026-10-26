@@ -1,0 +1,534 @@
+{
+  "audit_date_beijing": "2026-10-26",
+  "git_head_at_review": "3d8248fe57feb11c3088ad3ad501b65dfdd48816",
+  "passed": true,
+  "check_count": 82,
+  "checks": [
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始评分来源_v4/匿名样本身份映射.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始评分来源_v4/标准化重建诊断.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分标签长表.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始评分来源_v4/逐品评者中心尺度.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/主范围各真实等级表现.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/全量内层候选误差.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/全量内层划分.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/全量拟合真实量表评分.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/内层候选误差.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/内层样本划分.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/各模型原始量表折外预测.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/外层样本划分.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/外层选择.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/折内预处理参数.json"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/模型汇总.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/真实量表感官预测模型.joblib"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/真实量表缺失压力测试.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/逐轮逐维指标.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "代码/A题/评分预测/原始量表建模.py"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "代码/A题/评分预测/基线流程.py"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/附件样本真实量表评分长表.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/原始量表逐目标使用提示.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/附件样本45维连续评分.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/附件样本45维整数等级.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/150项原量表调整敏感性.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/外部实验匿名配对差值.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/外部实验日期与条件映射.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/外部实验适用边界.json"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/外部混合干预配对结果.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/外部配方成分身份映射.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/敏感性调整设计矩阵.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/第二问Top3_含因果证据边界.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/调整敏感性bootstrap.npz"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "学习/A题原始数据核验/2024_原始补充数据.xlsx"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "学习/A题原始数据核验/2026_v4原始品评/Raw sensory data anonymized.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/00_审查修正/逐项修订_v1/第二问Top3_附预测限制.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "赛题/A题/附件/1.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始评分来源_v4/匿名样本身份映射.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/关联_v1/节点身份与化学来源.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/候选谱.npz"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/候选谱索引.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/全量有界模型.joblib"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/内部支持域划分.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/感官画像汇总.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/支持域阈值.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/校准得分.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/统一留出评价.csv"
+    },
+    {
+      "check": "冻结产物哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/逐字段分布误差.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "赛题/A题/附件/1.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "赛题/A题/附件/4.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "赛题/A题/附件/8.xlsx"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "学习/A题原始数据核验/2024_原始补充数据.xlsx"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/00_审查修正/逐项修订_v1/第一问逐目标使用提示.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/首轮生成_v1/候选谱.npz"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/首轮生成_v1/候选谱索引.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/首轮生成_v1/样本划分.csv"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "结果/A题/00_审查修正/逐题复盘_v2/补充核验.json"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "代码/A题/生成迁移/有界生成对照.py"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "代码/A题/生成迁移/首轮生成.py"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "代码/A题/评分预测/基线流程.py"
+    },
+    {
+      "check": "来源或训练代码哈希",
+      "passed": true,
+      "evidence": "代码/A题/数据处理/准备数据.py"
+    },
+    {
+      "check": "已有独立核验通过",
+      "passed": true,
+      "evidence": "结果/A题/01_感官评分/原始量表_v1/独立核验.json"
+    },
+    {
+      "check": "已有独立核验通过",
+      "passed": true,
+      "evidence": "结果/A题/02_化合物风味分析/因果证据补强_v2/独立核验.json"
+    },
+    {
+      "check": "已有独立核验通过",
+      "passed": true,
+      "evidence": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json"
+    },
+    {
+      "check": "300行MAE与RMSE独立复算",
+      "passed": true,
+      "evidence": "各模型原始量表折外预测.csv → 逐轮逐维指标.csv"
+    },
+    {
+      "check": "第一问内外折隔离及覆盖",
+      "passed": true,
+      "evidence": "外层样本划分.csv + 内层样本划分.csv"
+    },
+    {
+      "check": "交付50项监督加2项缺监督",
+      "passed": true,
+      "evidence": "附件样本真实量表评分长表.csv"
+    },
+    {
+      "check": "第二问每目标3条且不声明单体因果",
+      "passed": true,
+      "evidence": "第二问Top3_含因果证据边界.csv"
+    },
+    {
+      "check": "外部混合干预边界",
+      "passed": true,
+      "evidence": "外部混合干预配对结果.csv"
+    },
+    {
+      "check": "第三问谱数量与物理未判定标识",
+      "passed": true,
+      "evidence": "候选谱索引.csv"
+    },
+    {
+      "check": "第三问画像仍显式标为Z",
+      "passed": true,
+      "evidence": "感官画像汇总.csv"
+    },
+    {
+      "check": "第三问54组完整比较",
+      "passed": true,
+      "evidence": "统一留出评价.csv"
+    },
+    {
+      "check": "当前入口存在",
+      "passed": true,
+      "evidence": "prediction_model: 结果/A题/01_感官评分/原始量表_v1/真实量表感官预测模型.joblib"
+    },
+    {
+      "check": "当前入口存在",
+      "passed": true,
+      "evidence": "q1_current_delivery: 结果/A题/01_感官评分/原始量表_v1/附件样本真实量表评分长表.csv"
+    },
+    {
+      "check": "当前入口存在",
+      "passed": true,
+      "evidence": "q1_current_verification: 结果/A题/01_感官评分/原始量表_v1/独立核验.json"
+    },
+    {
+      "check": "当前入口存在",
+      "passed": true,
+      "evidence": "q2_current_delivery: 结果/A题/02_化合物风味分析/因果证据补强_v2/第二问Top3_含因果证据边界.csv"
+    },
+    {
+      "check": "当前入口存在",
+      "passed": true,
+      "evidence": "q2_causal_evidence_verification: 结果/A题/02_化合物风味分析/因果证据补强_v2/独立核验.json"
+    },
+    {
+      "check": "当前入口存在",
+      "passed": true,
+      "evidence": "q3_experiment: 结果/A题/03_生成迁移/有界对照_v2"
+    },
+    {
+      "check": "当前入口存在",
+      "passed": true,
+      "evidence": "q3_verification: 结果/A题/03_生成迁移/有界对照_v2/独立核验.json"
+    },
+    {
+      "check": "当前预测入口异常用例",
+      "passed": true,
+      "evidence": "结果/A题/00_审查修正/系统性复审_20261026/预测异常分支核验.json"
+    }
+  ],
+  "scope": "artifact_integrity_contracts_and_selected_independent_recomputations_not_full_retraining",
+  "full_task_completed": false,
+  "q3_migration_executed": false,
+  "q1": {
+    "primary_scope": 45,
+    "scale": "real_panel_mean_0_6",
+    "mae": 0.4564578585708896,
+    "baseline_mae": 0.5167551890631767,
+    "rmse": 0.622261238520113,
+    "r2": 0.22411538249180302,
+    "improved_targets_out_of_50": 40,
+    "missing_targets": 2,
+    "max_recomputed_metric_error": 0.0
+  },
+  "q2": {
+    "candidates": 150,
+    "individual_causal_identification": false,
+    "ranking_scale": "historical_Z",
+    "holm_significant_contrasts_out_of_24": 5
+  },
+  "q3": {
+    "spectra": 6300,
+    "bounded_spectra": 2100,
+    "portrait_scale": "historical_Z",
+    "averages": [
+      {
+        "style": "Kriek",
+        "method": "bounded_quantile",
+        "projection_wasserstein": 9.535794250059517,
+        "marginal_wasserstein": 1.4263202630635634,
+        "common_pair_spearman_mae": 0.6171164525383855
+      },
+      {
+        "style": "Kriek",
+        "method": "resample",
+        "projection_wasserstein": 9.439221884378018,
+        "marginal_wasserstein": 1.3066250538599147,
+        "common_pair_spearman_mae": 0.6496169991867345
+      },
+      {
+        "style": "Kriek",
+        "method": "shared_pca",
+        "projection_wasserstein": 9.51784181517371,
+        "marginal_wasserstein": 1.5220301879427316,
+        "common_pair_spearman_mae": 0.6233541514983713
+      },
+      {
+        "style": "Lambic",
+        "method": "bounded_quantile",
+        "projection_wasserstein": 0.6691429107895485,
+        "marginal_wasserstein": 0.5266097836200023,
+        "common_pair_spearman_mae": 0.5789000478402788
+      },
+      {
+        "style": "Lambic",
+        "method": "resample",
+        "projection_wasserstein": 0.6120266597415348,
+        "marginal_wasserstein": 0.4228301003069146,
+        "common_pair_spearman_mae": 0.6116255038545412
+      },
+      {
+        "style": "Lambic",
+        "method": "shared_pca",
+        "projection_wasserstein": 0.6830086722602734,
+        "marginal_wasserstein": 0.633844990328457,
+        "common_pair_spearman_mae": 0.5903710602480055
+      },
+      {
+        "style": "Tripel",
+        "method": "bounded_quantile",
+        "projection_wasserstein": 0.40171562056691523,
+        "marginal_wasserstein": 0.35029046152721194,
+        "common_pair_spearman_mae": 0.3089817103295695
+      },
+      {
+        "style": "Tripel",
+        "method": "resample",
+        "projection_wasserstein": 0.45341640879295825,
+        "marginal_wasserstein": 0.37251130206257493,
+        "common_pair_spearman_mae": 0.3390429459095034
+      },
+      {
+        "style": "Tripel",
+        "method": "shared_pca",
+        "projection_wasserstein": 0.413212531489403,
+        "marginal_wasserstein": 0.4641060084651963,
+        "common_pair_spearman_mae": 0.32549237321224656
+      }
+    ],
+    "physical_feasibility_verified": false
+  },
+  "remaining_gaps": [
+    "两项乙醛标签缺监督",
+    "原量表高等级与真实缺失模式验证不足",
+    "第二问未形成新原量表模型重要性",
+    "第三问画像尚未更新原量表",
+    "跨风格迁移未执行",
+    "单位阈值和派生恒等式未闭合",
+    "论文主体及图表尚未全面同步"
+  ],
+  "evidence_sha256": {
+    "结果/A题/01_感官评分/原始评分来源_v4/来源核验.json": "f27c21e9c00a9c5174d117ae2cfe14c098e3e59acb7a71de7b0bff4c171bdbe0",
+    "结果/A题/01_感官评分/原始量表_v1/运行记录.json": "43d866ce1419eaad9fc2cd756fe7d52dbf9c09ae3d8add70a18de50ce26e1eeb",
+    "结果/A题/01_感官评分/原始量表_v1/交付导出核验.json": "cb00b88e9b4a362d261d255ffe40c2be7bb861909504548c5bbe05c50ce379a6",
+    "结果/A题/02_化合物风味分析/因果证据补强_v2/运行记录.json": "d7658192335823d35f408a73b98cb99e0268051c3679c9dcec018e434c8ba362",
+    "结果/A题/03_生成迁移/有界对照_v2/运行记录.json": "126df34454c7a9604587915563f958dbc99c06a8978625e85907e4b954771ca2",
+    "结果/A题/01_感官评分/原始量表_v1/独立核验.json": "6a4f2fd094f04c0ec92d597770a8ae88ded8d469d64e931163c572d9df1e7918",
+    "结果/A题/02_化合物风味分析/因果证据补强_v2/独立核验.json": "a8e84fa8d4459bb9dcb9ee9e26630b08a09e87f2cf092da7162eac474a145806",
+    "结果/A题/03_生成迁移/有界对照_v2/独立核验.json": "f42063b9ccfaa87916a23eaff91b93a74b73eb0d4ae818c71839dd09406d8b26",
+    "结果/A题/00_审查修正/系统性复审_20261026/预测异常分支核验.json": "921089a960a46a3b6057f308dc02f7d49440a29b544129ccbb878038dfa895c0",
+    "代码/A题/配置/前两问交付与第三问阶段状态.json": "a9c2929acbdd0057b424232c064fd5f2ab324370ea74179f508c40b3411f3f9d",
+    "Deepseek 的建议/02_现有方案改进建议.md": "a7f6142fc44ca417b95c4dc13497c1f25e1fbeba9e42184f4b5a161630966eda",
+    "Deepseek 的建议/03_执行优先级与交稿自检清单.md": "10c750a0f5cda40de6fe463281d2b18338fbf8cdfa109aec130abf95dfa05fa2",
+    "Deepseek 的建议/07_论文正文初稿v0.1.md": "99d7b2d8917dfbbab9b2f322b53b01610a6fbad61d12449b9e00de29bc2f341f"
+  },
+  "code_sha256": "6f13c113e8c4cf7f5fa5aa2071c45488ee8be0c474793c89d14422f965d0e136"
+}

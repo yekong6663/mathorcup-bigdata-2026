@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "cases": [
+    "正常输入数值不变且三种样本身份正确",
+    "缺少身份列",
+    "空表",
+    "重复身份",
+    "空身份",
+    "重复列名",
+    "全缺失",
+    "无穷值",
+    "非数值",
+    "未知列名",
+    "保护附带JSON",
+    "保护已有CSV",
+    "部分缺列及越训练范围显式提示"
+  ],
+  "case_count": 13,
+  "test_data_are_synthetic_not_competition_results": true,
+  "code_sha256": "c4dcc529f8b530ecd4735bbcfe950aab4f26baa3567671dc15a4b68410290594",
+  "interface_sha256": "35ee35cd5fe0c4209412340a76854b636a9509d478faca7c6680af998a318d03"
+}

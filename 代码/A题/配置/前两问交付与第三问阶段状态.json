@@ -22,19 +22,26 @@
   "q2_target_scale": "historical_provided_Z_not_new_raw_PLS_explanation",
   "q3_existing_portrait_scale": "historical_provided_Z_raw_scale_reevaluation_pending",
   "relative_grade_policy": "historical_comparison_superseded_by_verified_raw_scale_delivery",
-  "missing_sensory_targets": ["A_acetaldehyde_unmapped", "F_acetaldehyde_unmapped"],
+  "missing_sensory_targets": [
+    "A_acetaldehyde_unmapped",
+    "F_acetaldehyde_unmapped"
+  ],
   "q3_planning_authorized": true,
   "q3_plan": "文档/03_第三问/A题_第三问解题思路与执行路径.md",
   "q3_model_experiments_status": "bounded_generation_comparison_verified_mixed_results",
   "q3_experiment": "结果/A题/03_生成迁移/有界对照_v2",
   "q3_verification": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json",
   "q3_current_report": "文档/03_第三问/A题_有界生成修正与留出验证_v2.md",
-  "latest_review": "文档/00_综合规划与审查/A题_逐题复盘核查与修正_20261025.md",
+  "latest_review": "文档/00_综合规划与审查/A题_系统性流程复审与Deepseek对照_20261026.md",
   "q3_migration_status": "not_started",
   "q3_physical_feasibility_verified": false,
   "q3_validation_predictor_policy": "refit_on_matching_training_fold_only",
   "full_data_q1_model_use": "final_candidate_display_only_not_heldout_accuracy",
   "q2_full_data_explanation_use": "post_hoc_description_only_not_q3_feature_selection",
   "unknown_physical_constraints_policy": "information_insufficient_never_automatic_pass",
-  "historical_interface": "结果/A题/02_化合物风味分析/分层案例_v1/跨问接口状态.json"
+  "historical_interface": "结果/A题/02_化合物风味分析/分层案例_v1/跨问接口状态.json",
+  "latest_review_verification": "结果/A题/00_审查修正/系统性复审_20261026/执行路径核验.json",
+  "q1_current_prediction_entry": "代码/A题/评分预测/原始量表安全预测.py",
+  "current_progress_plot_entry": "代码/A题/可视化/绘制当前进度.py",
+  "full_task_completed": false
 }
