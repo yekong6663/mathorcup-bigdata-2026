@@ -1,0 +1,11 @@
+{
+  "candidate_count": 110,
+  "positive_step_candidates": 88,
+  "eligible_positive_candidates": 0,
+  "eligible_source_fold_groups": 0,
+  "eligible_zero_step_groups": 22,
+  "tolerance": 1e-10,
+  "physical_success_claim": false,
+  "primary_candidates_modified": false,
+  "scope": "existing_5_step_grid_locked_path_fixed_models_only"
+}

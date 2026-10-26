@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "analysis_type": "post_hoc_diagnostics_fixed_models_not_new_independent_experiment",
+  "ablation_rows": 88,
+  "dense_grid_candidates": 462,
+  "grid_refinements_with_changed_step": 2,
+  "max_objective_improvement": 0.004212136454480875,
+  "unique_beers": 11,
+  "rank_metric_groups": 54,
+  "max_old_endpoint_spectrum_difference": 0.0,
+  "models_retrained": false,
+  "git_head_at_run": "4d2672a2eb827316061bceb2575663f5fae832a3",
+  "code_sha256": "826a0b62760608835afb112fa456a9659e13e4ed4aa49058019ea5eaee8f3703",
+  "sources": {
+    "结果/A题/03_生成迁移/原量表与迁移_v1/运行记录.json": "d7435e6a27646262c849b6b304483507082769e91117e493d6c721b608dcff66",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json": "f47443a08577b69e921864c1b0c944f8993e73d753d9aae7e76a4a5f53355ec8",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移谱与画像.npz": "5edbdcfce3bca045636f5ecd67f2558c24a7a14214f45a0145b87e0e35e14493",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移候选路径.csv": "f93b99c1061050378b58a6edaa55d96bd141ddbe15e1704a85111e5406b57302",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/缺陷逐项检查.csv": "1c6eab928e7592119a6a8baca13d6db48c175a4c8d00d3d8edf95eb247f5aa7e",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预设权重候选选择.csv": "5901180e4f10674d95ec2a1db83da2265fc29fb79a962370e5a7195928fa8e0d",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱.npz": "1b24267c00e5f525e5af241877500ff0d990c6ede3436bebcbc89e58541e6e85",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱索引.csv": "0f011353ccfc6d8771706ec7efcfa44905ddde43e8530512eb149ae68912a5d0",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69"
+  },
+  "model_hashes": {
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b"
+  },
+  "artifacts": {
+    "主候选逐折诊断.csv": "5792fa6e43aae69adbacfb4d9255637ac417406d1985d37ecad3ef7c3d5f1b61",
+    "分项对照.csv": "ee63ffa4dd58e8b40797b52f52abfea849ebaa1f6ee9a5d4e71f06a6807509c9",
+    "分项对照汇总.csv": "e20749a4fa3eca149117c39e2a20012cd93590d26acace442a12e284d14b22de",
+    "固定模型条件重采样.csv": "65e403d9d27d459e83a31819b2c6812f73428524a875aa872c2e2f28534527e0",
+    "按啤酒聚合稳定性.csv": "133e01d437b005d67a0f89d220ae2b66916167b74b35a3d54ee1601f8ac94cc5",
+    "步长网格敏感性.csv": "8e2d6be4fb9360270ac154c8957ebef3cd27b42f17d7626fab8b3a3759cfb9cd",
+    "训练秩口径生成评价.csv": "b392aa763a5f1223333dcd76f0e63a99791cccda2fad6b8b67e44c4b5dde3d4d",
+    "训练秩口径生成评价汇总.csv": "9377e8d7a37252d6f49adfb88aa16a862029d56eef9f1f2517c2e4eeeb1dd316",
+    "预测感官缺陷变化.csv": "42d20cb9c109f03e85e4db75a7e68fc4a907395ab70ba89230dc9447e12c7787",
+    "预测感官缺陷变化汇总.csv": "45d9237ace0061fff4c869162066fd3a8a3c98240468d92c2f8f1a0bd2f75430"
+  }
+}

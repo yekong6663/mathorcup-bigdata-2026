@@ -1,0 +1,10 @@
+﻿style,method,train_rank_marginal_wasserstein
+Kriek,bounded_quantile,0.1885677635789237
+Kriek,resample,0.15764369294210656
+Kriek,shared_pca,0.22180069306652297
+Lambic,bounded_quantile,0.17639675570071142
+Lambic,resample,0.1483089573348476
+Lambic,shared_pca,0.21829331295666352
+Tripel,bounded_quantile,0.10825655210375591
+Tripel,resample,0.11099197329622174
+Tripel,shared_pca,0.14317347846617207

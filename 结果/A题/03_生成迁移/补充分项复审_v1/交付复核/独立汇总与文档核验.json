@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "main_metric_max_difference": 1.1102230246251565e-16,
+  "prediction_delta_max_difference": 0.0,
+  "ablation_rows_verified": 88,
+  "source_beers": 11,
+  "source_fold_groups": 22,
+  "local_links_checked": 50,
+  "source_hashes_verified": true,
+  "screening": {
+    "candidate_count": 110,
+    "positive_step_candidates": 88,
+    "eligible_positive_candidates": 0,
+    "eligible_source_fold_groups": 0,
+    "eligible_zero_step_groups": 22,
+    "tolerance": 1e-10,
+    "physical_success_claim": false,
+    "primary_candidates_modified": false,
+    "scope": "existing_5_step_grid_locked_path_fixed_models_only"
+  },
+  "code_sha256": "b819690ebc8b07c1c72212d5f2301ebc2b8d9dbaa69eb44658db8e76bc4366ac",
+  "document_sha256": {
+    "文档/03_第三问/A题_第三问补充推导与分项复审.md": "5e0a940f10175d4078e8cc267fc1681d9229fb0417d56f48c03dac77d28bd4fe",
+    "文档/03_第三问/A题_原量表画像与保守迁移结果.md": "1c2ff0af71ca144939eb6f9a9fb62ed060135cba2c37afdeb10f339b56eada65",
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md": "95e395ca5f47851ec247d15682020bebe06ff79c7c3ec1de32868cd34684c80a",
+    "Deepseek 的建议/07_论文正文初稿v0.1.md": "00411fce7a4f644a084ac0c34e67fe7416f59b3c720ff5e72a922048df3f26e2",
+    "文档/00_综合规划与审查/A题_三问衔接复核与第三问推进交付_20261026.md": "f0de213fdd7f0c0bf5a691ac1ffe7182c380ffd1f5f4e555995697b86f3fa903"
+  }
+}
