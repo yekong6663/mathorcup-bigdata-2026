@@ -32,7 +32,7 @@
   "q3_experiment": "结果/A题/03_生成迁移/原量表与迁移_v1",
   "q3_verification": "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json",
   "q3_current_report": "文档/03_第三问/A题_原量表画像与保守迁移结果.md",
-  "latest_review": "文档/00_综合规划与审查/A题_三问衔接复核与第三问推进交付_20261026.md",
+  "latest_review": "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md",
   "q3_migration_status": "conservative_statistical_transfer_executed_and_independently_verified_partial_constraints_only",
   "q3_physical_feasibility_verified": false,
   "q3_validation_predictor_policy": "refit_on_matching_training_fold_only",
@@ -40,7 +40,7 @@
   "q2_full_data_explanation_use": "post_hoc_description_only_not_q3_feature_selection",
   "unknown_physical_constraints_policy": "information_insufficient_never_automatic_pass",
   "historical_interface": "结果/A题/02_化合物风味分析/分层案例_v1/跨问接口状态.json",
-  "latest_review_verification": "结果/A题/03_生成迁移/补充分项复审_v1/交付复核/独立汇总与文档核验.json",
+  "latest_review_verification": "结果/A题/03_生成迁移/题意与阈值复审_v1/复审核验.json",
   "q1_current_prediction_entry": "代码/A题/评分预测/原始量表安全预测.py",
   "full_task_completed": false,
   "q3_generation_experiment": "结果/A题/03_生成迁移/有界对照_v2",
@@ -49,7 +49,7 @@
   "q3_migration_source_beers": 11,
   "q3_current_entry": "代码/A题/生成迁移/原量表画像与迁移.py",
   "historical_progress_plot_entry": "代码/A题/可视化/绘制当前进度.py",
-  "current_progress_report": "文档/03_第三问/A题_第三问补充推导与分项复审.md",
+  "current_progress_report": "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md",
   "q3_supplementary_review": "文档/03_第三问/A题_第三问补充推导与分项复审.md",
   "q3_supplementary_verification": "结果/A题/03_生成迁移/补充分项复审_v1/补充核验.json",
   "current_paper": "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md",
@@ -57,5 +57,40 @@
   "q3_supplementary_analysis_type": "fixed_model_post_hoc_diagnostics",
   "q3_additional_predicted_defect_constraint_nonzero_feasible_candidates": 0,
   "q3_additional_constraint_scope": "88_positive_candidates_existing_5_step_locked_paths_only",
-  "current_review": "文档/00_综合规划与审查/A题_三问衔接复核与第三问推进交付_20261026.md"
+  "current_review": "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md",
+  "q3_threshold_main_selected": {
+    "cases": 88,
+    "applicable": 52,
+    "nonworsening": 52,
+    "unknown": 36,
+    "scope": "DMS_and_4VG_two_threshold_scenarios_only"
+  },
+  "task_coverage": "partial_physical_constraints_and_two_sensory_targets_unresolved",
+  "submission_ready": false,
+  "stage_evidence": {
+    "q1": {
+      "execution_state": "verified",
+      "verification": "结果/A题/01_感官评分/原始量表_v1/独立核验.json",
+      "sha256": "6a4f2fd094f04c0ec92d597770a8ae88ded8d469d64e931163c572d9df1e7918",
+      "meaning": "computational_verification_only_not_full_task_coverage"
+    },
+    "q2": {
+      "execution_state": "verified",
+      "verification": "结果/A题/02_化合物风味分析/因果证据补强_v2/独立核验.json",
+      "sha256": "a8e84fa8d4459bb9dcb9ee9e26630b08a09e87f2cf092da7162eac474a145806",
+      "meaning": "computational_verification_only_not_full_task_coverage"
+    },
+    "q3_generation": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json",
+      "sha256": "f42063b9ccfaa87916a23eaff91b93a74b73eb0d4ae818c71839dd09406d8b26",
+      "meaning": "computational_verification_only_not_full_task_coverage"
+    },
+    "q3_migration": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json",
+      "sha256": "f47443a08577b69e921864c1b0c944f8993e73d753d9aae7e76a4a5f53355ec8",
+      "meaning": "computational_verification_only_not_full_task_coverage"
+    }
+  }
 }

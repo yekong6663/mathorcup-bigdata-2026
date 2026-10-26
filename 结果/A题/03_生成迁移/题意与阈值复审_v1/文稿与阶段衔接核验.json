@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "threshold_denominators_verified": true,
+  "current_paper_and_active_draft_agree": true,
+  "q3_sections_ordered": true,
+  "q1_q2_q3_scale_boundary_present": true,
+  "checked_local_links": 47,
+  "stages_with_verified_artifact_hashes": 4,
+  "full_physical_feasibility_verified": false,
+  "submission_ready": false,
+  "document_sha256": {
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md": "08f07121d4a01a155a0cd63236af40c4808c62f633ed32cfad4b33a4c168c2a0",
+    "Deepseek 的建议/07_论文正文初稿v0.1.md": "526a9d996eab44b47accb740c2aa3f752ccef46d0d9539b7e93c2c473d3820f2",
+    "文档/03_第三问/A题_原量表画像与保守迁移结果.md": "c97128683f4c2e0f2b08803757652932121ee57ac513efc13bac7bda2a94ba7b",
+    "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md": "fe184530f716cd2ccbdee8a0ff4e06f2764b8af72941d697df8f124b0cb24877"
+  },
+  "state_sha256": "f48c1d33c4b3bcec4447021a8b39c0880da01c13854a007213497403f8b7f1e1",
+  "code_sha256": "163f6daacfb2816d2b9b1f4c45416bfdd1ded0302b54ebd76698e64a815b005e"
+}

@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "git_head_at_run": "d61ffc12927c4d9460e49ca8fd0e40043a9e9fc9",
+  "code_sha256": "293d44eb7efc88581e813449a8672704cda1af357430b09c02518435c36dfd46",
+  "rows_recomputed": 1320,
+  "paths_recomputed": 330,
+  "maximum_distance_error": 1.5543122344752192e-15,
+  "original_raw_artifacts_unchanged": true,
+  "training_repeated": false,
+  "all_threshold_cases": {
+    "scope": "all_330_candidates",
+    "feature": "all",
+    "threshold_kind": "all",
+    "rows": 1320,
+    "applicable": 780,
+    "nonworsening": 648,
+    "worsening": 132,
+    "unknown": 540,
+    "unique_beers": 11,
+    "source_fold_units": 33
+  },
+  "heldout_selected_cases": {
+    "scope": "heldout_selected_lambda1",
+    "feature": "all",
+    "threshold_kind": "all",
+    "rows": 88,
+    "applicable": 52,
+    "nonworsening": 52,
+    "worsening": 0,
+    "unknown": 36,
+    "unique_beers": 11,
+    "source_fold_units": 22
+  },
+  "source_hashes": {
+    "结果/A题/03_生成迁移/原量表与迁移_v1/运行记录.json": "d7435e6a27646262c849b6b304483507082769e91117e493d6c721b608dcff66",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json": "f47443a08577b69e921864c1b0c944f8993e73d753d9aae7e76a4a5f53355ec8",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/缺陷逐项检查.csv": "1c6eab928e7592119a6a8baca13d6db48c175a4c8d00d3d8edf95eb247f5aa7e",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移候选路径.csv": "f93b99c1061050378b58a6edaa55d96bd141ddbe15e1704a85111e5406b57302",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移谱与画像.npz": "5edbdcfce3bca045636f5ecd67f2558c24a7a14214f45a0145b87e0e35e14493",
+    "赛题/A题/2026年MathorCup大数据挑战赛-赛道A初赛.pdf": "494025cf76c5d47af576927fcf6cd3a073d61db5842d56aaf0ad4da5f4660a78",
+    "Deepseek 的建议/02_现有方案改进建议.md": "a7f6142fc44ca417b95c4dc13497c1f25e1fbeba9e42184f4b5a161630966eda",
+    "Deepseek 的建议/09_推进思路系统性复审.md": "2c3649b269f8c291e195aaf717b6c2f7d479d18c9631f5ac27d467460624e806",
+    "结果/A题/00_数据审计/目标字段映射.csv": "1ee995c299863235f2919e087a736d1432751a88ec495126918e1718900b315d"
+  },
+  "artifacts": {
+    "几何推导与逐路径复算.csv": "5ecb460b8fe4a1eda4be04e8af23bb8255cd2356dd3d95630b1cdd565f1695cd",
+    "评分卡维度覆盖.csv": "db5e7432a3a5c2fe0fe55615c50046e1ad707aa7c2bbb1774f62c4041da9e1c0",
+    "超阈约束边界例检.csv": "998ab3ed7d72d610097fafa2df24bbb0ae58d2f02591e1fe957873e1bffac5bf",
+    "阈值分母与未知项汇总.csv": "11c5c9ec9b018398db9bd063202723fc1f47e7d0c52120362fdd949082808f18"
+  }
+}
