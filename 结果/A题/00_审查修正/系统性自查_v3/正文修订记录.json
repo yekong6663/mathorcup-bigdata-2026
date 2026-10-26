@@ -1,0 +1,22 @@
+{
+  "before_sha256": "8c36a5d0df95a90d0d280d86546663dca7b33327b3bf9d46e0eabb99c09bc7a9",
+  "after_sha256": "93f5defba94ddd411dd1b8130ae6d6279d62df98cb554e40639872fcb1c6ac0e",
+  "source": "existing_verified_results_no_new_fit",
+  "images_before": 0,
+  "images_after": 9,
+  "chapter5_chinese_before": 876,
+  "chapter5_chinese_after": 2229,
+  "key_changes": [
+    "定义列载荷与代码转置",
+    "分开W与B_h",
+    "定义预测器的u到x接口",
+    "补二次型与超阈分段推导",
+    "补假设例外",
+    "原量表重绘并接入9图",
+    "补第一问目标与指标推导",
+    "标明参数未全面敏感性检验",
+    "图6限定全量8维候选展示",
+    "图8标明11款两轮平均",
+    "参数表竖线转义"
+  ]
+}

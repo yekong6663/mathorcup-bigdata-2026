@@ -1,0 +1,16 @@
+{
+  "top3_indices": [
+    1000,
+    50,
+    3
+  ],
+  "sample_indices": [
+    1000,
+    250
+  ],
+  "coefficient_signs": [
+    1000,
+    231,
+    50
+  ]
+}

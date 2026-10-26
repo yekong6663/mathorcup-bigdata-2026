@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "scope": "current_revision_and_prior_numeric_evidence_not_clean_environment",
+  "local_links_checked": 31,
+  "figures_checked": 9,
+  "advice_versions_checked": 4,
+  "code_syntax_checked": 5,
+  "draft_synced": true,
+  "research_gaps_retained": true,
+  "evidence": {
+    "隔离复核结果.json": "d1c15491df986cfe8c665891777ce85b50fb646400e84b7cc943fce259ed78b6",
+    "数学与建议版本核验.json": "c2c17c3fac592bea95cc886e41a3da4160f6d191555169e45d6493a5eca92e21",
+    "绘图核验.json": "ab5d00365a37cf47e48522d7365d657b25c77122576c24c5492b88f7ef8bfc13"
+  },
+  "final_files": {
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md": "93f5defba94ddd411dd1b8130ae6d6279d62df98cb554e40639872fcb1c6ac0e",
+    "文档/00_综合规划与审查/A题_全内容系统自查与建议逐项裁决_20261026.md": "573c5ecaadd811a55d735eac1a9845e1f2927312f181a265f7906824b0192cc3",
+    "代码/A题/配置/前两问交付与第三问阶段状态.json": "59a4410d52306576190794f2b640b995bb08fde4ebb61059f50b4bcadeee68a5",
+    "结果/A题/00_审查修正/系统性自查_v3/正文图件证据索引.csv": "1f4b51c39dad3d7c4ef396dd639a6c452dd3a308f2ab92ca0cad08553c467454",
+    "代码/A题/可视化/系统自查正文图件.py": "463d5ac53777c2e9243bee81823dc7426f56036deae20e1cd587eaaf98e6abdb",
+    "代码/A题/验证/全链路隔离目录复核.py": "d2d902bc69de63014ffd3ce279f0fd4eb16dcc8f871df69f1c43124e4e19fb90",
+    "代码/A题/验证/系统自查数学与第二问复算.py": "7773259e47651dcaabd10bccb24bd5d58f4b04c19657cb353632c2a9c4a6d932",
+    "代码/A题/验证/落实系统自查正文.py": "fbed59f7ff1e18863307234ae195c5e2d109e06339b6a51a5c189450c0867739",
+    "代码/A题/验证/核验系统自查修订.py": "f838bbb38391c9578f654cf27174c75ccaf63a4c8bab22f021ae3375b74a4cbf"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "q2_targets": 50,
+  "q2_frequency_cells": 11550,
+  "q2_pairwise_jaccard": 0.1907738058058058,
+  "q2_reference_jaccard": 0.2932,
+  "q3_sources": 33,
+  "max_affine_error": 1.1796119636642288e-15,
+  "source_files": {
+    "建议——Deepseek/09_推进思路系统性复审.md": "26dc554b40985f25cddbdb8e11df133a7024903b1d103885bf145794bb81012c",
+    "建议——Deepseek/10_整体完成度评价与收尾执行建议.md": "6c9abfcdfe2ab1b967ed9c301a810854696825f518134e4b4ae7f519753a542d",
+    "建议——另一个codex/06_整体推进思路系统性复审_20261026.md": "21e49556998ff95573c5696ba657756519238f4ed4e18758d5bd330ae096cff9",
+    "建议——另一个codex/07_A题整体完成度评价与收尾建议_20261026.md": "6e16a23f3d6e352c97c733de9c8bdf5a3376a1459524440c203bdba7ee955721",
+    "代码/A题/验证/系统自查数学与第二问复算.py": "7773259e47651dcaabd10bccb24bd5d58f4b04c19657cb353632c2a9c4a6d932",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/千次重采样记录.npz": "231abcf89ccdd04b52bb2d54df8775e9eaf5c3080b762e3329cf0ff50510ee03",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/逐维Top3千次复审.csv": "74e2bc7e9bec3287779ab7ce41e2c6705a1ebbd241c902c41209cfc9d780d356",
+    "结果/A题/03_生成迁移/延续创新_v2/等代价逐源对照.csv": "046bf6ee39ab59df9094cf83433a6cbd1ab61fe9fbf400aac39b437d4cb94c29",
+    "结果/A题/03_生成迁移/延续创新_v2/等代价谱与预测.npz": "365b6bc03c9dd255679d84eb944e476f6f7377ef6bb454ac908adfd4909d8669"
+  },
+  "limits": "not_new_model_training_not_physical_validation"
+}

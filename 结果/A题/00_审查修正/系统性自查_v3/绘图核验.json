@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "new_figures": 2,
+  "body_figures": 9,
+  "raw_target_count": 50,
+  "improved_targets": 40,
+  "not_improved_targets": 10,
+  "sources": {
+    "结果/A题/01_感官评分/原始量表_v1/模型汇总.csv": "f2ba375d068087a3a0cfe8b53c37c383ad44bcf016fa88fd5125ce686e9d5e08",
+    "结果/A题/01_感官评分/原始量表_v1/主范围各真实等级表现.csv": "57bf97fa2ae696bee462a9b72803e8231c4584bd9c6787ecf6369985b6b35d52",
+    "结果/A题/01_感官评分/原始量表_v1/原始量表逐目标使用提示.csv": "90ffc819cd7285838d75f6ccb4da5bc10be3a0dbf62d0ff2bccb41bb954d9c0b"
+  },
+  "embedded_titles": false,
+  "script_sha256": "463d5ac53777c2e9243bee81823dc7426f56036deae20e1cd587eaaf98e6abdb"
+}

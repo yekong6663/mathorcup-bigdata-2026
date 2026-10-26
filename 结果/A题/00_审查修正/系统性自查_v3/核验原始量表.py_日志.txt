@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "raw_scale_verified": true,
+  "independent_identity_matches": 250,
+  "raw_label_cells_recomputed": 12500,
+  "oof_rows_checked": 75000,
+  "selected_fold_models_refitted": 10,
+  "metric_rows_recomputed": 300,
+  "missing_stress_records_recomputed": 60,
+  "max_prediction_error": 0.0,
+  "missing_acetaldehyde_targets_not_fabricated": true,
+  "grade_target": "rounded_observed_panel_mean_not_individual_rating_accuracy",
+  "all_old_z_inverse_parameters_verified": false,
+  "delivery_wide_and_long_verified": true,
+  "code_sha256": "b098d8f83e4a5929f7a1ae07246df563c1d8027d6ca32de79e8cf79221aa1519"
+}
+
