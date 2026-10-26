@@ -1,0 +1,12 @@
+{
+  "version": "review-action-v1",
+  "output_dir": "结果/A题/00_审查修正/联合审查落实_v1",
+  "seed": 2026102607,
+  "rates": [0.1, 0.2],
+  "q1_policy": "reuse_each_outer_training_selected_spec_no_retuning",
+  "mask_policy": "training_quantiles_and_training_correlation_block_with_column_count_matched_random_control",
+  "q3_evaluator": {"family": "ridge", "alpha": 1000.0, "indicator": true, "clip_quantiles": [0.01, 0.99]},
+  "q3_policy": "evaluate_frozen_lambda_1_candidates_only_no_reselection",
+  "tolerance": 1e-7,
+  "scope": "posthoc_internal_diagnostics_not_external_or_causal_validation"
+}

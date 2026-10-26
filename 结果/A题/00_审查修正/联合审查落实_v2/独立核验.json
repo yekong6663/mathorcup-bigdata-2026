@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "prediction_rows": 8500,
+  "fold_scenarios": 170,
+  "q3_evaluations": 132,
+  "physical_rows": 330,
+  "max_prediction_difference": 2.220446049250313e-15,
+  "source_artifacts_unchanged": true,
+  "checker_sha256": "255ed32af232edc8dab31f541b93160c5a48fb0803b86eb6d3dceb9b2875a8ff",
+  "q1_mask_controls_correct": true,
+  "physical_complete": false,
+  "no_candidate_reselection": true,
+  "references": {
+    "experiment_manifest": "a6758fc2982565f7fa7bb37c6c6b2fcf35bffe1933569201c1e936d36ca39a52",
+    "evaluator_metrics": "04ca81f471e051310741bf6db5101288d4317dc1936e68db75425db576c9ce06"
+  }
+}

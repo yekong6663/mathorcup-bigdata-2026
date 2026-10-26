@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "local_links_checked": 43,
+  "advice_rows": 22,
+  "numbered_references": 6,
+  "current_draft_synced": true,
+  "document_hashes": {
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md": "8c36a5d0df95a90d0d280d86546663dca7b33327b3bf9d46e0eabb99c09bc7a9",
+    "建议——Deepseek/07_论文正文初稿v0.1.md": "5a98d68dc7faa723bc6aea7c2a298a91460e7941c4238d25106d4ef8926101d0",
+    "文档/00_综合规划与审查/A题_联合审查修改落实与自查_20261026.md": "041a3bd615fbfcf18a030a7238e8c183f9c94d2f11b8df56336195e3bd6abdbb",
+    "文档/01_第一问/A题_结构化缺失与尾部诊断.md": "bf0221ac0862e7a40fc411727749ef9face18f5f0e09c94763d09d6c293f0700",
+    "文档/03_第三问/A题_冻结候选双评估器与物理覆盖.md": "56e78f100916b734c2d2ef0b5f7431b338fb328b1e5e52998b1313a165c76c21"
+  },
+  "state_sha256": "8be80b6d754d85184959a2383a6b8a6d5a21fd8ed96b1d482d728bd4c7ff53f5",
+  "code_hashes": {
+    "收尾联合审查落实.py": "f52592295a95be9dd51f9d5b96114d14c0d8f281b859ac15e4efc9376be8dee7",
+    "同步联合审查落实文档.py": "93f23c23631ef27aebd2c43e550766cfa5e921df11aa2e7f8d339fb9c8b02e66"
+  },
+  "v1_archival_only": "whole_column_matched_random_degenerate_corrected_in_v2",
+  "artifacts": {
+    "建议执行状态.csv": "f6c87c539c251fec1597b5eff696f58f20f63ae274b2987537c8ea020c2c6a1f",
+    "正文修改对照.json": "30cefaf48af67239ee76c4b395e39a6c62ef38064c37e3578ce85e89c05628b2",
+    "独立核验.json": "3bd8e613d2f6c67a45a836450873d6e98401cd8cd12655b625b15bd5ba9dff42",
+    "第二问正文千次频率.csv": "95cc67a4f1e32f1487567a4ae2d77932901017f9f73c2a9e404a5aa6a1dc7793",
+    "运行记录.json": "a6758fc2982565f7fa7bb37c6c6b2fcf35bffe1933569201c1e936d36ca39a52",
+    "图像/第一问结构化缺失对照.pdf": "66e9e0b6e2547a8cd0b5c2235e2d3cf92a93ec75f57e90aaf5cefb25443daabe",
+    "图像/第一问结构化缺失对照.png": "4a5145c573c6ee0cd3a3602419167d1f9d64e5ecb5261ae4ddddcc0b17983ead",
+    "图像/第一问结构化缺失对照.svg": "94d294f6f2e4c2f6309d30bb166f8f57957b05bec94dbf6f688f915f9456c86f",
+    "图像/第三问冻结候选预测器分歧.pdf": "0efadc97b4d0818a6856cef9a915cca8a362985cfb8fca39200a57e750a1f914",
+    "图像/第三问冻结候选预测器分歧.png": "bac6d47cea1cec995c87ee38c280a54ea030304acaef16dc1b581ded296515dd",
+    "图像/第三问冻结候选预测器分歧.svg": "e1802433f6998bd9609a59ac1532f868bc1cb0b17d1552b87bd8f0a79ea69739",
+    "第一问/当前目标字段交付合同.csv": "1ca428f97d93da266b9ac529dae3acc5bd93519991171c10749ba4b590824154",
+    "第一问/当前目标字段映射.csv": "6ece7fe898b3e18fcd07eb613253163bf723caaa079f9e19d2043dc924195fbb",
+    "第一问/等级混淆计数.csv": "8e22c7e29456a921ca20fcaa9fc932fc0d17f114cd4cacbb522c5af1fc9ed273",
+    "第一问/缺失汇总.csv": "4c4b5f660df50bf2ebb5ae7eb7d3a56c365badffd280b90cef07596213b8fef2",
+    "第一问/缺失逐折指标.csv": "d3aad6df65796bd89cf0d7baff53202a07a2f738752a61fd0b6b997dfdd2baef",
+    "第一问/缺失预测与掩码.npz": "3b0845697f6df4918863dcf275e84da38d96c54bee93f3a94955ffacc01296da",
+    "第一问/缺失预测索引.csv": "3244d43d1fad2eabc5e698c1d56ef25b851fc72b804ee82bf294f39e3a7d25bc",
+    "第一问/训练侧掩码规则.json": "c852c28738d44427e46c30dfc3fb57fa55f9c099d7c917c0a0c71496fec15443",
+    "第一问/逐目标尾部诊断.csv": "5c2952c6234136ecc80865a23e9a4ef5a3dc46609ad1000dd975f1988c7c1ce5",
+    "第三问/五类缺陷物理覆盖.csv": "cbfaf4c1d785735052be3ebb05ed12e4d73c883b0f868b6dbf4df714728592ab",
+    "第三问/候选分层验收合同.csv": "5c84ef702946c3e0bed52c81075314e2824a8d3f57ba8cd7224cc06e029e9e15",
+    "第三问/冻结候选双评估器.csv": "6a12a8a7731dcb1158007c782d5e137293558269714c927abac8a782fe438aec",
+    "第三问/双评估器汇总.csv": "f50d52dc69dbae5e3628fd6ab96d94f74967c7f30a1f1b474c53c2d6b96c4d0d",
+    "第三问/双评估器预测.npz": "fdafdf9656d008376d0a829ace35fc7bc0962516a3124f3ae3a4b4c48a65dbb3",
+    "第三问/评估器留出误差.csv": "04ca81f471e051310741bf6db5101288d4317dc1936e68db75425db576c9ce06",
+    "第三问/评估器真实留出预测.csv": "b70722191ae919bd84d8d95feec1973929937dea8aa016d2740fcc06af8ceed9",
+    "第三问/评估器误差汇总.csv": "678d020e536e143f36566d5dc7ed6a151d72107bb513e84b66d6d218b01ab88d"
+  },
+  "visual_inspection": "two_figures_legible_no_embedded_titles",
+  "complete_submission": false
+}
