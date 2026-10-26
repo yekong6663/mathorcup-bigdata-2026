@@ -32,7 +32,7 @@
   "q3_experiment": "结果/A题/03_生成迁移/延续创新_v2",
   "q3_verification": "结果/A题/03_生成迁移/延续创新_v2/独立核验.json",
   "q3_current_report": "文档/03_第三问/A题_延续求解与两项建模创新结果.md",
-  "latest_review": "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md",
+  "latest_review": "文档/00_综合规划与审查/A题_联合审查修改落实与自查_20261026.md",
   "q3_migration_status": "pls_coupled_equal_cost_candidates_verified_partial_physical_constraints_only",
   "q3_physical_feasibility_verified": false,
   "q3_validation_predictor_policy": "refit_on_matching_training_fold_only",
@@ -40,7 +40,7 @@
   "q2_full_data_explanation_use": "post_hoc_description_only_not_q3_feature_selection",
   "unknown_physical_constraints_policy": "information_insufficient_never_automatic_pass",
   "historical_interface": "结果/A题/02_化合物风味分析/分层案例_v1/跨问接口状态.json",
-  "latest_review_verification": "结果/A题/03_生成迁移/题意与阈值复审_v1/复审核验.json",
+  "latest_review_verification": "结果/A题/00_审查修正/联合审查落实_v2/独立核验.json",
   "q1_current_prediction_entry": "代码/A题/评分预测/原始量表安全预测.py",
   "full_task_completed": false,
   "q3_generation_experiment": "结果/A题/03_生成迁移/有界对照_v2",
@@ -49,7 +49,7 @@
   "q3_migration_source_beers": 11,
   "q3_current_entry": "代码/A题/生成迁移/第三问延续创新.py",
   "historical_progress_plot_entry": "代码/A题/可视化/绘制当前进度.py",
-  "current_progress_report": "文档/03_第三问/A题_延续求解与两项建模创新结果.md",
+  "current_progress_report": "文档/00_综合规划与审查/A题_联合审查修改落实与自查_20261026.md",
   "q3_supplementary_review": "文档/03_第三问/A题_第三问补充推导与分项复审.md",
   "q3_supplementary_verification": "结果/A题/03_生成迁移/补充分项复审_v1/补充核验.json",
   "current_paper": "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md",
@@ -57,7 +57,7 @@
   "q3_supplementary_analysis_type": "exploratory_continuation_with_same_region_ablation_equal_cost_and_missing_source_sensitivity",
   "q3_additional_predicted_defect_constraint_nonzero_feasible_candidates": 22,
   "q3_additional_constraint_scope": "22_selected_heldout_equal_cost_candidates_at_lambda_1_model_predictions_only",
-  "current_review": "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md",
+  "current_review": "文档/00_综合规划与审查/A题_联合审查修改落实与自查_20261026.md",
   "q3_threshold_main_selected": {
     "cases": 88,
     "applicable": 52,
@@ -103,6 +103,12 @@
       "verification": "结果/A题/03_生成迁移/延续创新_v2/等代价核验.json",
       "sha256": "3df2f35e9f2e4c15f7dd1c6f1a7df59204f6732bba71eb537b48494f79628638",
       "meaning": "model_internal_computational_verification_not_physical_or_causal_validation"
+    },
+    "joint_review_diagnostics": {
+      "execution_state": "verified",
+      "verification": "结果/A题/00_审查修正/联合审查落实_v2/独立核验.json",
+      "sha256": "3bd8e613d2f6c67a45a836450873d6e98401cd8cd12655b625b15bd5ba9dff42",
+      "meaning": "posthoc_diagnostics_reveal_missingness_and_predictor_dependence_not_external_validation"
     }
   },
   "requested_review_task": {
@@ -140,5 +146,12 @@
     "verification": "结果/A题/03_生成迁移/延续创新_v2/等代价核验.json",
     "physical_feasibility_verified": false,
     "causal_effects_identified": false
-  }
+  },
+  "q1_structured_missing_diagnostic": "completed_raw_scale_not_performance_repair",
+  "q1_low_tail_q020_mae": 0.523288,
+  "q1_target_contract": "结果/A题/00_审查修正/联合审查落实_v2/第一问/当前目标字段交付合同.csv",
+  "q3_cross_predictor_robustness_verified": false,
+  "q3_extra_ridge_five_prediction_pass": 3,
+  "q3_extra_ridge_evaluation_units": 22,
+  "q3_frozen_candidate_diagnostic": "结果/A题/00_审查修正/联合审查落实_v2/第三问/候选分层验收合同.csv"
 }
