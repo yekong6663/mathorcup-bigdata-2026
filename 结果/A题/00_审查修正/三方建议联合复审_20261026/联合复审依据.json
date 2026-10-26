@@ -1,0 +1,140 @@
+{
+  "source_checks_passed": true,
+  "review_scope": "advice_review_and_saved_prediction_recalculation_not_model_retraining",
+  "git_head": "d2aefbeb0c8dc7dfd911c06c9843072ba717d2d4",
+  "source_files": [
+    {
+      "path": "建议——另一个codex/01_历年优秀论文的评审审美与可复用写法.md",
+      "sha256": "7ea114f4bdac34c63a6c374e1652cf35b1ce45478ba48b33f9bbf33b4e69b9b0",
+      "bytes": 7216,
+      "local_modified_time": "2026-10-26T15:49:52"
+    },
+    {
+      "path": "建议——另一个codex/02_A题逐问建模与创新建议.md",
+      "sha256": "070647309cc85b2286a0522c25b087db020227ef6cc830f5c82eb1a10941935b",
+      "bytes": 15191,
+      "local_modified_time": "2026-10-26T15:52:18"
+    },
+    {
+      "path": "建议——另一个codex/03_现有方案的具体修改清单.md",
+      "sha256": "5107097d827e62f6cd954decd97e9f0caae4345e43dd690726d8eb8528a574f0",
+      "bytes": 14662,
+      "local_modified_time": "2026-10-26T15:58:11"
+    },
+    {
+      "path": "建议——另一个codex/04_本届A题与提交要求核对.md",
+      "sha256": "c8512f52a681dd2142cf5a6c4536fdc56915aa57cf4fec8061a649f3fb2eecdc",
+      "bytes": 5892,
+      "local_modified_time": "2026-10-26T15:49:53"
+    },
+    {
+      "path": "建议——另一个codex/05_摘要结论与图表落地样稿.md",
+      "sha256": "2fb5996490d74e699f2f75f63923d14964fa419fe9126acb26452e76758e3acc",
+      "bytes": 9228,
+      "local_modified_time": "2026-10-26T15:55:00"
+    },
+    {
+      "path": "建议——另一个codex/README.md",
+      "sha256": "73066b11302cf9e2146c49fa7c096fd21aca1393c7d6b11b803d6ba17dfcb448",
+      "bytes": 4084,
+      "local_modified_time": "2026-10-26T15:58:10"
+    },
+    {
+      "path": "建议——另一个codex/审读记录/指标与文档核验说明.md",
+      "sha256": "a5a36c100ff2aa03adacf33a9b8436362a6a10cb6393400b602c3ecd54fa84fd",
+      "bytes": 3274,
+      "local_modified_time": "2026-10-26T15:58:13"
+    },
+    {
+      "path": "建议——Deepseek/09_推进思路系统性复审.md",
+      "sha256": "17de02536a62990ac72a97d73a34bb6431259164c49033981acb9053d763bcf5",
+      "bytes": 29107,
+      "local_modified_time": "2026-10-26T16:02:12"
+    },
+    {
+      "path": "文档/00_综合规划与审查/A题_全文评审视角综合审查与题意对照_20261026.md",
+      "sha256": "be37306f808cd7e2292309ba513286144e2a4f5b8161ac47530645cb368c9ca2",
+      "bytes": 33387,
+      "local_modified_time": "2026-10-26T15:51:29"
+    },
+    {
+      "path": "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md",
+      "sha256": "4588ab8f65b22aa6844e876b7c7fad95344c88aab9811fd0e9732388b8901611",
+      "bytes": 54189,
+      "local_modified_time": "2026-10-26T15:26:44"
+    },
+    {
+      "path": "建议——Deepseek/07_论文正文初稿v0.1.md",
+      "sha256": "1a2ddb53e4de791fc90f2f69b3339b5fa810517bd0a9a009e99f5680589cf5d9",
+      "bytes": 54253,
+      "local_modified_time": "2026-10-26T15:27:21"
+    },
+    {
+      "path": "结果/A题/01_感官评分/原始量表_v1/各模型原始量表折外预测.csv",
+      "sha256": "e6815a081783dbddf99d795344af934eaac008ce9f75a2f7d7ab9fcaf8646fa7",
+      "bytes": 5443741,
+      "local_modified_time": "2026-10-25T14:33:19"
+    },
+    {
+      "path": "结果/A题/01_感官评分/原始量表_v1/附件样本45维连续评分.csv",
+      "sha256": "16281a23df73808f69e545f67ba415e00c74449e111e7ba037d42ab92fb0dca8",
+      "bytes": 210270,
+      "local_modified_time": "2026-10-25T14:36:02"
+    },
+    {
+      "path": "结果/A题/00_数据审计/目标字段映射.csv",
+      "sha256": "1ee995c299863235f2919e087a736d1432751a88ec495126918e1718900b315d",
+      "bytes": 5475,
+      "local_modified_time": "2026-10-23T20:16:33"
+    },
+    {
+      "path": "代码/A题/配置/前两问交付与第三问阶段状态.json",
+      "sha256": "b2e908da82dc2630e13be78a0b9d1a4e9a5f58e8cd2d45ad2af9499e37cd54b6",
+      "bytes": 8529,
+      "local_modified_time": "2026-10-26T15:27:21"
+    },
+    {
+      "path": "文档/README.md",
+      "sha256": "230b3a17ae70439e8f05fed5d6d77b74f1eac3df03a3217ef0d9988f7fde96ca",
+      "bytes": 11438,
+      "local_modified_time": "2026-10-26T16:09:41"
+    },
+    {
+      "path": "文档/00_综合规划与审查/README.md",
+      "sha256": "e03e4ad16a0e5c95959a0b2b8891720cf43cfd54d5fb3446171b506225ebff17",
+      "bytes": 2423,
+      "local_modified_time": "2026-10-26T16:09:41"
+    },
+    {
+      "path": "文档/00_综合规划与审查/A题_三方建议联合复审与唯一采纳清单_20261026.md",
+      "sha256": "16c1e9da270044360e20011cbb96cfe4b590bb15bd7865a664828e7b428ffcd7",
+      "bytes": 17909,
+      "local_modified_time": "2026-10-26T20:26:51"
+    },
+    {
+      "path": "代码/A题/验证/三方建议联合复核.py",
+      "sha256": "375daa13553ba19660ff04ee76dbe2da4d1e07d26371a95d325043a70d1ce25d",
+      "bytes": 6123,
+      "local_modified_time": "2026-10-26T20:26:50"
+    }
+  ],
+  "deepseek_version": "v5_baseline_2026-10-26_16:01",
+  "codex_package": "2026-10-26_15:49_to_15:58",
+  "decision_rows": 22,
+  "report_local_links_checked": 11,
+  "active_draft_synchronized": true,
+  "historical_mapping_has_outdated_scale_status": true,
+  "physical_feasibility_verified": false,
+  "submission_ready": false,
+  "official_deadline": {
+    "value": "2026-10-30 20:00",
+    "url": "https://m.saikr.com/contest/notice_detail/49598",
+    "verified_date": "2026-10-26",
+    "verification": "official_release_notice_directly_opened_via_web_tool",
+    "suggested_team_upload_time": "2026-10-30 19:00"
+  },
+  "artifacts": {
+    "高等级评价单位独立核对.csv": "5f73538a41d41feb615acb15859070f6e5ef72efdb10bceb0f802bd96607bb67",
+    "建议采纳清单.csv": "fbeec486e5eeebbd811a3b3c10f2b53c59ed1a1b2d7c098910e59ef63ac6dff7"
+  }
+}

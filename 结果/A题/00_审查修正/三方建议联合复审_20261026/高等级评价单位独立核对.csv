@@ -1,0 +1,4 @@
+﻿true_grade,evaluation_units,unique_beer_target_pairs,unique_beers,correct_units,grade_accuracy,scope
+4,552,276,135,95,0.1721014492753623,45_targets_selected_two_repeats_not_independent_counts
+5,158,79,51,1,0.006329113924050633,45_targets_selected_two_repeats_not_independent_counts
+6,18,9,5,2,0.1111111111111111,45_targets_selected_two_repeats_not_independent_counts
