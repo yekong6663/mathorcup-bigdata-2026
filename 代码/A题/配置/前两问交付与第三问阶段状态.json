@@ -28,12 +28,12 @@
   ],
   "q3_planning_authorized": true,
   "q3_plan": "文档/03_第三问/A题_第三问解题思路与执行路径.md",
-  "q3_model_experiments_status": "generation_raw_portraits_and_conservative_transfer_verified_physical_gaps_open",
-  "q3_experiment": "结果/A题/03_生成迁移/原量表与迁移_v1",
-  "q3_verification": "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json",
-  "q3_current_report": "文档/03_第三问/A题_原量表画像与保守迁移结果.md",
+  "q3_model_experiments_status": "generation_and_pls_coupled_migration_verified_physical_gaps_open",
+  "q3_experiment": "结果/A题/03_生成迁移/延续创新_v2",
+  "q3_verification": "结果/A题/03_生成迁移/延续创新_v2/独立核验.json",
+  "q3_current_report": "文档/03_第三问/A题_延续求解与两项建模创新结果.md",
   "latest_review": "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md",
-  "q3_migration_status": "conservative_statistical_transfer_executed_and_independently_verified_partial_constraints_only",
+  "q3_migration_status": "pls_coupled_equal_cost_candidates_verified_partial_physical_constraints_only",
   "q3_physical_feasibility_verified": false,
   "q3_validation_predictor_policy": "refit_on_matching_training_fold_only",
   "full_data_q1_model_use": "final_candidate_display_only_not_heldout_accuracy",
@@ -45,18 +45,18 @@
   "full_task_completed": false,
   "q3_generation_experiment": "结果/A题/03_生成迁移/有界对照_v2",
   "q3_generation_verification": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json",
-  "q3_migration_candidates": 330,
+  "q3_migration_candidates": 1320,
   "q3_migration_source_beers": 11,
-  "q3_current_entry": "代码/A题/生成迁移/原量表画像与迁移.py",
+  "q3_current_entry": "代码/A题/生成迁移/第三问延续创新.py",
   "historical_progress_plot_entry": "代码/A题/可视化/绘制当前进度.py",
-  "current_progress_report": "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md",
+  "current_progress_report": "文档/03_第三问/A题_延续求解与两项建模创新结果.md",
   "q3_supplementary_review": "文档/03_第三问/A题_第三问补充推导与分项复审.md",
   "q3_supplementary_verification": "结果/A题/03_生成迁移/补充分项复审_v1/补充核验.json",
   "current_paper": "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md",
-  "q3_predicted_defect_nonincrease_verified": false,
-  "q3_supplementary_analysis_type": "fixed_model_post_hoc_diagnostics",
-  "q3_additional_predicted_defect_constraint_nonzero_feasible_candidates": 0,
-  "q3_additional_constraint_scope": "88_positive_candidates_existing_5_step_locked_paths_only",
+  "q3_predicted_defect_nonincrease_verified": true,
+  "q3_supplementary_analysis_type": "exploratory_continuation_with_same_region_ablation_equal_cost_and_missing_source_sensitivity",
+  "q3_additional_predicted_defect_constraint_nonzero_feasible_candidates": 22,
+  "q3_additional_constraint_scope": "22_selected_heldout_equal_cost_candidates_at_lambda_1_model_predictions_only",
   "current_review": "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md",
   "q3_threshold_main_selected": {
     "cases": 88,
@@ -91,6 +91,18 @@
       "verification": "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json",
       "sha256": "f47443a08577b69e921864c1b0c944f8993e73d753d9aae7e76a4a5f53355ec8",
       "meaning": "computational_verification_only_not_full_task_coverage"
+    },
+    "q3_continuation": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/延续创新_v2/独立核验.json",
+      "sha256": "9e331d2953e315c02a226ce1bb11b250888eff950781053e0eb57bb631094493",
+      "meaning": "model_internal_computational_verification_not_physical_or_causal_validation"
+    },
+    "q3_equal_cost": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/延续创新_v2/等代价核验.json",
+      "sha256": "3df2f35e9f2e4c15f7dd1c6f1a7df59204f6732bba71eb537b48494f79628638",
+      "meaning": "model_internal_computational_verification_not_physical_or_causal_validation"
     }
   },
   "requested_review_task": {
@@ -104,5 +116,29 @@
     "acceptance_document": "文档/00_综合规划与审查/A题_第三问审查任务完成验收.md",
     "verification": "结果/A题/03_生成迁移/审查任务最终验收_v1/最终验收.json",
     "does_not_imply_full_modeling_task_completed": true
+  },
+  "q3_historical_migration": {
+    "experiment": "结果/A题/03_生成迁移/原量表与迁移_v1",
+    "verification": "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json",
+    "candidates": 330,
+    "additional_prediction_constraint_scope": "original_88_positive_grid_candidates",
+    "additional_prediction_constraint_feasible_count": 0,
+    "frozen_primary_distance_reduction": 0.574384
+  },
+  "q3_continuation": {
+    "status": "executed_and_independently_verified",
+    "qp_solves": 198,
+    "qp_successes": 198,
+    "selected_heldout_equal_cost_candidates": 22,
+    "unique_source_beers": 11,
+    "equal_cost_mean_distance_reduction": 0.655318,
+    "baseline_mean_distance_reduction": 0.574384,
+    "improved_heldout_units": 19,
+    "equal_cost_five_prediction_pass": 22,
+    "source_complete_units": 18,
+    "source_complete_gain_percentage_points": 4.2905,
+    "verification": "结果/A题/03_生成迁移/延续创新_v2/等代价核验.json",
+    "physical_feasibility_verified": false,
+    "causal_effects_identified": false
   }
 }

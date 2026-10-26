@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "full_candidates": 11,
+  "unique_heldout_beers": 11,
+  "no_embedded_titles": true,
+  "script_sha256": "429b34c7babc01664f0034ce1550a545654c64bd3d6e15188390ea1bf6e6d440",
+  "artifacts": {
+    "候选交付/11款等代价候选状态.csv": "291f17879c524320cb28d424127cd04da62f98dbd904ce793c861fa241056197",
+    "候选交付/11款等代价迁移原量表预测.csv": "245e6084e698ceb91460ddb1e7dd6cea263da5f4721eaadff764fd1e0fd825cc",
+    "候选交付/11款等代价迁移建模坐标谱.csv": "d1f3f7f2ad556c9e791b29518df29c6e4720c28f53efd7fab5677de1627a8d54",
+    "图表/延续方案目标代价与预测约束对照.pdf": "95257be1afc532ffed239e30769e8c4abb54e09d891cc5a692b0367c89d1fb89",
+    "图表/延续方案目标代价与预测约束对照.png": "e095a0114871dd73f7ac4afc0ff484dcd42ba19a322c2457f4ae56b29d792bf5",
+    "图表/延续方案目标代价与预测约束对照.svg": "aebe728419085878c3b3397d1c99728aa931d49151650282e9e75ae2916b972a",
+    "图表/等代价逐源改善与负例.pdf": "a512dd26f33f35df089849b861bc8f610f8b315aeef33348fda216b9b7792982",
+    "图表/等代价逐源改善与负例.png": "6028957871d09c8d2aa5f1d5354ae9dfe2380a7480d87ed2c97fb3443cc7ac69",
+    "图表/等代价逐源改善与负例.svg": "de76ca4fb93a14e6ce0397a59acbc0085d908a85a153a9a1ad9be6c244889a2c"
+  }
+}

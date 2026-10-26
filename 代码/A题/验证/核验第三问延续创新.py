@@ -61,6 +61,8 @@ def main():
                         float(np.max(np.abs(score-sr.support_score))))
                 assert err<1e-9,(run,beer,err)
                 assert np.array_equal(score<=det['threshold'],sr.support_pass)
+                assert np.array_equal((pdiff[:,defects]<=tol).all(axis=1),sr.five_prediction_pass)
+                assert np.max(np.abs(1-D/d0-sr.distance_reduction))<1e-10
                 if tu is not None:
                     assert np.max(np.abs(cdist(u,tu).min(axis=1)/np.sqrt(p)-sr.target_heldout_nn_distance))<1e-9
                 origin=old[(old.run==run)&(old.source_row==source)&(old.step==0)].iloc[0]
@@ -75,6 +77,19 @@ def main():
                     frozen=[j for j in locks if row.method!='adaptive_cap' or j not in cap]
                     assert np.max(np.abs(xx[frozen]-x0[frozen]))<1e-10
                     if row.method=='adaptive_cap':assert all(xx[j]<=bound+1e-10 for j,bound in cap.items())
+                    if row.method=='locked_path':
+                        oldrow=old[(old.run==run)&old.source_row.eq(source)&old.method.eq('locked_path')&old.step.eq(row.step)].iloc[0]
+                        assert np.array_equal(xx,oldarr['spectra'][int(oldrow.row)])
+                    elif row.method=='adaptive_cap':
+                        direction=P.T@(mu-g['centers']['Pils/Lager'])
+                        expected_u=np.clip(u0+row.step*direction,g['u'].min(axis=0),g['u'].max(axis=0))
+                        expected=g['scaler'].inverse_transform(expected_u[None])[0] if row.step else x0.copy()
+                        expected[frozen]=x0[frozen]
+                        for j,bound in cap.items():expected[j]=min(expected[j],bound)
+                        assert np.max(np.abs(xx-expected))<1e-10
+                    else:
+                        intended=u0+row.step*arr['solver_deltas'][row.solver_id]
+                        assert np.max(np.abs(g['scaler'].transform(xx[None])[0]-intended))<1e-10
                 # 以逐坐标预测探针构造仿射系数，不读取 PLS coef_。
                 L,U=predictor['clipper'].lower_bounds_[:p],predictor['clipper'].upper_bounds_[:p]
                 lower=np.minimum(g['u'].min(axis=0),u0);upper=np.maximum(g['u'].max(axis=0),u0)

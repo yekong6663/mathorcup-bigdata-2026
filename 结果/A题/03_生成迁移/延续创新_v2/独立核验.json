@@ -11,6 +11,6 @@
   "max_convex_objective_gap_upper_bound": 2.542037080510446e-06,
   "qp_gap_tolerance": 0.0001,
   "physical_feasibility_verified": false,
-  "verifier_sha256": "4a8721c785c10bd2b7af3bce74da2db6ab3b55d2ecdf2dcc5050621f38141d9c",
+  "verifier_sha256": "f538f354425501394afb4be62d3c8ca19da1eb7ce6fdcb8c0feb581688fc84e0",
   "manifest_sha256": "f903c302ee00777325f7f2359dac3350122d46634532c5ed6bb7db730475dda2"
 }
