@@ -1,0 +1,81 @@
+{
+  "status": "pending_independent_check",
+  "config": {
+    "version": "q3-continuation-v1",
+    "baseline_dir": "结果/A题/03_生成迁移/原量表与迁移_v1",
+    "output_dir": "结果/A题/03_生成迁移/延续创新_v1",
+    "cost_weights": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "primary_cost_weight": 1.0,
+    "steps": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "predicted_defects": [
+      "dms",
+      "X4vg",
+      "diacetyl",
+      "t2n",
+      "stale_hops"
+    ],
+    "solver": {
+      "method": "SLSQP",
+      "ftol": 1e-10,
+      "maxiter": 300,
+      "feasibility_tolerance": 1e-07
+    },
+    "seed": 20261026,
+    "primary_comparison": "22 heldout source-fold units from 11 beers; full-fit 11 display only",
+    "scope": "post-review exploratory comparison; not an independent confirmatory test",
+    "physical_feasibility_verified": false
+  },
+  "git_head_at_run": "70540fc4bddbf0c40d2577369a3bae70e0919d36",
+  "source_hashes": {
+    "代码/A题/配置/第三问延续创新.json": "c1ce5b25edc682a834381fd671db3f1ca814364f4f886558bf4b394e74be7250",
+    "代码/A题/生成迁移/第三问延续创新.py": "4d56df89b59dd20459e82aaf561fa94807c869409f1950399bacd883de9119cb",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移谱与画像.npz": "5edbdcfce3bca045636f5ecd67f2558c24a7a14214f45a0145b87e0e35e14493",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移候选路径.csv": "f93b99c1061050378b58a6edaa55d96bd141ddbe15e1704a85111e5406b57302",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/缺陷逐项检查.csv": "1c6eab928e7592119a6a8baca13d6db48c175a4c8d00d3d8edf95eb247f5aa7e",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/full.joblib": "933f919abe2df94351498e754f2e02aaae2ccdce5adf092c2d901f487366dead",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/full.joblib": "b7433540fa2bcc08a9d334aaaec44fa981b0c9d15c93d506f13200acc1437173",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f1.joblib": "628962f98b13910c81410af9a6b19117f7554d7f021483d24097241b0e694ecf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f2.joblib": "623e5063b617e6da6281cf0a74e487067409f480c2febd05270db8e1a762d7bf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f3.joblib": "1ea2cdc60d2e4db4ad60db899abeaf3fb7aab6ccf0a8784c224be64800275817",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f1.joblib": "9d855677f64e0538a9fe6d31d2d4c4cf82f85a8b447c763f6bacd526977cb5e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f2.joblib": "899fa3be74e9bd789a011d8dc1cd0f61b8967a9a6f3d5eb0eca1730c8c55c7db",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f3.joblib": "c5bd4f76a3167a42d27f46ebc6447029cdb3b832e88d14fce04201f401712194",
+    "代码/A题/生成迁移/有界生成对照.py": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34",
+    "代码/A题/评分预测/基线流程.py": "ae1e1c491a787b1fe891bed5bb6e923532147127eaceb4f0f66062333559c12e"
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "n_candidates": 1320,
+  "n_solvers": 198,
+  "n_accepted": 198,
+  "physical_feasibility_verified": false,
+  "individual_causal_effect_identified": false,
+  "artifacts": {
+    "候选谱与预测.npz": "04a7efc97c9835f27de8d986b5fcbc84c8bf919d55176d706dbd7f1599e2597f",
+    "候选选择.csv": "143daa730cf5b5d018ddd5b7e1391c5df46fa2988521d799eb473cd70625de8f",
+    "全部候选.csv": "c9a5f982bad208541fb3ba8d05b751f3836d9ee56be0875c5f2f4a087ee4948e",
+    "方法对照.csv": "af7903df1ea228ba345636e4d586ae353d9745e17f2fec73c3caa79af9cdf0a5",
+    "求解器记录.csv": "30453d9ca461334bfa2b614b7a9cee051d98b11957d75fc1b1e912609ced380f",
+    "选择明细.csv": "4a872b6934810cfa62da1929595c63b538a50f4c522508cfb43e27e8c1f792fd"
+  }
+}

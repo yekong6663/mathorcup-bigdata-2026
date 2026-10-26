@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "n": 99,
+  "all_support_pass": true,
+  "all_five_prediction_pass": true,
+  "known_threshold_failures": 0,
+  "max_budget_excess": 3.469446951953614e-17,
+  "script_sha256": "aaf37842511946d1210067f24ec6b9167c030b7bbd8162f23e6bd01c01d1398e",
+  "inputs": {
+    "独立核验.json": "853b0c9d302adda6f1a3f68cd15accda6ae585801aa9257f5dae1584121eb09b",
+    "选择明细.csv": "4eaf67809c4e1b6618577bcd2817f5a516ec4d373dc493249585cb27f0807783",
+    "候选谱与预测.npz": "71e1ea6c200429ca497008087669a997f366500a1620f6850a67753618c8e35d"
+  },
+  "artifacts": {
+    "等代价逐源对照.csv": "046bf6ee39ab59df9094cf83433a6cbd1ab61fe9fbf400aac39b437d4cb94c29",
+    "等代价汇总.csv": "d71881bd3edec8692302c21ae5d237e38ecfbb9e4ee309ccbc0a2eb49b884a2a",
+    "等代价谱与预测.npz": "365b6bc03c9dd255679d84eb944e476f6f7377ef6bb454ac908adfd4909d8669"
+  }
+}

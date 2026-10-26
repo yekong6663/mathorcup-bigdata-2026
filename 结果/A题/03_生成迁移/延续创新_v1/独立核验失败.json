@@ -1,0 +1,7 @@
+{
+  "passed": false,
+  "first_failing_solver_id": 23,
+  "convex_objective_gap_upper_bound": 0.00010293512745091285,
+  "tolerance": 0.0001,
+  "action": "保持验收线，v2收紧求解精度并完整重跑；v1不交付"
+}
