@@ -92,5 +92,17 @@
       "sha256": "f47443a08577b69e921864c1b0c944f8993e73d753d9aae7e76a4a5f53355ec8",
       "meaning": "computational_verification_only_not_full_task_coverage"
     }
+  },
+  "requested_review_task": {
+    "status": "completed",
+    "scope": [
+      "q3_paragraph_review_and_revision",
+      "q1_q2_q3_consistency_review",
+      "execution_path_and_priorities",
+      "deepseek_advice_adoption_assessment"
+    ],
+    "acceptance_document": "文档/00_综合规划与审查/A题_第三问审查任务完成验收.md",
+    "verification": "结果/A题/03_生成迁移/审查任务最终验收_v1/最终验收.json",
+    "does_not_imply_full_modeling_task_completed": true
   }
 }

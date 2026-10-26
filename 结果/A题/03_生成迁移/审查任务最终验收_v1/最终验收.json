@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "review_task_completed": true,
+  "full_modeling_task_completed": false,
+  "experiment_source_and_calculation_hashes_unchanged": true,
+  "reviewed_advice_version_updates": {
+    "Deepseek 的建议/09_推进思路系统性复审.md": {
+      "previous_sha256": "2c3649b269f8c291e195aaf717b6c2f7d479d18c9631f5ac27d467460624e806",
+      "reviewed_v3_sha256": "8f317b745065717544ed0e250da0682c9f5bed1f37734c6387592eb27bb2abac",
+      "disposition": "v3_reviewed_in_final_acceptance_document_not_an_experiment_input_change"
+    }
+  },
+  "projection_dimensions_verified": true,
+  "zero_step_explanation_matches_saved_interface": true,
+  "checked_local_links": 51,
+  "earlier_paths_recomputed": 330,
+  "earlier_threshold_rows_recomputed": 1320,
+  "earlier_maximum_distance_error": 1.5543122344752192e-15,
+  "git_head_before_acceptance": "93706decb3ac448bfe48f4dab6e4a35c5086e484",
+  "code_sha256": "5b4d2481e38e71cb316b2e48a666e31170777783a9c3ffadf8490e36f66c04e7",
+  "evidence_manifest_sha256": "9d93372b5d1a8fedab24024d3ffd9daed7ed9d49db03c7612906cc2d7f839654",
+  "document_sha256": {
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md": "865bebfc80c9e24ee3e6ca08322491dfbd1e13877549b6fa3d22e90ec7c9ace5",
+    "Deepseek 的建议/07_论文正文初稿v0.1.md": "4c8552f360b60cd45796768b37cd20b2dd5e80457d07fc8dedade5313a7aa376",
+    "文档/03_第三问/A题_原量表画像与保守迁移结果.md": "c345c2102e4a7e2447ffb1ba383018d602a4a7a6d66318f791d85d48fce0fbed",
+    "文档/00_综合规划与审查/A题_第三问逐段审查与三问闭环复核_20261026.md": "fe184530f716cd2ccbdee8a0ff4e06f2764b8af72941d697df8f124b0cb24877",
+    "文档/00_综合规划与审查/A题_第三问审查任务完成验收.md": "e160befd78215c8ad8e4bb8d2fa125805bed0a461edf7d44cc8927b313ad6eab"
+  },
+  "state_sha256": "b5b28f813612c5d6b040341c448bb27d9c7d67eb5bfabddf9a65861181764e44"
+}
