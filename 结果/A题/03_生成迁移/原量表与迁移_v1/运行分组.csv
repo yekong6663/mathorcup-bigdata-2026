@@ -1,0 +1,8 @@
+﻿run,train_count,heldout_count,source_count,target_training_count,target_heldout_count,source_role
+full,250,0,11,28,0,full_fit_display
+r1f1,166,84,4,19,9,heldout_source
+r1f2,167,83,3,18,10,heldout_source
+r1f3,167,83,4,19,9,heldout_source
+r2f1,166,84,4,19,9,heldout_source
+r2f2,167,83,3,18,10,heldout_source
+r2f3,167,83,4,19,9,heldout_source

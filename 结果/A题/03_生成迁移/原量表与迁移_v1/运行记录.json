@@ -1,0 +1,101 @@
+{
+  "status": "completed_pending_independent_check",
+  "config": {
+    "version": "q3-raw-portrait-conservative-transfer-v1",
+    "output_dir": "结果/A题/03_生成迁移/原量表与迁移_v1",
+    "generation_dir": "结果/A题/03_生成迁移/有界对照_v2",
+    "splits": "结果/A题/03_生成迁移/首轮生成_v1/样本划分.csv",
+    "source_style": "Pils/Lager",
+    "target_style": "Tripel",
+    "steps": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "cost_weights": [
+      0.25,
+      1.0,
+      4.0
+    ],
+    "primary_cost_weight": 1.0,
+    "defect_fields": [
+      "DMS",
+      "X4VG",
+      "X2.3.butanedione",
+      "X.E..2.nonenal"
+    ],
+    "frozen_derived_fields": [
+      "kcalperc",
+      "esters_sum",
+      "acids_sum",
+      "aroma_hops_sum",
+      "sulfur_sum"
+    ],
+    "q1_fixed_spec": {
+      "family": "pls",
+      "components": 10,
+      "indicator": true,
+      "clip_quantiles": [
+        0.01,
+        0.99
+      ]
+    },
+    "scope": "training_fold_only_fit_internal_exploratory_not_external_confirmation",
+    "constraint_policy": "freeze_four_observed_defect_coordinates_and_five_unverified_derived_coordinates_not_full_physical_feasibility",
+    "selection": "training_target_distance_plus_cost_with_support_gate_no_heldout_target_selection",
+    "source_missing_policy": "training_median_imputation_record_missingness_not_measured_source_recovery"
+  },
+  "git_head_at_run": "6b6b1a11ef845a6e7a017aa596293cc0fb6c9fdd",
+  "source_hashes": {
+    "代码/A题/配置/第三问原量表与迁移.json": "bf6d0882380372a8929f87a3bded63f9e2464d65b00237a7e7231a33fa97ee0c",
+    "代码/A题/配置/第三问有界生成.json": "c4e73017cf1de3c0ae8792d9bb729f4219acdfd5cb8466afc853f281137c74fa",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv": "db34987d4a453c309cf975efa9ace2a5f263d6284f14177bb75eb35b2a21fd03",
+    "结果/A题/01_感官评分/原始量表_v1/原始量表逐目标使用提示.csv": "90ffc819cd7285838d75f6ccb4da5bc10be3a0dbf62d0ff2bccb41bb954d9c0b",
+    "结果/A题/03_生成迁移/首轮生成_v1/样本划分.csv": "fabf97a02caf5934d43bef7b93919e7fe2ada8a25ce03cd3bc08677f782df256",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱.npz": "1b24267c00e5f525e5af241877500ff0d990c6ede3436bebcbc89e58541e6e85",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱索引.csv": "0f011353ccfc6d8771706ec7efcfa44905ddde43e8530512eb149ae68912a5d0",
+    "结果/A题/03_生成迁移/首轮生成_v1/字段合同.csv": "576f3b7f6c17b4bec41d675c99b410186d28f6ebe77a0159847dcb8437883dcf"
+  },
+  "code_hashes": {
+    "代码/A题/生成迁移/原量表画像与迁移.py": "9d456915275659448452017d9c212b594d2ab4603d1aa0ee98d55b7f2ef2fb8e",
+    "代码/A题/生成迁移/首轮生成.py": "67f79cf29e46309c6fa7532554649ef98627a6fe2b501bbd1546031f4491b924",
+    "代码/A题/生成迁移/有界生成对照.py": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34",
+    "代码/A题/评分预测/基线流程.py": "ae1e1c491a787b1fe891bed5bb6e923532147127eaceb4f0f66062333559c12e"
+  },
+  "generated_spectra_reused": 6300,
+  "generated_portrait_rows": 3150,
+  "migration_candidates": 330,
+  "unique_source_beers": 11,
+  "migration_executed": true,
+  "physical_feasibility_verified": false,
+  "individual_causal_effect_identified": false,
+  "artifacts": {
+    "源风格样本清单.csv": "d777877dca1951cac3bcaea7fdc87e47d73201e07aa5591da4941e063e9123dd",
+    "生成谱原量表画像.npz": "49727311717336c071546c2b8a612841f423fc78aa1977fec37903ec5577ca33",
+    "生成谱原量表画像汇总.csv": "2f5aa1b26f3b98208a22974edfd8aca7284bf519e4e87c13dda7b5c7b991b0d3",
+    "真实留出感官预测.csv": "263a92fa54609c5a7cc2eef1c7fd08bc1d96d9fae97e47f3c11bd142298b6bda",
+    "缺陷逐项检查.csv": "1c6eab928e7592119a6a8baca13d6db48c175a4c8d00d3d8edf95eb247f5aa7e",
+    "迁移候选路径.csv": "f93b99c1061050378b58a6edaa55d96bd141ddbe15e1704a85111e5406b57302",
+    "迁移谱与画像.npz": "5edbdcfce3bca045636f5ecd67f2558c24a7a14214f45a0145b87e0e35e14493",
+    "运行分组.csv": "1a3692939e2059965ff7e4e9200543d6ba8a65a0a2c5e8eb6a9fafe05efa1b2f",
+    "预设权重候选选择.csv": "5901180e4f10674d95ec2a1db83da2265fc29fb79a962370e5a7195928fa8e0d",
+    "折内模型/full.joblib": "933f919abe2df94351498e754f2e02aaae2ccdce5adf092c2d901f487366dead",
+    "折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b",
+    "预测器/full.joblib": "b7433540fa2bcc08a9d334aaaec44fa981b0c9d15c93d506f13200acc1437173",
+    "预测器/r1f1.joblib": "628962f98b13910c81410af9a6b19117f7554d7f021483d24097241b0e694ecf",
+    "预测器/r1f2.joblib": "623e5063b617e6da6281cf0a74e487067409f480c2febd05270db8e1a762d7bf",
+    "预测器/r1f3.joblib": "1ea2cdc60d2e4db4ad60db899abeaf3fb7aab6ccf0a8784c224be64800275817",
+    "预测器/r2f1.joblib": "9d855677f64e0538a9fe6d31d2d4c4cf82f85a8b447c763f6bacd526977cb5e3",
+    "预测器/r2f2.joblib": "899fa3be74e9bd789a011d8dc1cd0f61b8967a9a6f3d5eb0eca1730c8c55c7db",
+    "预测器/r2f3.joblib": "c5bd4f76a3167a42d27f46ebc6447029cdb3b832e88d14fce04201f401712194"
+  }
+}

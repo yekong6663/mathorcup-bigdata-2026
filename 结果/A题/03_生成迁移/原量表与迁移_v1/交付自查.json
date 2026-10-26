@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "source_model_artifact_hashes_current": true,
+  "export_rows": 11,
+  "export_feature_columns": 231,
+  "export_portrait_columns": 50,
+  "local_links_checked": 82,
+  "new_python_syntax_files": 3,
+  "figures_visually_checked": 3,
+  "embedded_titles": false,
+  "table_images_created": false,
+  "scope": "本轮新增结果及当前导航检查；不宣称全论文已同步",
+  "paper_third_question_updated": true,
+  "paper_q1_old_Z_text_still_requires_integration": true
+}

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "generated_prediction_cells_checked": 315000,
+  "portrait_summary_rows_checked": 3150,
+  "migration_candidates_checked": 330,
+  "source_beer_fold_pairs": 22,
+  "unique_source_beers": 11,
+  "threshold_check_rows": 1320,
+  "max_refit_prediction_difference": 7.105427357601002e-15,
+  "max_distance_difference": 3.1086244689504383e-15,
+  "max_support_score_difference": 0.0,
+  "zero_step_identity_verified": true,
+  "locked_nine_coordinates_verified": true,
+  "selection_recomputed": true,
+  "heldout_target_distance_recomputed": true,
+  "threshold_counts_recomputed": true,
+  "migration_executed": true,
+  "physical_feasibility_verified": false,
+  "source_manifest_sha256": "d7435e6a27646262c849b6b304483507082769e91117e493d6c721b608dcff66",
+  "code_sha256": "a4ac7acb4166c5558894dcd908d86467c34657b44a1ea4827907cb662b0edfdf",
+  "summary_artifacts": {
+    "迁移主对照明细.csv": "5d3af296285b8bd7d6d38a4dbfe9dfbf584ce8fda7d48e7a347e44b7b1b59dd5",
+    "迁移主对照汇总.csv": "0216807e1453aa730849defe18c63fc7b27eb00e5aae155614456c8e6c93b9ef",
+    "同折原量表预测误差.csv": "b4f155a46a49500091fdbb1a0dcb712f7cd433e933b26efbc956407d229f71a5"
+  }
+}

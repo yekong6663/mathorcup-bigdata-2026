@@ -1,0 +1,7 @@
+﻿scope,method,attempts,available,positive_step_count,mean_target_distance_reduction,mean_change_cost,support_pass_count,known_threshold_failure_candidates,mean_heldout_target_nn,mean_baseline_nn_matched_available,physical_verified_count
+full_display,center_step_1,11,11,11,0.6926075053006465,0.06069847032243217,11,8,,,0
+full_display,locked_selected,11,11,11,0.6461926984643166,0.05122086737608511,11,0,,,0
+full_display,no_transfer,11,11,0,0.0,0.0,11,0,,,0
+heldout,center_step_1,22,22,22,0.6198982927614035,0.042082785020412274,22,16,0.9782633717773218,1.039716097333236,0
+heldout,locked_selected,22,22,22,0.5743839556253002,0.0362750198010768,22,0,0.9839301569813997,1.039716097333236,0
+heldout,no_transfer,22,22,0,0.0,0.0,22,0,1.039716097333236,1.039716097333236,0

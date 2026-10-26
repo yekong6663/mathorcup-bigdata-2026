@@ -1,0 +1,12 @@
+﻿row,source_row,run,source_beer,method,step,target_mahalanobis_per_dim,change_cost_per_feature,support_score,support_threshold,statistical_support_pass,defect_coordinate_nonincrease,locked_coordinate_max_change,source_missing_features,target_heldout_nn_distance,physical_verification_status,derived_identity_verified,stale_hops_verified,known_threshold_checks,known_threshold_failures,known_defect_constraints_status
+9,0,full,119,locked_path,1.0,0.5718791124426355,0.053714853538671815,0.21921058202972668,0.8515114613606466,True,True,0.0,1,,information_insufficient,False,False,4,0,pass_partial
+19,1,full,124,locked_path,1.0,0.7563534968433663,0.05322566449990224,0.22262885302890587,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,2,0,pass_partial
+29,2,full,139,locked_path,1.0,1.2108841143422346,0.05389629966151167,0.22382953638535674,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,2,0,pass_partial
+39,3,full,185,locked_path,1.0,0.8541675387949847,0.053382053708037246,0.6218868760927267,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,2,0,pass_partial
+49,4,full,209,locked_path,1.0,1.123620726029006,0.05280794290885365,0.21752574825061372,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,2,0,pass_partial
+59,5,full,218,locked_path,1.0,0.6269010216654878,0.053713269017944626,0.5325728989428056,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,2,0,pass_partial
+69,6,full,230,locked_path,1.0,1.0203207027526093,0.05347093078814207,0.5438591900822625,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,4,0,pass_partial
+78,7,full,28,locked_path,0.75,0.4299022960621911,0.029906340487572024,0.16638857865152112,0.8515114613606466,True,True,0.0,3,,information_insufficient,False,False,2,0,pass_partial
+89,8,full,81,locked_path,1.0,0.21216235168090591,0.05304154050358254,0.2179956387918663,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,2,0,pass_partial
+99,9,full,90,locked_path,1.0,0.9850969485345861,0.05370891960200663,0.22352235852282892,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,2,0,pass_partial
+109,10,full,96,locked_path,1.0,1.1769860642896877,0.05256172642071166,0.648114267125161,0.8515114613606466,True,True,0.0,0,,information_insufficient,False,False,2,0,pass_partial

@@ -1,0 +1,28 @@
+{
+  "generated_portrait_real_holdout_mae_45": 0.46677934778603747,
+  "generated_portrait_real_holdout_rmse_45": 0.6345242931386907,
+  "validation_protocol": "2x3_generation_splits_fixed_pls_10_not_q1_nested_protocol",
+  "full_source_candidates": 11,
+  "full_candidates_physically_verified": 0,
+  "figure_count": 3,
+  "embedded_titles": false,
+  "errorbar_semantics": "10th_to_90th_percentile_candidate_spread_not_CI",
+  "code_sha256": "bf6e89f0b31dc6adbbe3dc5e6d1e6568fb2d911664762b1395ca3122d26df9b6",
+  "source_verification_sha256": "f47443a08577b69e921864c1b0c944f8993e73d753d9aae7e76a4a5f53355ec8",
+  "artifacts": {
+    "图表/三种风格原量表感官画像.pdf": "e427690742712b7d0d35e9bfea789587d145c722d5d01dca563086eadab2ba21",
+    "图表/三种风格原量表感官画像.png": "163314ca47de910d7313ab3e9a232f2bf3f096ebd0189c2f14b3504db05234a3",
+    "图表/三种风格原量表感官画像.svg": "b264255a345bbd86e822f207577944b51250fe80ce2ad1631536afb54a7b2fd4",
+    "图表/全量迁移代价与目标接近程度.pdf": "9a35344ba8527c3ec368107dd8563733a080836d0fc306efe4a63577a92f24bf",
+    "图表/全量迁移代价与目标接近程度.png": "47f3d8ae534243eafa00a60612008524c8493722f0d750b4b4e5593fdba551ac",
+    "图表/全量迁移代价与目标接近程度.svg": "c4b7ca148aa5d4f3319a47ea1d8cefc68276bb891e05e397c8f978d533686bab",
+    "图表/迁移距离与已知缺陷对照.pdf": "7138f11912998f7e373642ab47968849c95579bfd33d1529a23756512539d786",
+    "图表/迁移距离与已知缺陷对照.png": "bc099e5be66a43ee7fe8d3a16760a41b169e45f12be4daf8405587e584eb3ecd",
+    "图表/迁移距离与已知缺陷对照.svg": "9fd2096f6283da5c560dbe448f7a42555fed6b8db43ed4def4994e7782a1d0cc",
+    "最终候选/11款源啤酒填补后起点.csv": "cadde6b86abe1cf07e0e17bead8df43341f0c4c1b95b257ebd51c8212abc5192",
+    "最终候选/11款源啤酒迁移后化合物谱.csv": "05bb94aa00c22a797a6363d18108d09d6ad336f9d9996c38d383384cb402c00d",
+    "最终候选/11款迁移后50维原量表画像.csv": "a4bfd069304ae3bc0b4370b2975898e9ae5d61748ce7b629876e65f8d3fe45ac",
+    "最终候选/11款迁移选择与验收状态.csv": "e823e3d3a6feb718b81a6dcedb95167b758affb310356b0b6fd05654f60ff16d",
+    "最终候选/三种风格有界生成50维原量表画像.csv": "a24e7f4cc97ecf5aaf33853361bd4a0f712a20ff7cc9047aa4508939aed00b1e"
+  }
+}
