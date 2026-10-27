@@ -1,0 +1,3 @@
+﻿target,label_available,output_policy,required_data
+A_acetaldehyde,False,NA_not_zero,同量表原始盲评，保留酒款ID、评分者ID、批次、重复、缺失原因
+F_acetaldehyde,False,NA_not_zero,同量表原始盲评，保留酒款ID、评分者ID、批次、重复、缺失原因

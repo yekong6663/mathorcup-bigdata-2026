@@ -1,0 +1,27 @@
+{
+  "q3_research_candidates": 33,
+  "q3_implementation_recommendations": 0,
+  "q3_zero_motion_count": 0,
+  "q1_grade6_improved": false,
+  "q1_missing_labels_recovered": false,
+  "q2_ranking_changed": false,
+  "q2_original_91_target_description_gaps": 91,
+  "q2_all_target_descriptor_unmatched": 124,
+  "q2_no_compound_description_at_all": 20,
+  "q3_cross_family_robustness_solved": false,
+  "q3_physical_feasibility_solved": false,
+  "safety_of_delivery_improved": true,
+  "scientific_gaps_not_hidden": true,
+  "inputs": {
+    "代码/A题/验证/构建逐问交付准入.py": "febce55736252febce0b063b1b62018fa0b32a02341cf54ab27121e73e3c8b46",
+    "结果/A题/02_化合物风味分析/稳定筛选修正_v1/旧150条修订对照_不改排名.csv": "cf110a4da6ec8da69690e54693102babcc2b004ea414417c6e0c8523d6ad1287",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/逐源对照.csv": "bd715ef5d75a3cb8e55235ce41fae9652928a9a9023356511d346ef1a5af289c",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/逐源物理不变量修订账本.csv": "2137bf519a9e8f702429af0339202fdebeefd824d0475d17bf788749a38bb3bc"
+  },
+  "artifacts": {
+    "第一问乙醛补采合同.csv": "6f4a7f577b12ab0566947a0621b9ea47a38fb9deca664368862faf92d6c449e5",
+    "第一问逐等级使用边界.csv": "8ea3b69299a96b6dcba256b66309817f6598e9b2cb7b44550d838506b47bbe4b",
+    "第三问逐源交付准入.csv": "bbbb4649409170543b14e8b134e98a16d0454e7026d93431a104b0e041ceedb4",
+    "第二问逐候选证据待办.csv": "dbc7ef4dbce9633da1016947d877f66dadf40e8324c47183c0e138d9cdc9d467"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "prefix": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026-recovery",
+  "package_count": 173,
+  "exact_package_versions_and_builds_match": true,
+  "module_paths": {
+    "numpy": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026-recovery\\Lib\\site-packages\\numpy\\__init__.py",
+    "pandas": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026-recovery\\Lib\\site-packages\\pandas\\__init__.py",
+    "scipy": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026-recovery\\Lib\\site-packages\\scipy\\__init__.py",
+    "sklearn": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026-recovery\\Lib\\site-packages\\sklearn\\__init__.py",
+    "joblib": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026-recovery\\Lib\\site-packages\\joblib\\__init__.py"
+  },
+  "user_site_enabled": false,
+  "q1_prediction_cells": 12500,
+  "q1_max_error": 0.0,
+  "q2_refits": 25,
+  "q2_coefficient_max_error": 0.0,
+  "q3_model_loads": 35,
+  "q3_candidate_cases": 99,
+  "q3_prediction_max_error": 1.7763568394002505e-15,
+  "scope": "fresh_prefix_from_explicit_packages_not_environment_clone; selected_inference_and_refit_acceptance_not_full_pipeline_retraining",
+  "inputs": {
+    "代码/A题/验证/新环境恢复验收.py": "7fbb4033473d8f7b9bf6e90722e5eef85bcea1a50e378981dd503ad6d4b6535b",
+    "代码/A题/环境/explicit-交付恢复-win-64.txt": "0a8431e8edceb06f40cbe36735ade569b9b75ddeb2ee2dfcdc3bdbc59834105c",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/改进候选模型.joblib": "6fa5527651d5541317a550a87cabab0281b4d8f9f46004bab5fa8deb54e0f970",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/候选与预测.npz": "3105780a2c3f2869797a44d0a47a1faa298cdfeed45ea3870bd11fe7b37e3fc6"
+  }
+}
