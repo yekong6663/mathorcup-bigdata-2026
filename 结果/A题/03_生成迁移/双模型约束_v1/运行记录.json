@@ -1,0 +1,105 @@
+{
+  "config": {
+    "output_dir": "结果/A题/03_生成迁移/双模型约束_v1",
+    "baseline_dir": "结果/A题/03_生成迁移/原量表与迁移_v1",
+    "old_comparison_dir": "结果/A题/03_生成迁移/延续创新_v2",
+    "ridge_constraint": {
+      "family": "ridge",
+      "alpha": 1000.0,
+      "indicator": true,
+      "clip_quantiles": [
+        0.01,
+        0.99
+      ]
+    },
+    "ridge_diagnostic": {
+      "family": "ridge",
+      "alpha": 100.0,
+      "indicator": true,
+      "clip_quantiles": [
+        0.01,
+        0.99
+      ]
+    },
+    "predicted_defects": [
+      "dms",
+      "X4vg",
+      "diacetyl",
+      "t2n",
+      "stale_hops"
+    ],
+    "primary_cost_weight": 1.0,
+    "steps": [
+      1.0,
+      0.75,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "solver": {
+      "ftol": 1e-12,
+      "maxiter": 600,
+      "tolerance": 1e-07
+    },
+    "budget": "same_source_original_locked_path_cost_at_lambda_1",
+    "selection": "training_distance_plus_cost_and_support_gate_no_diagnostic_model_selection",
+    "scope": "exploratory_reoptimization_on_existing_data_not_independent_external_validation",
+    "physical_feasibility_verified": false
+  },
+  "inputs": {
+    "代码/A题/配置/第三问双模型约束.json": "8ee4b80805bd61a931c0c4916e690988a7d73ea18cee244ef87e3f9c6b277e9b",
+    "代码/A题/生成迁移/双模型约束迁移.py": "d7bb2cbf6b592a9a8a24badbdee8e41e17f92ea2474a47bd0793e9cca323172a",
+    "代码/A题/生成迁移/第三问延续创新.py": "7573687ed66f6da2c05ededa84f02bc9f5ec058c58721fa31a999705b2b2a5f4",
+    "代码/A题/评分预测/基线流程.py": "ae1e1c491a787b1fe891bed5bb6e923532147127eaceb4f0f66062333559c12e",
+    "代码/A题/生成迁移/有界生成对照.py": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34",
+    "代码/A题/配置/第三问原量表与迁移.json": "bf6d0882380372a8929f87a3bded63f9e2464d65b00237a7e7231a33fa97ee0c",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv": "db34987d4a453c309cf975efa9ace2a5f263d6284f14177bb75eb35b2a21fd03",
+    "结果/A题/03_生成迁移/延续创新_v2/等代价逐源对照.csv": "046bf6ee39ab59df9094cf83433a6cbd1ab61fe9fbf400aac39b437d4cb94c29",
+    "结果/A题/03_生成迁移/延续创新_v2/等代价谱与预测.npz": "365b6bc03c9dd255679d84eb944e476f6f7377ef6bb454ac908adfd4909d8669",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移谱与画像.npz": "5edbdcfce3bca045636f5ecd67f2558c24a7a14214f45a0145b87e0e35e14493",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/缺陷逐项检查.csv": "1c6eab928e7592119a6a8baca13d6db48c175a4c8d00d3d8edf95eb247f5aa7e",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移候选路径.csv": "f93b99c1061050378b58a6edaa55d96bd141ddbe15e1704a85111e5406b57302",
+    "结果/A题/01_感官评分/原始量表_v1/附件样本45维连续评分.csv": "16281a23df73808f69e545f67ba415e00c74449e111e7ba037d42ab92fb0dca8",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/full.joblib": "933f919abe2df94351498e754f2e02aaae2ccdce5adf092c2d901f487366dead",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/full.joblib": "b7433540fa2bcc08a9d334aaaec44fa981b0c9d15c93d506f13200acc1437173",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f1.joblib": "628962f98b13910c81410af9a6b19117f7554d7f021483d24097241b0e694ecf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f2.joblib": "623e5063b617e6da6281cf0a74e487067409f480c2febd05270db8e1a762d7bf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f3.joblib": "1ea2cdc60d2e4db4ad60db899abeaf3fb7aab6ccf0a8784c224be64800275817",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f1.joblib": "9d855677f64e0538a9fe6d31d2d4c4cf82f85a8b447c763f6bacd526977cb5e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f2.joblib": "899fa3be74e9bd789a011d8dc1cd0f61b8967a9a6f3d5eb0eca1730c8c55c7db",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f3.joblib": "c5bd4f76a3167a42d27f46ebc6447029cdb3b832e88d14fce04201f401712194"
+  },
+  "physical_feasibility_verified": false,
+  "ridge1000_is_now_optimization_constraint_not_independent_validation": true,
+  "artifacts": {
+    "11款双模型约束统计候选.csv": "20ccc648077f2ce608a95ba84197e1f7943bc13de79f42a1010a4aa57cd85bd3",
+    "候选谱与双模型预测.npz": "0215339c20b99cea8e1c38c44dbbd0ad2a1b790eed057c122206074efd82b1e7",
+    "方法汇总.csv": "c73da7067726eef51967bffaf853e8088dae6b40d6ef036eebb97685d76d6ffe",
+    "求解器记录.csv": "f0dcc80c6fa5edac2e3b14b39dd7f9955fb87ae8deec204879eb292791830ca0",
+    "训练侧步长筛选.csv": "60f57cf68ff466b0f484975e70251f0de8f20757b917d9c2a1f8ebd85fac59ef",
+    "评估器真实留出误差.csv": "7d97e0f03600e1f5edc0e000b3cf01b1dba41b3b5aad30369a112e85bd047b0e",
+    "逐源同预算对照.csv": "16d6a0237b4684daf4ba5cfc23026b89342a2b6abdbad1366e9429c2f34f5d7d",
+    "逐源物理条件账本.csv": "631504268b28c172ad2732dad146c83595f99a743585d68dfa6aa327d9c28085",
+    "预测器/full_Ridge1000.joblib": "afb28a4ee83fe693b83c7edd24ce5853740b0783e9a0c58702b84c90200fabc9",
+    "预测器/full_Ridge100_diagnostic.joblib": "0d0cea3d873eadf4e558add040c63395bee42433e04c689496beca65b846cf31",
+    "预测器/r1f1_Ridge1000.joblib": "5bc73ea7c16e0f015dadd8bade509335e6c9819b6a79dc49bf6cf6ebaa66cdf9",
+    "预测器/r1f1_Ridge100_diagnostic.joblib": "e7e5859c86c448c7897a6c05774e0de538ddd2a6dd2b269eb463fa03658f15c6",
+    "预测器/r1f2_Ridge1000.joblib": "25262cc37b22951f1830ec12d812bc4fc75ed50c0b85ac325d273b9d77940d93",
+    "预测器/r1f2_Ridge100_diagnostic.joblib": "4a70a2ddb59e42d047268d006d4953db9eeb08fe5e8dac189ea437b0d9ab3f97",
+    "预测器/r1f3_Ridge1000.joblib": "23c8e9c2f9d633359c01277cede62a2c353549262e648b47d5d847a650ad8243",
+    "预测器/r1f3_Ridge100_diagnostic.joblib": "889c4d64d31ae9ae6c84db2a302b23df35e6160f1fae0ca043e2a5e9074924b2",
+    "预测器/r2f1_Ridge1000.joblib": "c4d3e4529836c49c4bbdae5203d2b5c8be00828be1897f451ca181a6bd7fa745",
+    "预测器/r2f1_Ridge100_diagnostic.joblib": "9281ae9dbd845f074567111f43c837743227ad5e1fac8f43b0fa9c19d262d13d",
+    "预测器/r2f2_Ridge1000.joblib": "729304a83a5c27d643797dd533d0ed876ac51246ab7c3878d83c38f23571500f",
+    "预测器/r2f2_Ridge100_diagnostic.joblib": "85d1e151e514964aba61395eaf54443ca3117cc0604ff84799356a461e41b38e",
+    "预测器/r2f3_Ridge1000.joblib": "219be5d0fb985656636bdb7b786f7cfb724866bae411230d1943aa76723c462a",
+    "预测器/r2f3_Ridge100_diagnostic.joblib": "fe08d636340f4a5f97898e244f0e7e2c99902639f8229b5cdb81c7f2d4a3e39f"
+  }
+}

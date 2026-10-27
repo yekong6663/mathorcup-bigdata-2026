@@ -1,0 +1,9 @@
+﻿scope,method,n,distance_reduction,cost,nonzero,PLS_pass,Ridge1000_pass,Ridge100_pass,both_pass,support_pass,known_fail
+full_display,dual_same_region_budget,11,0.7111932678120108,0.05122086737612894,11,11,11,4,11,11,0
+full_display,pls_same_region_budget,11,0.7116688588315809,0.05122086737612768,11,11,2,4,2,11,0
+full_display,previous_pls_equal_cost,11,0.7049936903374449,0.05122086737608511,11,11,1,0,1,11,0
+full_display,source_zero,11,0.0,0.0,0,11,11,11,11,11,0
+heldout,dual_same_region_budget,22,0.6598926764935379,0.03627501980111428,22,22,22,6,22,22,0
+heldout,pls_same_region_budget,22,0.6631425378795464,0.03627501980112808,22,22,4,0,4,22,0
+heldout,previous_pls_equal_cost,22,0.6553176579233431,0.036275019801076794,22,22,3,2,3,22,0
+heldout,source_zero,22,0.0,0.0,0,22,22,22,22,22,0

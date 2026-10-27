@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "date_beijing": "2026-10-27",
+  "links_checked": 83,
+  "q2_original_rank_retained": true,
+  "q2_stability_gain_not_demonstrated": true,
+  "q2_direct_chemical_gaps_closed": false,
+  "q3_dual_pass": 22,
+  "q3_unconstrained_diagnostic_pass": 6,
+  "q3_implementable_recipe": false,
+  "figures_visually_reviewed": true,
+  "original_user_changes_excluded_from_commit": true,
+  "sources": {
+    "结果/A题/02_化合物风味分析/稳定筛选修正_v1/独立核验.json": "209dac047f9801deec890f4da69ae162fed6dbf12b663c5be511b77fec064ca6",
+    "结果/A题/03_生成迁移/双模型约束_v1/独立核验.json": "b3731027821517b0be7a691d0d9e74bbac36be334f97c968bcf71e2e30571ef1",
+    "文档/02_第二问/A题_Top3稳定性改进与化学证据修正结果.md": "ea31d56aa952126ca3506e217149a2748788ba37a50287c698c0bcc4dd8857e7",
+    "文档/03_第三问/A题_双模型约束迁移与物理条件核查结果.md": "242f30f33816f753a27977da7b7f8b3a81bda4ab4c5ecdae72758871d2be42f1",
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md": "cfd00320695c26562c081f62ecd2ef4b61b34f32e30bfeed655dd9d02c1c34a9",
+    "文档/02_第二问/README.md": "e33311db282b4a6328f9915823d488b38088867e38326740091ec677a5115370",
+    "文档/03_第三问/README.md": "151d2e9119ba835692528213a8d964a54ce87f5e0539548bbebf4b04cd71300c",
+    "文档/03_第三问/A题_原量表画像与保守迁移结果.md": "f71c4cb40fc77356f7073b2d6cdf683de8c4cd80ac00ccf19887acf0d65077db",
+    "代码/A题/生成迁移/双模型约束迁移.py": "d7bb2cbf6b592a9a8a24badbdee8e41e17f92ea2474a47bd0793e9cca323172a",
+    "代码/A题/可视化/绘制二三问修正诊断.py": "7a24d3a0007f693ae72a5c8b82d38e1c0dcc7ba027311530c80f593ac4bcf8b6",
+    "代码/A题/验证/同步二三问修正交付.py": "5565023bdcbf46863f2d33c0f70c666b43b1da6a1f34e98ae599672c45b7c31d",
+    "代码/A题/配置/前两问交付与第三问阶段状态.json": "ea5ea3f9642e1477b74b767035d203488d8485986f652f911585da254cb370f5",
+    "代码/A题/验证/核验二三问修正交付.py": "2799ae97b7686415c6a4234f077c7ea31ae4588ac002c1941aee83f9a06df031"
+  }
+}

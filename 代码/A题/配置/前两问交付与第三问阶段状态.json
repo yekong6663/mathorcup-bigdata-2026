@@ -4,7 +4,7 @@
   "verification_record": "结果/A题/00_审查修正/逐项修订_v1/独立核验.json",
   "prediction_model": "结果/A题/01_感官评分/缺失与尾部改进_v1/改进候选模型.joblib",
   "q1_target_usage": "结果/A题/01_感官评分/原始量表_v1/原始量表逐目标使用提示.csv",
-  "q2_current_delivery": "结果/A题/02_化合物风味分析/因果证据补强_v2/第二问Top3_含因果证据边界.csv",
+  "q2_current_delivery": "结果/A题/02_化合物风味分析/稳定筛选修正_v1/旧150条修订对照_不改排名.csv",
   "q2_historical_delivery": "结果/A题/00_审查修正/逐项修订_v1/第二问Top3_附预测限制.csv",
   "q2_causal_evidence_report": "文档/02_第二问/A题_因果证据补强与论证修正.md",
   "q2_causal_evidence_verification": "结果/A题/02_化合物风味分析/因果证据补强_v2/独立核验.json",
@@ -29,11 +29,11 @@
   "q3_planning_authorized": true,
   "q3_plan": "文档/03_第三问/A题_第三问解题思路与执行路径.md",
   "q3_model_experiments_status": "generation_and_pls_coupled_migration_verified_physical_gaps_open",
-  "q3_experiment": "结果/A题/03_生成迁移/延续创新_v2",
-  "q3_verification": "结果/A题/03_生成迁移/延续创新_v2/独立核验.json",
-  "q3_current_report": "文档/03_第三问/A题_延续求解与两项建模创新结果.md",
+  "q3_experiment": "结果/A题/03_生成迁移/双模型约束_v1",
+  "q3_verification": "结果/A题/03_生成迁移/双模型约束_v1/独立核验.json",
+  "q3_current_report": "文档/03_第三问/A题_双模型约束迁移与物理条件核查结果.md",
   "latest_review": "文档/00_综合规划与审查/A题_全内容系统自查与建议逐项裁决_20261026.md",
-  "q3_migration_status": "pls_coupled_equal_cost_candidates_verified_partial_physical_constraints_only",
+  "q3_migration_status": "dual_predictor_constrained_statistical_candidates_physical_gaps_open",
   "q3_physical_feasibility_verified": false,
   "q3_validation_predictor_policy": "refit_on_matching_training_fold_only",
   "full_data_q1_model_use": "final_candidate_display_only_not_heldout_accuracy",
@@ -45,9 +45,9 @@
   "full_task_completed": false,
   "q3_generation_experiment": "结果/A题/03_生成迁移/有界对照_v2",
   "q3_generation_verification": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json",
-  "q3_migration_candidates": 1320,
+  "q3_migration_candidates": 132,
   "q3_migration_source_beers": 11,
-  "q3_current_entry": "代码/A题/生成迁移/第三问延续创新.py",
+  "q3_current_entry": "代码/A题/生成迁移/双模型约束迁移.py",
   "historical_progress_plot_entry": "代码/A题/可视化/绘制当前进度.py",
   "current_progress_report": "文档/00_综合规划与审查/A题_全内容系统自查与建议逐项裁决_20261026.md",
   "q3_supplementary_review": "文档/03_第三问/A题_第三问补充推导与分项复审.md",
@@ -76,9 +76,9 @@
     },
     "q2": {
       "execution_state": "verified",
-      "verification": "结果/A题/02_化合物风味分析/因果证据补强_v2/独立核验.json",
-      "sha256": "a8e84fa8d4459bb9dcb9ee9e26630b08a09e87f2cf092da7162eac474a145806",
-      "meaning": "computational_verification_only_not_full_task_coverage"
+      "verification": "结果/A题/02_化合物风味分析/稳定筛选修正_v1/独立核验.json",
+      "sha256": "209dac047f9801deec890f4da69ae162fed6dbf12b663c5be511b77fec064ca6",
+      "meaning": "verified_negative_selection_experiment_original_ranking_retained_chemical_gaps_open"
     },
     "q3_generation": {
       "execution_state": "verified",
@@ -115,6 +115,12 @@
       "verification": "结果/A题/01_感官评分/原始量表_v1/独立核验.json",
       "sha256": "6a4f2fd094f04c0ec92d597770a8ae88ded8d469d64e931163c572d9df1e7918",
       "meaning": "computational_verification_only_not_full_task_coverage"
+    },
+    "q3_dual_constraints": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/双模型约束_v1/独立核验.json",
+      "sha256": "b3731027821517b0be7a691d0d9e74bbac36be334f97c968bcf71e2e30571ef1",
+      "meaning": "two_model_constraint_feasibility_not_universal_model_or_physical_validation"
     }
   },
   "requested_review_task": {
@@ -183,5 +189,23 @@
     "third_question_predictor_replaced": false,
     "validation_scope": "exploratory_internal"
   },
-  "q3_predictor_version_policy": "frozen_original_raw_PLS_refit_per_q3_fold_not_q1_augmented_Ridge"
+  "q3_predictor_version_policy": "fold_matched_original_raw_PLS_plus_Ridge1000_constraints_Ridge100_diagnostic",
+  "q2_current_report": "文档/02_第二问/A题_Top3稳定性改进与化学证据修正结果.md",
+  "q2_stability_improved": false,
+  "q2_stability_comparison": "结果/A题/02_化合物风味分析/稳定筛选修正_v1/方法汇总.csv",
+  "q2_direct_chemical_gaps_closed": false,
+  "q3_dual_constraint_revision": {
+    "report": "文档/03_第三问/A题_双模型约束迁移与物理条件核查结果.md",
+    "heldout_units": 22,
+    "unique_source_beers": 11,
+    "nonzero": 22,
+    "pls_pass": 22,
+    "ridge1000_pass": 22,
+    "unconstrained_ridge100_pass": 6,
+    "mean_distance_reduction": 0.659893,
+    "physical_known_defect_units": 26,
+    "physical_unknown_defect_units": 84,
+    "output": "结果/A题/03_生成迁移/双模型约束_v1/11款双模型约束统计候选.csv",
+    "implementable_recipe": false
+  }
 }
