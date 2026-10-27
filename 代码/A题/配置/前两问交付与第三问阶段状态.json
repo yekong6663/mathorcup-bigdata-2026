@@ -247,7 +247,10 @@
     "q3_adopted": false,
     "q3_new_diagnostics_joint_pass": 0,
     "main_results_replaced": false,
-    "physical_unknown_closed": false
+    "physical_unknown_closed": false,
+    "defect_response_diagnostic": "结果/A题/03_生成迁移/缺陷分歧诊断_v1/核验.json",
+    "manuscript_sections_updated": ["5.7", "6.8", "7.13", "7.14"],
+    "word_pdf_contains_latest_experiments": false
   },
   "fresh_environment_recovery": {
     "verified": true,

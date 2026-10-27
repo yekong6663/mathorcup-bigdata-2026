@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "local_links_checked": 46,
+  "verified_rows": 6600,
+  "independent_source_beers": 11,
+  "heldout_evaluation_units": 22,
+  "q1_replacement": false,
+  "q3_replacement": false,
+  "physical_verified": false,
+  "documents": {
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md": "ecfa87808e13891d9771b4a51d481612feb746337b665191bfe8b0293d1693da",
+    "文档/03_第三问/A题_缺陷响应分歧定位与未闭合事项.md": "d19e98b607e9ca5e59d3d416b78bbdbfc55610e08d7d8588ef94136cd070bda2",
+    "文档/00_综合规划与审查/A题_八项问题逐项行动与验收_20261027.md": "2d685de09e2f9929b1ee219846200c8dc9d75588822d32f18259181fa1303c2d"
+  }
+}
