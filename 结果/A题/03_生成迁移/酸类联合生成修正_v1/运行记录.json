@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "config": {
+    "output_dir": "结果/A题/03_生成迁移/酸类联合生成修正_v1",
+    "source_dir": "结果/A题/03_生成迁移/条件边缘生成_v1",
+    "acid_features": [
+      "acetic_acid.g.L.",
+      "lactic_acid.mg.L."
+    ],
+    "aggregate": "acids_sum",
+    "training_residual_quantile": 0.95,
+    "method": "acid_block_segment_repair",
+    "scope": "training_style_donors_only_internal_development_not_chemical_identity"
+  },
+  "git_baseline": "5973f563e4f4341a9812fdb0f83dfb34c08e6be1",
+  "inputs": {
+    "代码/A题/生成迁移/酸类联合生成修正.py": "7c767850cffb5571775b476dce8062b6d404b7ec1fddedf43ae0d6627f8e818a",
+    "代码/A题/配置/第三问酸类联合生成修正.json": "3c7a0efff8961335d8e2208bc7799c6caea8e1675b904acd9c2aa36d697f777b",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/候选谱.npz": "604347b0b67cedd57a3627b73d2254bacfb11fd249a6555d2edf91bbb61b2e7a",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/候选谱索引.csv": "e7d27528d855ec5cc5a2520d5454923e05f4e6041e72e9572945c89cf3858854",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/四方法留出评价.csv": "3bfa6ebd5c814cb43b79e3c62d6f560d4a4b13267313144c50d54d25cc46f862",
+    "文档/03_第三问/A题_四项遗留问题实际修正协议_20261028.md": "dc18cbec1873459eb3434331ee7d8a65170274bd5d31f7f83a3a006588cad561",
+    "代码/A题/生成迁移/首轮生成.py": "67f79cf29e46309c6fa7532554649ef98627a6fe2b501bbd1546031f4491b924",
+    "代码/A题/生成迁移/有界生成对照.py": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱.npz": "1b24267c00e5f525e5af241877500ff0d990c6ede3436bebcbc89e58541e6e85",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱索引.csv": "0f011353ccfc6d8771706ec7efcfa44905ddde43e8530512eb149ae68912a5d0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/full.joblib": "933f919abe2df94351498e754f2e02aaae2ccdce5adf092c2d901f487366dead",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b"
+  },
+  "spectra": 2100,
+  "unchanged_coordinates_per_spectrum": 228,
+  "empirical_not_chemical_identity": true,
+  "q1_q2_changed": false,
+  "physical_evidence_added": false,
+  "artifacts": {
+    "五方法对照.csv": "9d621314584e149f5f06876dedb6d9266b4106ff70b94b62cc502a55c1a5b5f6",
+    "供体与线段投影.csv": "08c2fc5bd2c741dbe8708e3330e1b8ab4e1e49d5904fd00baa4422e5e7038a91",
+    "修正前选定源谱.npz": "384ed6c569a25fb261ddc2cbf7fdeb722efc7412f1d3be077e5c2880db8488c2",
+    "候选谱.npz": "99bf7f5171a02d52e124ea2ff27b4db300281ac45923dc2154afb7cacd63e0c7",
+    "候选谱索引.csv": "05cd50cd587cf864d88d2445b8fd9a0209e6335afa8bdcf66c3a18ebaed4a811",
+    "折内代理参数.csv": "051136a6efa2740961e9b72fab4f75499305011aebc1a300b05f750b8f10f2ad",
+    "新增留出评价.csv": "5ab15f539e04166798e128dfe3363b7ef8aee76957426a6c26ddac88183f0772",
+    "边界核查.csv": "a075e8e7b769a3db16c9c0f2411c8af34b6c55b9f346145a3aff8a9ee880cf7e",
+    "逐项酸类残差.csv": "051523882d854afe5431d2c0290bdde85f80892ca9cf8abe7a9c0e776fd21ac1",
+    "酸类残差汇总.csv": "38ea26a44aecf04c1f8badb243e887061fc15a3aa2d93597e56f6994ee83f4eb"
+  }
+}

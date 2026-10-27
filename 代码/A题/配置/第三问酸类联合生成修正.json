@@ -1,0 +1,9 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/酸类联合生成修正_v1",
+  "source_dir": "结果/A题/03_生成迁移/条件边缘生成_v1",
+  "acid_features": ["acetic_acid.g.L.", "lactic_acid.mg.L."],
+  "aggregate": "acids_sum",
+  "training_residual_quantile": 0.95,
+  "method": "acid_block_segment_repair",
+  "scope": "training_style_donors_only_internal_development_not_chemical_identity"
+}

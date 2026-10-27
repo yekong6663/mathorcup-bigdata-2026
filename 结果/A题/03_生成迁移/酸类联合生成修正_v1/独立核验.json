@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "spectra_checked": 2100,
+  "unchanged_coordinates": 228,
+  "training_donors_only": true,
+  "donor_segment_maximum_error": 1.3322676295501878e-15,
+  "chemical_identity_verified": false,
+  "physical_evidence_added": false,
+  "verifier_sha256": "43d92493c96acaddefedb22a64fe33bdd227b61fd63ffa1b6542b71f074a77e0"
+}
