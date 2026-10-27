@@ -1,6 +1,7 @@
-﻿$ErrorActionPreference='Stop'
+﻿param([string]$ConfigPath='代码/A题/配置/图题目录字体修订_v2.json')
+$ErrorActionPreference='Stop'
 $repoRoot=(Resolve-Path (Join-Path $PSScriptRoot '../../..')).Path
-$cfg=Get-Content -LiteralPath (Join-Path $repoRoot '代码/A题/配置/图题目录字体修订_v2.json') -Encoding UTF8 -Raw | ConvertFrom-Json
+$cfg=Get-Content -LiteralPath (Join-Path $repoRoot $ConfigPath) -Encoding UTF8 -Raw | ConvertFrom-Json
 $docPath=Join-Path (Join-Path $repoRoot $cfg.output_dir) ($cfg.output_name+'.docx')
 $pdfPath=[IO.Path]::ChangeExtension($docPath,'.pdf')
 $word=New-Object -ComObject Word.Application

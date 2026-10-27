@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "total_pages": 28,
+  "toc_pages": [
+    2
+  ],
+  "heading2_count": 34,
+  "heading2_visible_in_actual_pdf_toc": true,
+  "short_figure_titles": 11,
+  "original_descriptions_preserved_as_notes": true,
+  "unchanged_native_equation_count": 61,
+  "original_body_text_and_images_preserved": true,
+  "pdf_ascii_letter_digit_font_mismatches": [],
+  "pdf_font_character_counts": {
+    "SimSun": 21288,
+    "TimesNewRomanPSMT": 10811,
+    "CambriaMath": 538,
+    "TimesNewRomanPS-BoldMT": 6676,
+    "SimHei": 487,
+    "TimesNewRomanPS-ItalicMT": 632,
+    "ArialMT": 2
+  },
+  "special_math_scripts_and_structural_symbols_preserved": true,
+  "image_internal_fonts_not_changed": true,
+  "body_pages": 20,
+  "previous_nine_chapter_restructure_complete": false,
+  "all_source_code_appendix_complete": false,
+  "submission_ready": false,
+  "docx_sha256": "7c383b9e4bf752a9086b724b13fadc36dbe366abbd8b525a55947c6a784a15fe",
+  "pdf_sha256": "bed368c5ca3a2d30c37a1998bef4a64358e12418948c23440a76fe28176cb248",
+  "paper_title": "基于多输出回归与约束优化的啤酒风味预测及迁移研究",
+  "only_manuscript_text_change_is_title": true
+}

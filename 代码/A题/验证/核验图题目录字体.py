@@ -7,6 +7,7 @@ import json
 import re
 import subprocess
 import sys
+import argparse
 from lxml import etree as E
 import pymupdf as fitz
 
@@ -34,7 +35,10 @@ def ordinary_text(root):
 
 
 def main():
-    cfg = json.loads((ROOT / '代码/A题/配置/图题目录字体修订_v2.json').read_text(encoding='utf-8'))
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--config', default='代码/A题/配置/图题目录字体修订_v2.json')
+    args = parser.parse_args()
+    cfg = json.loads((ROOT / args.config).read_text(encoding='utf-8'))
     out = ROOT / cfg['output_dir']
     docpath = out / (cfg['output_name'] + '.docx')
     pdfpath = docpath.with_suffix('.pdf')
@@ -53,17 +57,28 @@ def main():
     pdf = fitz.open(pdfpath)
     meta = pdf.metadata
     meta['author'] = ''
+    if cfg.get('paper_title'):
+        # Word导出可能省略PDF标题属性；与已核验的Word题名同步。
+        meta['title'] = cfg['paper_title']
     pdf.set_metadata(meta)
     pdf.saveIncr()
     doc, old = E.fromstring(package['word/document.xml']), E.fromstring(original['word/document.xml'])
     old_formulas = [''.join(m.xpath('.//m:t/text()', namespaces=NS)) for m in old.xpath('//m:oMath', namespaces=NS)]
     formulas = [''.join(m.xpath('.//m:t/text()', namespaces=NS)) for m in doc.xpath('//m:oMath', namespaces=NS)]
     assert len(formulas) == 61 and formulas == old_formulas
-    assert ordinary_text(doc) == ordinary_text(old)
+    current_text, source_text = ordinary_text(doc), ordinary_text(old)
+    if cfg.get('paper_title'):
+        assert current_text[0] == cfg['paper_title']
+        assert source_text[0] == cfg['previous_title']
+        assert current_text[1:] == source_text[1:]
+        assert core.find('dc:title', NS).text == cfg['paper_title']
+    else:
+        assert current_text == source_text
     image_hashes = lambda blobs: Counter(hashlib.sha256(value).hexdigest() for name,value in blobs.items()
                                          if name.startswith('word/media/'))
     assert image_hashes(original) == image_hashes(package)
-    build = json.loads((out / '图题目录字体构建记录.json').read_text(encoding='utf-8'))
+    build_path = ROOT / cfg['validation_build_record'] if cfg.get('validation_build_record') else out / '图题目录字体构建记录.json'
+    build = json.loads(build_path.read_text(encoding='utf-8'))
     text = [''.join(p.xpath('.//w:t/text()', namespaces=NS)) for p in doc.findall('w:body/w:p', NS)]
     for caption in build['figure_captions']:
         assert caption['after'] in text and caption['note'] in text
@@ -78,6 +93,9 @@ def main():
           if any(style in h2_ids for style in p.xpath('./w:pPr/w:pStyle/@w:val', namespaces=NS))]
     assert len(h2) == 34
     texts = [p.get_text() for p in pdf]
+    if cfg.get('paper_title'):
+        assert cfg['paper_title'] in re.sub(r'\s+', '', texts[0])
+        assert pdf.metadata['title'] == cfg['paper_title']
     assert '摘要' in texts[0] and '关键词' in texts[0] and '目录' not in texts[0]
     assert texts[1].startswith('目录') and '1 问题重述' in texts[2]
     normalized_toc = re.sub(r'\s+', '', texts[1])
@@ -111,6 +129,9 @@ def main():
                   all_source_code_appendix_complete=False, submission_ready=False,
                   docx_sha256=hashlib.sha256(docpath.read_bytes()).hexdigest(),
                   pdf_sha256=hashlib.sha256(pdfpath.read_bytes()).hexdigest())
+    if cfg.get('paper_title'):
+        record['paper_title'] = cfg['paper_title']
+        record['only_manuscript_text_change_is_title'] = True
     (out / '图题目录字体验收.json').write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(record, ensure_ascii=False, indent=2))
 

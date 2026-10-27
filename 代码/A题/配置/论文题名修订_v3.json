@@ -1,0 +1,41 @@
+{
+  "source_docx": "结果/A题/05_论文交付/格式修订_v2/A2603529_格式修订稿.docx",
+  "source_markdown": "文档/04_写作与图表/论文排版内容_v1.md",
+  "output_dir": "结果/A题/05_论文交付/题名修订_v3",
+  "output_name": "A2603529_题名修订稿",
+  "team_id": "2603529",
+  "toc_levels": 2,
+  "western_font": "Times New Roman",
+  "toc_font_size_pt": 9.5,
+  "toc_line_height_pt": 11.5,
+  "captions": {
+    "1": "评分误差图",
+    "2": "预测效果图",
+    "3": "缺失影响图",
+    "4": "化合物关联图",
+    "5": "因素稳定性图",
+    "6": "风格画像图",
+    "7": "约束验证图",
+    "8": "缺陷变化图",
+    "9": "迁移对比图",
+    "10": "逐源改善图",
+    "11": "模型分歧图"
+  },
+  "paper_title": "基于多输出回归与约束优化的啤酒风味预测及迁移研究",
+  "previous_title": "啤酒化合物谱、真实量表感官预测与受约束统计迁移",
+  "validation_build_record": "结果/A题/05_论文交付/格式修订_v2/图题目录字体构建记录.json",
+  "markdown_sources": [
+    "文档/04_写作与图表/论文排版内容_v1.md",
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md"
+  ],
+  "title_references": [
+    {
+      "path": "学习/01_论文原文/需求预测/2023年MathorCup大数据竞赛优秀论文-5.pdf",
+      "verified_page": 1
+    },
+    {
+      "path": "学习/01_论文原文/预测与优化/2024年MathorCup大数据竞赛优秀论文-6.pdf",
+      "verified_page": 1
+    }
+  ]
+}

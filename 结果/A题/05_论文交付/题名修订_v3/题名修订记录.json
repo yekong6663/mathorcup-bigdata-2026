@@ -1,0 +1,20 @@
+{
+  "previous_title": "啤酒化合物谱、真实量表感官预测与受约束统计迁移",
+  "paper_title": "基于多输出回归与约束优化的啤酒风味预测及迁移研究",
+  "source_docx": "结果/A题/05_论文交付/格式修订_v2/A2603529_格式修订稿.docx",
+  "source_sha256": "c5d9698ddee629769fa56533d36b6e272bec9ca230803e6530a401aa0b716ca2",
+  "changed_markdown": [
+    "文档/04_写作与图表/论文排版内容_v1.md",
+    "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md"
+  ],
+  "references": [
+    {
+      "path": "学习/01_论文原文/需求预测/2023年MathorCup大数据竞赛优秀论文-5.pdf",
+      "verified_page": 1
+    },
+    {
+      "path": "学习/01_论文原文/预测与优化/2024年MathorCup大数据竞赛优秀论文-6.pdf",
+      "verified_page": 1
+    }
+  ]
+}
