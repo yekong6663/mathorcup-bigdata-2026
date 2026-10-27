@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "full_metrics_reproduced": true,
+  "removed_feature": "X2.methyltetrahydrofuran.3.one",
+  "candidates_changed": false,
+  "alternative_metric_not_primary": true,
+  "physical_validation": false,
+  "inputs": {
+    "代码/A题/验证/生成异常字段敏感性.py": "4eb67737f20b9c197bb3c425f2bccb4f0568e136da7266298bea07e09c56fae2",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱.npz": "1b24267c00e5f525e5af241877500ff0d990c6ede3436bebcbc89e58541e6e85",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱索引.csv": "0f011353ccfc6d8771706ec7efcfa44905ddde43e8530512eb149ae68912a5d0",
+    "结果/A题/03_生成迁移/有界对照_v2/统一留出评价.csv": "8b8e6e89463877157394c02c00d5fc00339fa34ac51868fd485a58b613afdc8e",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b"
+  },
+  "artifacts": {
+    "指定字段归因.csv": "58fdabd8ab4a324bc3428210d1c5457b6ccd593017eeaa354e6c042d954c62ed",
+    "敏感性汇总.csv": "4b3d065fe56d1bd4cb2ddeb53c6ff62ea93960cf42aa95fb130b3ccc5ab0d472",
+    "相对重采样逐折比较.csv": "7212062b4386e60b51abec0a7999858c85c852ed4e1ee8b6b5703b211a7bad95",
+    "逐折敏感性.csv": "d0244aa1cde25d7baec28a4a7a300c09bca74d825874bd7aa6de1cf4d3ae5e4d"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/条件边缘生成_v1",
+  "seed": 2026102724,
+  "styles": ["Tripel", "Kriek", "Lambic"],
+  "samples_per_style": 100,
+  "correlation_shrinkage_kappa": 15.0,
+  "identity_regularization": 0.000001,
+  "method": "style_empirical_copula",
+  "scope": "single_exploratory_extension_no_hyperparameter_search_no_physical_claim"
+}

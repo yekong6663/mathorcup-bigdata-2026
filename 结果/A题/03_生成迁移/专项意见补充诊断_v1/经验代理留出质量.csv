@@ -1,0 +1,5 @@
+﻿aggregate,heldout_records,unique_beers,heldout_rmse_standardized,heldout_q2_against_training_target_mean,formal_chemical_identity_verified
+acids_sum,98,49,0.13746758113610663,0.9899858584705948,False
+aroma_hops_sum,98,49,0.9529388645997107,0.0250199818314063,False
+esters_sum,98,49,0.9194324435533471,-0.18310863693460155,False
+sulfur_sum,98,49,0.6150807541552732,0.6213383262449812,False

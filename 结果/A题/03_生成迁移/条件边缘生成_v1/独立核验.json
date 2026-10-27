@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "spectra": 2100,
+  "evaluation_groups": 18,
+  "portrait_groups": 1050,
+  "original_inputs_unchanged": true,
+  "reconstructed_from_training_rank_normal": true,
+  "maximum_correlation_matrix_error": 7.771561172376096e-16,
+  "maximum_metric_error": 2.220446049250313e-16,
+  "near_copies": 0,
+  "style_range_violations": 0,
+  "physical_validation": false,
+  "verifier_sha256": "f0418fb84c54186631720ee54cef841e58b65f5a794f1da2c58de00ec1666f9b"
+}

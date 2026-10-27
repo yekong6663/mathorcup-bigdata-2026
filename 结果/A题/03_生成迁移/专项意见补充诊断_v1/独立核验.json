@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "zero_scenarios_checked": 5,
+  "joint_lower_remains_zero": true,
+  "empirical_residuals_recomputed": 21992,
+  "maximum_residual_difference": 3.1086244689504383e-15,
+  "kriek_metric_records_recomputed": 36,
+  "q1_q2_not_retrained": true,
+  "additional_conditional_spectrum_residuals_recomputed": 7200,
+  "original_inputs_and_candidates_unchanged": true,
+  "physical_evidence_not_added": true,
+  "verifier_sha256": "4b15e4bd788e4b2ffca659d54128623715ff05e3464a502300358584efe18657"
+}

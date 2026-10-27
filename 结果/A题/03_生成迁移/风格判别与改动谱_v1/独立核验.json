@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "real_predictions": 234,
+  "candidate_predictions": 264,
+  "changed_coordinates": 10164,
+  "original_inputs_unchanged": true,
+  "maximum_score_or_cost_difference": 2.7755575615628914e-17,
+  "retraining": false,
+  "physical_verification": false,
+  "verifier_sha256": "a94a38bc7aab7a005768271a4ca4f3e7dd5f143d330ca7f909bc389dc5573298"
+}

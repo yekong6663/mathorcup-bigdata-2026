@@ -1,0 +1,6 @@
+﻿scenario,conditional_items,unknown_items,joint_lower,joint_upper,evaluation_units,unique_beers,assumption,new_evidence_observed
+current_unknown,66,44,0,22,22,11,零编码语义未知；采用当前证据账本,False
+nondetect_LOD_unknown,66,44,0,22,22,11,两者零均解释为未检出，但LOD与感知阈值关系未知,False
+true_zero_both,84,26,0,22,22,11,额外假设源样与候选真实浓度均为零；数值锁定本身不证明此前提,False
+nondetect_LOD_le_threshold,84,26,0,22,22,11,额外假设两者真实浓度均低于同一LOD，且LOD不大于所用共同正阈值,False
+nondetect_LOD_may_exceed_threshold,66,44,0,22,22,11,两者未检出但LOD可高于阈值；超阈程度仍可能增加,False

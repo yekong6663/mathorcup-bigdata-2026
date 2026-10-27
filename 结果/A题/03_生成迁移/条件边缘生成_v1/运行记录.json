@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "config": {
+    "output_dir": "结果/A题/03_生成迁移/条件边缘生成_v1",
+    "seed": 2026102724,
+    "styles": [
+      "Tripel",
+      "Kriek",
+      "Lambic"
+    ],
+    "samples_per_style": 100,
+    "correlation_shrinkage_kappa": 15.0,
+    "identity_regularization": 1e-06,
+    "method": "style_empirical_copula",
+    "scope": "single_exploratory_extension_no_hyperparameter_search_no_physical_claim"
+  },
+  "git_head_at_run": "89896dbf68b93b636a9559924f584feb7a9db70a",
+  "inputs": {
+    "代码/A题/生成迁移/条件边缘生成.py": "2d306a53f649606e3501da5e9cf04f3d1e78b310f25a0b272bdc6521ca2783b4",
+    "代码/A题/配置/第三问条件边缘生成.json": "027bb6c882f5b78444be64a83d366ca498682ed7baee9652b45614657a402e52",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移谱与画像.npz": "5edbdcfce3bca045636f5ecd67f2558c24a7a14214f45a0145b87e0e35e14493",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱.npz": "1b24267c00e5f525e5af241877500ff0d990c6ede3436bebcbc89e58541e6e85",
+    "结果/A题/03_生成迁移/有界对照_v2/统一留出评价.csv": "8b8e6e89463877157394c02c00d5fc00339fa34ac51868fd485a58b613afdc8e",
+    "代码/A题/生成迁移/有界生成对照.py": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34",
+    "代码/A题/生成迁移/首轮生成.py": "67f79cf29e46309c6fa7532554649ef98627a6fe2b501bbd1546031f4491b924",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f1.joblib": "628962f98b13910c81410af9a6b19117f7554d7f021483d24097241b0e694ecf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f2.joblib": "623e5063b617e6da6281cf0a74e487067409f480c2febd05270db8e1a762d7bf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f3.joblib": "1ea2cdc60d2e4db4ad60db899abeaf3fb7aab6ccf0a8784c224be64800275817",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f1.joblib": "9d855677f64e0538a9fe6d31d2d4c4cf82f85a8b447c763f6bacd526977cb5e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f2.joblib": "899fa3be74e9bd789a011d8dc1cd0f61b8967a9a6f3d5eb0eca1730c8c55c7db",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f3.joblib": "c5bd4f76a3167a42d27f46ebc6447029cdb3b832e88d14fce04201f401712194",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/full.joblib": "933f919abe2df94351498e754f2e02aaae2ccdce5adf092c2d901f487366dead",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/full.joblib": "b7433540fa2bcc08a9d334aaaec44fa981b0c9d15c93d506f13200acc1437173"
+  },
+  "method_selection": false,
+  "migration_changed": false,
+  "physical_validation": false,
+  "artifacts": {
+    "候选谱.npz": "604347b0b67cedd57a3627b73d2254bacfb11fd249a6555d2edf91bbb61b2e7a",
+    "候选谱索引.csv": "e7d27528d855ec5cc5a2520d5454923e05f4e6041e72e9572945c89cf3858854",
+    "四方法汇总.csv": "ce15220de0d56518c3a4411df00e41921de927309ba3d7a1017d2a5a2f401526",
+    "四方法留出评价.csv": "3bfa6ebd5c814cb43b79e3c62d6f560d4a4b13267313144c50d54d25cc46f862",
+    "感官画像摘要.csv": "fdffbfc7b1193ba9a2c9c32875157c59ec7625a751350919c6d13e6fba960dce",
+    "新增留出评价.csv": "e53d37a0c1d127c63e458aa41eb596e55efe57a322bdc26edbd09b7a1af783b9",
+    "边界与复制检查.csv": "d538281d9d1ba2e421aed0963dc06a7475bc75d28413a7ca5941e520becdb836",
+    "逐折新旧比较.csv": "86446f981ff1104869c2acb8c9bed808d461101e3ae8ec4be247e1fd16273770",
+    "模型/full.joblib": "6242e29093ef3ee85129e747c863be59caf7744c169746c14ffd7fa60d61f0d7",
+    "模型/r1f1.joblib": "310fe21dca28250c8e8f2a7b7c2225494607c18b0d3b57e18d96b37486584dac",
+    "模型/r1f2.joblib": "4ff70eb50ac8dab7d7a5c790ae8daf2d7edc1a0b323548f6ad08c29a367db298",
+    "模型/r1f3.joblib": "2f6dd29022a4598c1481f6e2b9a1ebb1f05778f6a8d6eae6df344fe1a8f56b49",
+    "模型/r2f1.joblib": "f619dbdfdbf9e39311d9cc4122ddfc68bc1813faa6a8f96506aafd8a9f4ec0d8",
+    "模型/r2f2.joblib": "5d3637942db81a5396e99056014de1110bf1d376a1c10340ae900cd6c62ca923",
+    "模型/r2f3.joblib": "5505a81b3f486c684cea6391644fd552dbd7570cca8722ce223b10be62e58b2d"
+  }
+}

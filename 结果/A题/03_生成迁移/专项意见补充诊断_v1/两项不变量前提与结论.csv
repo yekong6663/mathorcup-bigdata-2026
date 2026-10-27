@@ -1,0 +1,3 @@
+﻿defect,items,source_mapping,condition,conclusion,not_implied
+t2n,22,逐源正浓度与附件identity映射匹配,候选真实浓度保持且同尺度/单位；源样与候选共用任意固定正阈值theta,"E(c_after,theta)=E(c_before,theta)，E(c,theta)=max(c/theta-1,0)",不证明低于阈值；无数值theta不计算数值OAV；不证明基质或候选实测
+diacetyl,18,9款源酒×2划分局部identity映射匹配；119与28号除外,附件单位口径成立、候选真实浓度保持、源样与候选共用固定正阈值,上述18项E不变；另外4项保持未知,不能将校准表零或折内填补当作119/28号实测；不证明新基质适用

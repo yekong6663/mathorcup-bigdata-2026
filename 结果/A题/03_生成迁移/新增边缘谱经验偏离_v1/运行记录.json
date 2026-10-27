@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "inputs": {
+    "代码/A题/验证/核查新增边缘谱经验偏离.py": "d91613467ffe630dfc9dec497acaf5b933eadbe00c9702a386ce90275b78ae29",
+    "结果/A题/03_生成迁移/专项意见补充诊断_v1/经验代理拟合.csv": "01cd115696a95aafd49cfb2ca997f11fecb9845553ca671d07259ca41980f536",
+    "结果/A题/03_生成迁移/专项意见补充诊断_v1/聚合代理固定字段.csv": "28f31a09a389f45db0017157e853a88c3080b5c54c2619174320c517ef75c66c",
+    "结果/A题/03_生成迁移/专项意见补充诊断_v1/经验偏离按风格汇总.csv": "aeca8d90337414d8f319fe0924e0a2280104c67bc13103349f8938c5cce42568",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/候选谱.npz": "604347b0b67cedd57a3627b73d2254bacfb11fd249a6555d2edf91bbb61b2e7a",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/候选谱索引.csv": "e7d27528d855ec5cc5a2520d5454923e05f4e6041e72e9572945c89cf3858854",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/独立核验.json": "176416cabe2d7d65718031592f0ccca4422593fc818008773ec95091a698d049",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b"
+  },
+  "residuals": 7200,
+  "existing_24_proxies_refitted": false,
+  "candidate_spectra_changed": false,
+  "verified_chemical_identity": false,
+  "physical_evidence_added": false,
+  "artifacts": {
+    "四方法与真实酒经验偏离.csv": "8317c6214bbbd2f31763d027987577210d4e8be5a6941dbac92293e7000bd4f4",
+    "新增谱逐项经验残差.csv": "f13b5cffa2bebec1470c04bb903e4845b79e505682fb3ef079a981f18efa3840"
+  }
+}
