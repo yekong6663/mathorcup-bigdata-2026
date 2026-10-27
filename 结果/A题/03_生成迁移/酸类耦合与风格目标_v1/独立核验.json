@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "candidate_units": 66,
+  "new_candidate_units": 44,
+  "unique_source_beers": 11,
+  "response_values_recomputed": 19800,
+  "style_comparisons_recomputed": 198,
+  "continuous_interval_leaves_checked": 19950,
+  "maximum_differences": {
+    "prediction": 0.0,
+    "residual": 0.0,
+    "certificate_upper": 3.3306690738754696e-16
+  },
+  "new_acid_nonincrease_units": 44,
+  "old_spectra_unchanged": true,
+  "input_hashes_unchanged": true,
+  "response_models_refitted": false,
+  "physical_evidence_added": false,
+  "automatic_replacement": false,
+  "four_aggregate_residual_checks": 264,
+  "proxy_member_input_sha256": "28f31a09a389f45db0017157e853a88c3080b5c54c2619174320c517ef75c66c",
+  "aggregate_diagnostic_sha256": {
+    "四聚合代理逐项复核.csv": "f92a71e39330811bf4125003206d4b79a4518bdb05e5708fc7bb2e126160c6b5",
+    "四聚合代理复核汇总.csv": "d7f802a885b4eb5b30049d56e79b94928ec6c165ae19545852883d920e35f12b"
+  },
+  "verifier_sha256": "f5472033adc8ad8c2347e07f10eed1e03cae3833b7879acd2c1a106dfe726fb6"
+}

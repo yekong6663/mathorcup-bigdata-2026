@@ -1,0 +1,13 @@
+﻿variant,aggregate,units,nonincrease,mean_absolute_change
+acid_eta0,acids_sum,22,22,-0.011735709163933046
+acid_eta0,aroma_hops_sum,22,5,0.006476603247333366
+acid_eta0,esters_sum,22,1,0.18851731365176658
+acid_eta0,sulfur_sum,22,2,0.15801244075463625
+acid_eta1,acids_sum,22,22,-0.015443444751205671
+acid_eta1,aroma_hops_sum,22,5,0.005636198309411377
+acid_eta1,esters_sum,22,1,0.1904507768973133
+acid_eta1,sulfur_sum,22,2,0.14131570010451536
+frozen_baseline,acids_sum,22,2,0.17200979794093854
+frozen_baseline,aroma_hops_sum,22,5,0.0068521414597295304
+frozen_baseline,esters_sum,22,1,0.18681876507184222
+frozen_baseline,sulfur_sum,22,2,0.1589623113544543
