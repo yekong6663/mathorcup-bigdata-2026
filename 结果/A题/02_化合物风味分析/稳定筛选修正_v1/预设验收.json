@@ -1,0 +1,8 @@
+{
+  "passed": false,
+  "pairwise_jaccard_gain": -0.002386231155778906,
+  "oob_mae_ratio": 1.0033869345921194,
+  "all_chemical_claims_proven": false,
+  "primary_method": "bag_frequency",
+  "conditional_stability_only": true
+}

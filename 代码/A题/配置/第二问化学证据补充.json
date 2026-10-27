@@ -1,0 +1,20 @@
+{
+  "checked_date": "2026-10-27",
+  "primary_sources": [
+    {"id":"CHEM01","title":"Aroma characterization of coriander (Coriandrum sativum L.) oil samples","url":"https://link.springer.com/article/10.1007/s00217-006-0425-7","location":"Abstract","year":2007,"evidence_type":"original_GCMS_GCO_and_sensory_study","supports":"芫荽籽油中的芳樟醇与原料香气背景相关。","limits":"非啤酒加标；含量差异未显著影响所评愉悦度，不能证明本题芫荽评分的单体因果贡献。"},
+    {"id":"CHEM02","title":"The effects of ethanol and glycerol on the body and other sensory characteristics of Riesling wines","url":"https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1755-0238.2007.tb00070.x","location":"Abstract","year":2007,"evidence_type":"factorial_sensory_experiment_in_wine","supports":"甘油对稠度/酒体的影响受基质限制，三种酒的结果不一致。","limits":"雷司令葡萄酒不是啤酒；不能用该文保证本题glycerol→body或aftertaste。"},
+    {"id":"CHEM03","title":"The taste of carbonation","url":"https://pubmed.ncbi.nlm.nih.gov/19833970/","location":"Abstract and figure descriptions","year":2009,"evidence_type":"cell_ablation_and_neural_response_experiment","supports":"CO2味觉涉及酸味感受细胞。","limits":"不支持CO2产生麦芽面包香，也不支持酯类决定CO2评分。"},
+    {"id":"CHEM04","title":"Understanding the lost functionality of ethanol in non-alcoholic beer using sensory evaluation, aroma release and molecular hydrodynamics","url":"https://doi.org/10.1038/s41598-020-77697-5","location":"Published article abstract/discussion","year":2020,"evidence_type":"beer_matrix_and_sensory_experiment","supports":"乙醇及基质改变会影响吞咽后感官，鼻前香气与口腔感受不能直接等同。","limits":"不能推广成当前150条关系均存在单体因果作用；不为ethanol→aftertaste的固定方向提供保证。"}
+  ],
+  "pair_annotations": [
+    {"target":"coriander","feature":"linalool","source_id":"CHEM01","revised_level":"原料背景研究支持_非啤酒目标验证","note":"芳樟醇确见于芫荽籽油研究；仅补原料关联，不列入已证实啤酒感官贡献。"},
+    {"target":"body","feature":"glycerol","source_id":"CHEM02","revised_level":"跨基质实验线索_本题未验证","note":"补充甘油与酒体研究的条件及不一致性；原综合物性缺口未关闭。"},
+    {"target":"aftertaste","feature":"glycerol","source_id":"CHEM02","revised_level":"综合感官待核实","note":"酒体/黏度研究不等于余味研究，不据此补齐余味机制。"},
+    {"target":"A_malt_bread","feature":"CO2.PSI.","source_id":"CHEM03","revised_level":"跨感觉证据不适用_仅统计候选","note":"酸味细胞研究不能支持麦芽面包香；保留统计候选，撤除机理暗示。"},
+    {"target":"F_malt_bread","feature":"CO2.PSI.","source_id":"CHEM03","revised_level":"跨感觉证据不适用_仅统计候选","note":"CO2味觉/刺激感不足以证明面包风味贡献；需要基质控制实验。"},
+    {"target":"alcohol","feature":"ethanol..v.v.","source_id":"CHEM04","revised_level":"描述相符并有啤酒实验背景_非本队效应识别","note":"补充乙醇口腔感官背景；保留浓度、基质和当前模型系数不等于效应的限制。"},
+    {"target":"aftertaste","feature":"ethanol..v.v.","source_id":"CHEM04","revised_level":"综合感官待核实","note":"吞咽后香气、温热或酒体改变不自动证明余味方向；仅作基质混杂提示。"}
+  ],
+  "no_unsupported_upgrade": true,
+  "direct_support_means_descriptor_compatibility_not_causal_effect": true
+}

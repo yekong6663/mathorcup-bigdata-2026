@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "old_candidates": 150,
+  "new_candidates": 150,
+  "old_unsupported_exactly_91": 91,
+  "old_descriptor_compatible": 26,
+  "new_descriptor_compatible": 23,
+  "old_rows_with_external_context": 7,
+  "newly_proven_individual_causal_relations": 0,
+  "all_91_direct_gaps_closed": false,
+  "evidence_never_used_to_change_statistical_rank": true,
+  "inputs": {
+    "代码/A题/配置/第二问化学证据补充.json": "780e6db4ca9fa72ed69a2aa5fb4aa216ecee01d4772924a794d7f611aead9f50",
+    "结果/A题/02_化合物风味分析/因果证据补强_v2/第二问Top3_含因果证据边界.csv": "ef0ac3d035b670674b384618291e35a1d96fec679d7d71a406fc101d50143292",
+    "代码/A题/图解释/修订化学证据分层.py": "0b03c6d59d761143d9434322822f77652589d11a229783469f026e03b56380a1"
+  }
+}

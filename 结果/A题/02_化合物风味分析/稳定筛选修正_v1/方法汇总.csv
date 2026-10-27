@@ -1,0 +1,4 @@
+﻿method,mean_pairwise_jaccard,oob_macro_mae,targets_with_three_core,total_core_members
+bag_frequency,0.18585517587939698,0.4113297819417263,1,27
+bag_mean_abs,0.1909785929648241,0.4061364372253808,1,28
+single_coefficient,0.1882414070351759,0.4099413374451935,1,28

@@ -1,0 +1,55 @@
+{
+  "config": {
+    "output_dir": "结果/A题/02_化合物风味分析/稳定筛选修正_v1",
+    "outer_replicates": 200,
+    "inner_bags": 25,
+    "final_bags": 1000,
+    "seed": 2026102703,
+    "primary_method": "bag_frequency",
+    "comparison_methods": [
+      "single_coefficient",
+      "bag_frequency",
+      "bag_mean_abs"
+    ],
+    "top_k": 3,
+    "eligible_compounds": 216,
+    "oob_three_feature_ridge_alpha": 10.0,
+    "acceptance": {
+      "pairwise_jaccard_gain_min": 0.02,
+      "oob_mae_ratio_max": 1.05
+    },
+    "evidence_policy": "chemical_evidence_not_used_to_force_ranking_or_count_as_causality",
+    "scope": "conditional_empirical_stability_existing_Z_fixed_Ridge_not_new_raw_q1_importance"
+  },
+  "model_spec": {
+    "family": "ridge",
+    "alpha": 1000.0,
+    "indicator": true,
+    "clip_quantiles": [
+      0.01,
+      0.99
+    ]
+  },
+  "seconds": 238.7224144935608,
+  "inputs": {
+    "代码/A题/配置/第二问稳定筛选修正.json": "df68d89887fe3fba30cdb1c2d8df90c5500d36641c93536addc471d10d6ebf57",
+    "代码/A题/图解释/稳定筛选修正.py": "38eff0788ca52f318a74657978a4612cab928ed87ba6115e049a77c143dbc324",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "结果/A题/02_化合物风味分析/关联_v1/节点身份与化学来源.csv": "9171c5ae6416af94dd0ea0de6484053305cbd930f3ab36d1026e76fe997ca8a4",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/千次重采样记录.npz": "231abcf89ccdd04b52bb2d54df8775e9eaf5c3080b762e3329cf0ff50510ee03",
+    "结果/A题/01_感官评分/稳健_v2/感官预测模型.joblib": "eff71b280ef175aeda71bd4a64b42e8436f098809122ecc58272ee2d50d64857",
+    "代码/A题/评分预测/基线流程.py": "ae1e1c491a787b1fe891bed5bb6e923532147127eaceb4f0f66062333559c12e",
+    "代码/A题/图解释/关键因素.py": "0da4e2056dc717b9da8b0f6f1e5d2d10e09f64f3eebd0b57cdf1de625ce6f874"
+  },
+  "artifacts": {
+    "三方案Top3及来源.csv": "67fef9ef797492425e3ff3781d74eca8defc732ca410f44ca62e06ea40ba1b62",
+    "两层筛选记录.npz": "63587f861a475c49d47e5d1e9a6acebf298dc28a241b739a10e1a310c420f24c",
+    "方法汇总.csv": "a59af70c7064907e98a9bfdfa43f5545ea9e4b11a3b8bfaae5f533e2204e526d",
+    "替补与不确定集合.csv": "3dcedc4edce03a9591e4fdd197404de8cd47ad4a74b24ed802eab3483641c13d",
+    "袋外三字段预测.npz": "5dbdf010c91b02ebfa66db14b4877d9b93eef1856c1297b5238b59a0ddbc641b",
+    "袋外预测索引.csv": "42a9e38fa037170c72983f40825ed50b58a556d788f8a74fab609ddc7fe2f372",
+    "逐维方法比较.csv": "8add8da57348653ec93cd63821b85b7531ead84e497d7d3a3e174461e187e162",
+    "预设验收.json": "56728045016d5252495449b84c25594d4bdb1c6533bd309b27b1e536de5be5bb"
+  }
+}

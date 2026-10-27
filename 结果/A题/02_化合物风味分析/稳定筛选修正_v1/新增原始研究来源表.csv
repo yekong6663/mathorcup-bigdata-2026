@@ -1,0 +1,5 @@
+﻿id,title,url,location,year,evidence_type,supports,limits
+CHEM01,Aroma characterization of coriander (Coriandrum sativum L.) oil samples,https://link.springer.com/article/10.1007/s00217-006-0425-7,Abstract,2007,original_GCMS_GCO_and_sensory_study,芫荽籽油中的芳樟醇与原料香气背景相关。,非啤酒加标；含量差异未显著影响所评愉悦度，不能证明本题芫荽评分的单体因果贡献。
+CHEM02,The effects of ethanol and glycerol on the body and other sensory characteristics of Riesling wines,https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1755-0238.2007.tb00070.x,Abstract,2007,factorial_sensory_experiment_in_wine,甘油对稠度/酒体的影响受基质限制，三种酒的结果不一致。,雷司令葡萄酒不是啤酒；不能用该文保证本题glycerol→body或aftertaste。
+CHEM03,The taste of carbonation,https://pubmed.ncbi.nlm.nih.gov/19833970/,Abstract and figure descriptions,2009,cell_ablation_and_neural_response_experiment,CO2味觉涉及酸味感受细胞。,不支持CO2产生麦芽面包香，也不支持酯类决定CO2评分。
+CHEM04,"Understanding the lost functionality of ethanol in non-alcoholic beer using sensory evaluation, aroma release and molecular hydrodynamics",https://doi.org/10.1038/s41598-020-77697-5,Published article abstract/discussion,2020,beer_matrix_and_sensory_experiment,乙醇及基质改变会影响吞咽后感官，鼻前香气与口腔感受不能直接等同。,不能推广成当前150条关系均存在单体因果作用；不为ethanol→aftertaste的固定方向提供保证。

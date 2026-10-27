@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "paired_jaccard_cells": 150,
+  "inner_refits_replayed": 75,
+  "all_oob_predictions_recomputed_as_metrics": true,
+  "all_oob_rows_disjoint": true,
+  "stable_core_count": 28,
+  "targets_with_three_core": 1,
+  "selector_promoted": false,
+  "chemical_gaps_closed": false,
+  "inputs": {
+    "代码/A题/验证/核验稳定筛选修正.py": "376317ba6c52952ae55834f3c5bcffe9c84036f9a367f3ecb3db697beda033b2",
+    "结果/A题/02_化合物风味分析/稳定筛选修正_v1/运行记录.json": "3620279087ddd205f609bbd050dda96bd5dc156467c87adaba9e670d5a705e0b",
+    "结果/A题/02_化合物风味分析/稳定筛选修正_v1/证据修订核验.json": "1b6d714077f3eddbd2e978c7dac7d40268b4174b9fd402d1c493f11ab0483e08"
+  },
+  "artifacts": {
+    "三方案Top3及来源.csv": "67fef9ef797492425e3ff3781d74eca8defc732ca410f44ca62e06ea40ba1b62",
+    "两层筛选记录.npz": "63587f861a475c49d47e5d1e9a6acebf298dc28a241b739a10e1a310c420f24c",
+    "化学证据分层计数.csv": "89727380d7875ffb291148284b8fd39f543ab5f7c8e465c95552467b9ce9cfa9",
+    "当前候选核心与替补.csv": "bd79289617e7519baa80680be3b27b11686490a6eecc19618c331e6e2dbff108",
+    "新增原始研究来源表.csv": "25676ec99eee58236a333487c2597aacec0cad188d4526ba8aa65207f052c71c",
+    "方法汇总.csv": "a59af70c7064907e98a9bfdfa43f5545ea9e4b11a3b8bfaae5f533e2204e526d",
+    "旧150条修订对照_不改排名.csv": "cf110a4da6ec8da69690e54693102babcc2b004ea414417c6e0c8523d6ad1287",
+    "旧新候选逐条化学证据账本.csv": "2f224653bd6c3145cecadbfef2943962c945d4ad88b49bbeddb9dbb7425022ea",
+    "替补与不确定集合.csv": "3dcedc4edce03a9591e4fdd197404de8cd47ad4a74b24ed802eab3483641c13d",
+    "稳定Top3_统计与化学双证据.csv": "da339160c4f4d6b60b4864f1606d836d276db9b807008afcfb8accbcdedb8cfd",
+    "袋外三字段预测.npz": "5dbdf010c91b02ebfa66db14b4877d9b93eef1856c1297b5238b59a0ddbc641b",
+    "袋外预测索引.csv": "42a9e38fa037170c72983f40825ed50b58a556d788f8a74fab609ddc7fe2f372",
+    "证据修订核验.json": "1b6d714077f3eddbd2e978c7dac7d40268b4174b9fd402d1c493f11ab0483e08",
+    "运行记录.json": "3620279087ddd205f609bbd050dda96bd5dc156467c87adaba9e670d5a705e0b",
+    "逐维方法比较.csv": "8add8da57348653ec93cd63821b85b7531ead84e497d7d3a3e174461e187e162",
+    "逐维稳定核心覆盖.csv": "ffbf4d2e834115c70ce37b9bf3ea40bf183991aa9a845994772bb4d710cb7f1e",
+    "预设验收.json": "56728045016d5252495449b84c25594d4bdb1c6533bd309b27b1e536de5be5bb"
+  }
+}
