@@ -1,0 +1,22 @@
+{
+  "heldout_units": 22,
+  "unique_beers": 11,
+  "pls8_pass": 5,
+  "trees_pass": 1,
+  "both_frozen_diagnostics_pass": 0,
+  "diagnostic_used_to_select_candidates": false,
+  "frozen_candidates_unchanged": true,
+  "user_additional_measurements_available": false,
+  "physical_pending_policy": "user_confirmed_pending_real_measurement_2026_10_27",
+  "inputs": {
+    "代码/A题/验证/连续参数诊断与交付同步.py": "0149afb2925081575f70617da4eea1723bf7c3ee0055efd1a0076569806bcb7d",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/逐源对照.csv": "bd715ef5d75a3cb8e55235ce41fae9652928a9a9023356511d346ef1a5af289c",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/候选与预测.npz": "3105780a2c3f2869797a44d0a47a1faa298cdfeed45ea3870bd11fe7b37e3fc6",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/固定诊断模型真实留出误差.csv": "d84e7b76dc42e86788ef7c936cd42de1ad6202ef5ce72c2f93783e98265abda3"
+  },
+  "artifacts": {
+    "固定诊断分歧归因汇总.csv": "c9d441c59aaa63620454c1fa941946b5386eb7b195e5efabf4b74427d6c60e11",
+    "固定诊断逐源逐缺陷.csv": "692485635c9ac52495c68ff2f4fbe5bd8720bba379fcf022532ef143605ba27a",
+    "真实留出误差_按样本数加权.csv": "ebece56c8663b441db5c33bdc90c385779c5ae1a972a3b317572d4f954c9d853"
+  }
+}

@@ -1,0 +1,6 @@
+﻿model,evaluated_beer_fold_units,mae45
+ExtraTrees_diagnostic,500,0.453114775386352
+PLS10_constraint,500,0.4667793477860374
+PLS8_diagnostic,500,0.46299541002474665
+Ridge1000_in_range,500,0.47071189891302434
+Ridge100_in_range,500,0.4763068910535965
