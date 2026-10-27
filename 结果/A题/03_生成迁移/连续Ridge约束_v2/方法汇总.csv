@@ -1,0 +1,7 @@
+﻿scope,method,n,distance_reduction,cost,nonzero,continuous_pass,PLS10_pass,Ridge1000_pass,Ridge100_pass,PLS8_pass,ExtraTrees_pass,support_pass
+full_display,continuous_ridge,11,0.7097777280048164,0.05122086737615222,11,11,11,11,11,0,0,11
+full_display,previous_dual,11,0.7111932678120108,0.05122086737612894,11,0,11,11,4,0,0,11
+full_display,source_zero,11,-3.027880976250427e-17,0.0,0,11,11,11,11,11,11,11
+heldout,continuous_ridge,22,0.6578475323803114,0.03627501980117646,22,22,22,22,22,5,1,22
+heldout,previous_dual,22,0.6598926764935378,0.03627501980111428,22,2,22,22,6,6,1,22
+heldout,source_zero,22,5.046468293750712e-18,0.0,0,22,22,22,22,22,22,22

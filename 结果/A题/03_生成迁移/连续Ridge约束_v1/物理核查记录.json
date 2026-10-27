@@ -1,0 +1,22 @@
+{
+  "heldout_units": 110,
+  "conditionally_nonworsening": 66,
+  "unknown": 44,
+  "physical_feasibility_verified": false,
+  "unknown_does_not_mean_worsening": true,
+  "inputs": {
+    "代码/A题/验证/物理不变量与校准源值核查.py": "a137e3d414093f9f6bafe433ec3dec5ac4059907548b8054057f7cc7eba24fbc",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "结果/A题/03_生成迁移/双模型约束_v1/逐源物理条件账本.csv": "631504268b28c172ad2732dad146c83595f99a743585d68dfa6aa327d9c28085",
+    "结果/A题/03_生成迁移/连续Ridge约束_v1/逐源对照.csv": "956382add1f843f82b1b9c31158a1659293451c0ba0787cac5314006999f6a2b",
+    "结果/A题/03_生成迁移/连续Ridge约束_v1/候选与预测.npz": "6cc67d344d7dca0ba68d365f736139a8432d7d4fd4674d9ea1d0083d9c61a5d5"
+  },
+  "artifacts": {
+    "逐源物理不变量修订账本.csv": "2137bf519a9e8f702429af0339202fdebeefd824d0475d17bf788749a38bb3bc",
+    "全样本四字段校准对照.csv": "db16156153048a72f144e4f7ebd6f99b2624f747852f3aa72582a09eafa2d969",
+    "四字段映射反例汇总.csv": "58cca94bcc2b4b79cbe5fc2cb899072110c3639a39be2163fdb56b737f667d62",
+    "未闭合项补测模板_不含虚构观测.csv": "e481b2d0fe1b9f413fab1ba5f6151890f21acf41aee77b5636f5d9d38ce99d43",
+    "物理证据状态变更汇总.csv": "312605c6a36ef1fbe88a723b660a4a40244db13df2d3e74bfe5af80792efdced"
+  }
+}

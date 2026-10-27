@@ -1,0 +1,5 @@
+﻿feature,unit,mapping,positive_pairs,matching_pairs,mismatching_positive_pairs,max_error,all_column_mapping_verified
+DMS,ug/L,log10,249,249,0,4.983440327066546e-10,True
+X4VG,mg/L,log10,82,82,0,4.977669387784545e-10,True
+X2.3.butanedione,mg/L,identity,241,231,10,0.31101582000000005,False
+X.E..2.nonenal,mg/L,identity,249,246,3,0.004122478000000001,False
