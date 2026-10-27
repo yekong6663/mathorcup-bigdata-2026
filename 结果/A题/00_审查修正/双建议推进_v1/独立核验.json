@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "fixed_ridge_direct_feature_permutations": 2310,
+  "max_permutation_error": 2.220446049250313e-16,
+  "common_distance_checks": 176,
+  "primary_ranking_unchanged": true,
+  "conditional_bound_not_complete_physical_verification": true,
+  "source_records": [
+    {
+      "验收.json": "c63d23cab7e5bbe5d2f210719869f0b9c3b5092abad8401baee6d0cf91e7a393"
+    },
+    {
+      "同规格证据卡验收.json": "258aecb31985eca113124c3793a998f5efcc72f47075723633c81441b6269c96"
+    },
+    {
+      "验收.json": "36e86e1eb738a3b2b6cca04e652eacffec271fbefc52c2a7c3af0f86b01af3b5"
+    },
+    {
+      "验收.json": "cb7129cc9d2874eb781b51897a70127522cc1ba159b01cf9ddb9d3b947d73d69"
+    }
+  ],
+  "code_sha256": "9bb3a6d13b4df953a3da579edbd517691b351694ae1a731d55b94f6523fdc7ed"
+}

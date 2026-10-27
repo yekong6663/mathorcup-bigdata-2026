@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "primary_targets": 45,
+  "unique_beers": 250,
+  "evaluation_rows_per_model": 500,
+  "new_model_or_threshold_selected": false,
+  "no_confidence_claim_for_repeated_units": true,
+  "inputs": {
+    "代码/A题/评分预测/尾部区分能力诊断.py": "32349147b7f76f2a9be13110fdc9bdeffbab227600cade1410fadd0cb0704d32",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/折外预测.npz": "e61f441d00f4e0f3bb507b427bb7a9472a0211d1250c9addc0d5155b72fb6873",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/折外索引.csv": "14678450f33e7a6eed06693f0d4463797c8f6d91c6032f4c60416a5c042c4612"
+  },
+  "artifacts": {
+    "宏平均区分能力.csv": "e8f51c9f578073cf229ae101bec5dd0d35a01cccb633b99f90346af375e876a0",
+    "整数等级混淆.csv": "c74c868fa8089fef2cf068dcd7472e8d0f5b061eacd4cbf0a9d13613f57755fa",
+    "混合目标排序_仅描述.csv": "d36ac0e4115e04bff15579aff9fe4299d54d67e887460871e526b8fad5275e4d",
+    "逐目标尾部排序.csv": "f1e29191aa0de871f4f8f27112db7e2fb311dde6acfe746f7ab7f747a1103152",
+    "逐真实等级连续偏差.csv": "b35ead3b4b3583a31fcfafb69dee2a2a985f3e357cc28340f0c5eda5ed0d089b"
+  }
+}

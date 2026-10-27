@@ -1,0 +1,30 @@
+{
+  "scope": "read_only_local_advice_not_authoritative_facts",
+  "sources": [
+    {
+      "path": "建议——Deepseek/12_建模思路与结果评估.md",
+      "sha256": "11c8a37b732c65bd8f3eaccc0df08dae702f3770d52054bb34cdd58b9ac88228",
+      "last_modified_beijing": "2026-10-27T18:44:58.952513+08:00"
+    },
+    {
+      "path": "建议——Deepseek/13_问题二三未达标项的原因与解决思路.md",
+      "sha256": "1ce59c2db86f72e4f8c13fee4f7841616cddf5631919b9e78af8d6724c9ab590",
+      "last_modified_beijing": "2026-10-27T18:49:37.469389+08:00"
+    },
+    {
+      "path": "建议——另一个codex/10_三问建模思路与结果专项分析_20261027.md",
+      "sha256": "e2bce19a9d9d7968da8e57bf6fb3c0271d28b41215f0698d9557694b8dbe2167",
+      "last_modified_beijing": "2026-10-27T18:48:47.861445+08:00"
+    },
+    {
+      "path": "建议——另一个codex/11_三问建模完成度表与解决方案_20261027.md",
+      "sha256": "a97a3af625cf0f53294446d8d0fa8ba8b487ef58595db308c78c3986b4cb73f2",
+      "last_modified_beijing": "2026-10-27T18:51:08.567693+08:00"
+    },
+    {
+      "path": "赛题/A题/2026年MathorCup大数据挑战赛-赛道A初赛.pdf",
+      "sha256": "494025cf76c5d47af576927fcf6cd3a073d61db5842d56aaf0ad4da5f4660a78",
+      "last_modified_beijing": "2026-10-22T10:16:45.806501+08:00"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "conditional_on_all_66_mapping_fixed_threshold_assumptions",
+  "total": 110,
+  "conditional_nonworsening": 66,
+  "unknown": 44,
+  "nonworsening_min": 66,
+  "nonworsening_max": 110,
+  "worsening_min": 0,
+  "worsening_max": 44,
+  "worsening_fraction_min": 0,
+  "worsening_fraction_max": 0.4,
+  "five_defect_joint_nonworsening_min": 0,
+  "five_defect_joint_nonworsening_max": 22,
+  "not_a_confidence_interval": true,
+  "not_a_failure_estimate": true,
+  "unconditional_complete_physical_verification": 0
+}

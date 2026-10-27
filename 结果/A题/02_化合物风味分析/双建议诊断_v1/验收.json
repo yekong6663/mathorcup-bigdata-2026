@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "refits": 10,
+  "direct_probe_max_error": 7.771561172376096e-16,
+  "old_permutation_models": {
+    "pls": 7,
+    "ridge": 3
+  },
+  "fixed_spec": {
+    "family": "ridge",
+    "alpha": 1000.0,
+    "indicator": true,
+    "clip_quantiles": [
+      0.01,
+      0.99
+    ]
+  },
+  "ranking_summary": {
+    "fixed_Ridge1000": {
+      "spearman_median": 0.6282034794412887,
+      "jaccard_median": 0.5,
+      "jaccard_mean": 0.572,
+      "zero_overlap_targets": 1
+    },
+    "original_mixed_pipeline": {
+      "spearman_median": 0.45456006858857567,
+      "jaccard_median": 0.2,
+      "jaccard_mean": 0.344,
+      "zero_overlap_targets": 5
+    }
+  },
+  "mean_single_jaccard": 0.1907738058058058,
+  "mean_group_jaccard": 0.19484474341007677,
+  "uniform_single_reference": 0.0083985985985986,
+  "uniform_group_reference": 0.010322922922922924,
+  "candidate_pattern_counts": {
+    "insufficient_to_separate_causes": 109,
+    "weak_target_signal_do_not_identify_cause": 39,
+    "possible_correlated_substitution_not_proven": 2
+  },
+  "substitution_pattern_candidates": 2,
+  "primary_ranking_changed": false,
+  "causal_claim": false,
+  "group_definition": "fixed_full_data_abs_Spearman_ge_0.85_connected_components_descriptive_only",
+  "inputs": {
+    "代码/A题/图解释/双建议排序与替代诊断.py": "b8ecbac6d7268ad95bb5e21785b31baca1978cb5dfc88a424ad35f72240942e6",
+    "文档/00_综合规划与审查/A题_双建议批判采纳与补充分析协议_20261027.md": "f287848660400c9544617d579784946a8b83478eab4199fb975aadccacefd32b",
+    "结果/A题/02_化合物风味分析/关联_v1/全变量统计证据.csv": "fd4103287305141c7a411c69dac148cd2988ef78cc46db4436ccc7ded4c7a416",
+    "结果/A题/02_化合物风味分析/关联_v1/节点身份与化学来源.csv": "9171c5ae6416af94dd0ea0de6484053305cbd930f3ab36d1026e76fe997ca8a4",
+    "结果/A题/02_化合物风味分析/关联_v1/折外置换数组.npz": "7099941febfae9c0f394c0a4922e95b5f83bde117fcae3d15fadd1671fa83869",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/千次重采样记录.npz": "231abcf89ccdd04b52bb2d54df8775e9eaf5c3080b762e3329cf0ff50510ee03",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/逐维Top3千次复审.csv": "74e2bc7e9bec3287779ab7ce41e2c6705a1ebbd241c902c41209cfc9d780d356",
+    "结果/A题/01_感官评分/稳健_v2/感官预测模型.joblib": "eff71b280ef175aeda71bd4a64b42e8436f098809122ecc58272ee2d50d64857",
+    "结果/A题/01_感官评分/稳健_v2/外层样本划分.csv": "6d0bcf37272ebc26c01bf5b2af1c120008fc529c37083ce9f0d5f5ce1ab2d926",
+    "结果/A题/01_感官评分/稳健_v2/外层训练侧选择.csv": "d3d1f7390b23e9c9e5d165eccf36470c06006ceeb435e2ac3e126fa83ade6b70",
+    "结果/A题/01_感官评分/稳健_v2/第二问预测质量接口.csv": "df5f3098978f57464ffcf98d89408c3cf62e430fba8a25a346f035150d3a48dd",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c"
+  },
+  "artifacts": {
+    "r1f1_Ridge1000.joblib": "ccb9dc8dd9bb4d7f86d9d31ff019ca2914b7e2bac9e39ab3a9e34dc7238dd26c",
+    "r1f2_Ridge1000.joblib": "861c2be205874dba57805de73035f19464da6c47cd74e748c7a0eabf06be59b6",
+    "r1f3_Ridge1000.joblib": "3da5ef698de5b357f8b43f49de690cb5d5a8a4d8dd6353d4b0bc666a1d771c3a",
+    "r1f4_Ridge1000.joblib": "347df5c0051ad4ef171253e712f4ff666972455d59ce569b99647a039889c2be",
+    "r1f5_Ridge1000.joblib": "2b6819f1a1313e25ecce29029b4dacd16e7483f9f06e957a6303953ed0dec50a",
+    "r2f1_Ridge1000.joblib": "16f2eae4bf2a715eedbc795f495b650957af9cab6cda832532a4945d0743e634",
+    "r2f2_Ridge1000.joblib": "ff1b57b1ad3422a38eb9f3763d51f55c56ddcf34b7129bd979c4c38caa5965ed",
+    "r2f3_Ridge1000.joblib": "f816e16a266f00f0b22946423b5154805de1aae71cc5117a5019f955ed6d43c7",
+    "r2f4_Ridge1000.joblib": "329f663d21e6ec8b3d426dff9d81ba80c9d4b39d7c54c021c8cd27eac7f89e99",
+    "r2f5_Ridge1000.joblib": "a364148961635c7975d673fa60d6c33a946e8acd9e844528a481b2a4e5ac631c",
+    "两种重要性口径对照.csv": "21b1f053e686acdc0e6466056a38593a196b71a927623f13f10d37d6ed800f24",
+    "单体与相关组稳定性.csv": "a3f9e260efd0f20e9b5d15760caab026840fb735f469dcb980c6cc9490e420fd",
+    "原150条不稳定来源分层.csv": "dd2df14a7261b86312217362f3e603e8144fee8f48ca4a71bd0d35e2a12dbd46",
+    "固定Ridge置换数组.npz": "305e7742a560509379580345ad4e61ea0a70afc349ee4725076fa73408302a85",
+    "固定Ridge逐折误差.csv": "045e9ff51b620d93bc62fe4de389e8174be9dc46333389466cf54010afac78cb",
+    "直接预测探针.csv": "4ec7632ca4cfd808e07763609b5c55820e12c2de227419dda27fe9519aad6bfa",
+    "置换全排序_仅对照.csv": "1deb59064823700e32ec02b1d34987110791b399faa3319c071a58afc471afb6",
+    "训练划分与置换.json": "253e76f83104d82d02003b6b28d792b56aa89a92d0f363019d052559af8b0145"
+  }
+}

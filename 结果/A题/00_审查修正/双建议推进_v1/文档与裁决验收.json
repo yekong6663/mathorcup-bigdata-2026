@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "local_links_checked": 23,
+  "old_candidates_not_overwritten": true,
+  "independent_checks_passed": true,
+  "code_sha256": "f2d8468d5d350092af26403a248aa8742ac4a3695c620884796d481e5a91c5a1",
+  "sources_snapshot_sha256": "915597f2f473e37f9ad7834fba33b3cfec8eb5d3e3b9b1a2ffa5dfdf30ab1862",
+  "documents": {
+    "文档/00_综合规划与审查/A题_双建议批判裁决与推进结果_20261027.md": "7dabffb6f1a7e025abb6cd25a8becb8d5dcb9c82171bef0f90350be3936960f9",
+    "文档/00_综合规划与审查/A题_双建议批判采纳与补充分析协议_20261027.md": "f287848660400c9544617d579784946a8b83478eab4199fb975aadccacefd32b",
+    "文档/01_第一问/A题_尾部区分能力与双建议核对.md": "79813499a66b13753a8bea3ae6941796b8749fbe97f2ee748b218a452740ad1d",
+    "文档/02_第二问/A题_同规格排序核对与相关替代诊断.md": "a1e16712abf7b23f157935839fbe54a854b656576b2d0c3bb540ecd286c95445",
+    "文档/03_第三问/A题_共同尺度评价与物理条件识别界.md": "611b39966a98296ce2fd9acb7d53c3213118a06c889c58f6d46e28dbdb2285dd"
+  }
+}

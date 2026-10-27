@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "rows": 150,
+  "ranking_unchanged": true,
+  "changed": 7,
+  "counts": {
+    "探索性/低稳定": 78,
+    "有限": 49,
+    "较充分": 23
+  },
+  "inputs": {
+    "代码/A题/图解释/同规格Ridge证据卡.py": "a75651eb305f5f1aefe64599e712fbfe66245c1c288bcdbb116c93c290605ff7",
+    "结果/A题/01_感官评分/稳健_v2/感官预测模型.joblib": "eff71b280ef175aeda71bd4a64b42e8436f098809122ecc58272ee2d50d64857",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/训练划分与置换.json": "253e76f83104d82d02003b6b28d792b56aa89a92d0f363019d052559af8b0145",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/固定Ridge置换数组.npz": "305e7742a560509379580345ad4e61ea0a70afc349ee4725076fa73408302a85",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/逐维Top3千次复审.csv": "74e2bc7e9bec3287779ab7ce41e2c6705a1ebbd241c902c41209cfc9d780d356",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r1f1_Ridge1000.joblib": "ccb9dc8dd9bb4d7f86d9d31ff019ca2914b7e2bac9e39ab3a9e34dc7238dd26c",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r1f2_Ridge1000.joblib": "861c2be205874dba57805de73035f19464da6c47cd74e748c7a0eabf06be59b6",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r1f3_Ridge1000.joblib": "3da5ef698de5b357f8b43f49de690cb5d5a8a4d8dd6353d4b0bc666a1d771c3a",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r1f4_Ridge1000.joblib": "347df5c0051ad4ef171253e712f4ff666972455d59ce569b99647a039889c2be",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r1f5_Ridge1000.joblib": "2b6819f1a1313e25ecce29029b4dacd16e7483f9f06e957a6303953ed0dec50a",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r2f1_Ridge1000.joblib": "16f2eae4bf2a715eedbc795f495b650957af9cab6cda832532a4945d0743e634",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r2f2_Ridge1000.joblib": "ff1b57b1ad3422a38eb9f3763d51f55c56ddcf34b7129bd979c4c38caa5965ed",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r2f3_Ridge1000.joblib": "f816e16a266f00f0b22946423b5154805de1aae71cc5117a5019f955ed6d43c7",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r2f4_Ridge1000.joblib": "329f663d21e6ec8b3d426dff9d81ba80c9d4b39d7c54c021c8cd27eac7f89e99",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/r2f5_Ridge1000.joblib": "a364148961635c7975d673fa60d6c33a946e8acd9e844528a481b2a4e5ac631c"
+  },
+  "artifacts": {
+    "固定Ridge折外预测.npz": "2366c74880047bf51bded056f88ebbf47e13574942a98d8d1a6d7d78bcbcf8cb",
+    "固定Ridge折外索引.csv": "5221c0c6ac430175f7d11279b4addb5b1a61e748aba24bafcbdcc567a1d6c870",
+    "同规格Ridge逐目标质量.csv": "05dc0eec7fb3949f70f1e5bdf86ff4e5cc7bb3887f11e1c22b313a628d743d39",
+    "同规格Ridge证据卡_不改排名.csv": "a2083e3562c93eaa62d658e6732a997024f8b07ef522857f368223b8510918e3"
+  }
+}

@@ -1,0 +1,7 @@
+﻿model,event_ge_grade,n,positives,prevalence,auc,average_precision,note
+baseline,4,22500,728,0.032355555555555554,0.9258304849660719,0.44202449684578393,pooled_across_targets_and_repeated_beers_not_independent_samples
+baseline,5,22500,176,0.007822222222222222,0.9210618209509537,0.24376437973864779,pooled_across_targets_and_repeated_beers_not_independent_samples
+baseline,6,22500,18,0.0008,0.9458554497919321,0.23339961848611246,pooled_across_targets_and_repeated_beers_not_independent_samples
+selected,4,22500,728,0.032355555555555554,0.9276072655068613,0.4647423300472768,pooled_across_targets_and_repeated_beers_not_independent_samples
+selected,5,22500,176,0.007822222222222222,0.927013426235116,0.2700426651475831,pooled_across_targets_and_repeated_beers_not_independent_samples
+selected,6,22500,18,0.0008,0.9522655161165969,0.20771056570746574,pooled_across_targets_and_repeated_beers_not_independent_samples
