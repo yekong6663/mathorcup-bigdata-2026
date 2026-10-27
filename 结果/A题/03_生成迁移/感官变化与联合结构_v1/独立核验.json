@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "sensory_items_recomputed": 26400,
+  "joint_metrics_groups_recomputed": 90,
+  "aggregate_coordinate_checks": 352,
+  "aggregate_max_change": 0,
+  "maximum_joint_metric_difference": 8.881784197001252e-16,
+  "source_units_per_variant_model": 22,
+  "intensity_denominator_per_variant_model": 968,
+  "candidates_unchanged": true,
+  "quality_loss_is_not_identified_by_intensity_drop": true,
+  "verifier_sha256": "5857b0d5000718f2b82d5d8a091d2e04f683163cbe366cbeeb70de8f7de55220"
+}

@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "config": {
+    "output_dir": "结果/A题/03_生成迁移/感官变化与联合结构_v1",
+    "score_change_threshold": 1.0,
+    "designated_defects": [
+      "dms",
+      "X4vg",
+      "diacetyl",
+      "t2n",
+      "stale_hops"
+    ],
+    "appreciation_target": "overall",
+    "aggregate_features": [
+      "esters_sum",
+      "acids_sum",
+      "aroma_hops_sum",
+      "sulfur_sum"
+    ],
+    "covariance_ddof": 1,
+    "rbf_bandwidth": "training_same_style_positive_squared_distance_median",
+    "mmd_estimator": "unbiased_U_statistic_not_clipped",
+    "scope": "frozen_predictions_internal_description_not_actual_quality_or_causal_validation"
+  },
+  "inputs": {
+    "代码/A题/验证/感官变化与联合结构评价.py": "54155cd8a4c320ba0f360d346446cd3355dd54d8c1cb52cf21e68720e4b97112",
+    "代码/A题/配置/第三问补充评价.json": "1d354c41d39829bbf2c9fdb5aa69831a90c7be8f52bb7f573f082455add631f2",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv": "db34987d4a453c309cf975efa9ace2a5f263d6284f14177bb75eb35b2a21fd03",
+    "结果/A题/03_生成迁移/双耦合与固定面板_v1/候选与响应.npz": "26a8c26f6c7a11f5a8f3cdeaf527b8ced90f467768c99ec8bfb98c661924f7bc",
+    "结果/A题/03_生成迁移/双耦合与固定面板_v1/逐源对照.csv": "4da56423acdfce2d9e6167284198459ae2f4bcbb1cf7dc8e44cc29cfb61e04e2",
+    "文档/03_第三问/A题_新增建议核对与补充评价协议_20261028.md": "7b5f6d883a53e3a1da142465f8c07f890699828fdc894ce6c35c0d2790aa24cd",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱.npz": "1b24267c00e5f525e5af241877500ff0d990c6ede3436bebcbc89e58541e6e85",
+    "结果/A题/03_生成迁移/有界对照_v2/候选谱索引.csv": "0f011353ccfc6d8771706ec7efcfa44905ddde43e8530512eb149ae68912a5d0",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/候选谱.npz": "604347b0b67cedd57a3627b73d2254bacfb11fd249a6555d2edf91bbb61b2e7a",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/候选谱索引.csv": "e7d27528d855ec5cc5a2520d5454923e05f4e6041e72e9572945c89cf3858854",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱.npz": "99bf7f5171a02d52e124ea2ff27b4db300281ac45923dc2154afb7cacd63e0c7",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱索引.csv": "05cd50cd587cf864d88d2445b8fd9a0209e6335afa8bdcf66c3a18ebaed4a811",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b"
+  },
+  "git_baseline": "4641d6bb3f759f50d135ed9d0fcca810c633c4dc",
+  "prediction_models_retrained": false,
+  "candidates_changed": false,
+  "physical_evidence_added": false,
+  "score_decline_is_not_automatically_quality_decline": true,
+  "mmd_negative_estimates_not_clipped": true,
+  "artifacts": {
+    "30个芳香风味描述变化.csv": "5589f7cb331188e552cf00925718cf61b5243354d976ff49dcac6a40a7675c8d",
+    "全部感官逐项变化.csv": "0a883bebb5581f783ff2432c58190e28a45a80ce5e096de27917a9f2e2072b29",
+    "共同坐标与训练带宽.csv": "d44be1ef4e0a4a78e711f0a7f45d8e1f9807c96d2ac05eae2feb0a176b05e667",
+    "其余44强度指标汇总.csv": "2e97e9c6812faf70aad4d2ba64795dbbe1a4b284fda8de46cb7b71dd3033a0f4",
+    "整体评价变化.csv": "24bddfbab8ab8fc1173def9c662a557574487af6d60814fdf5a800799966d511",
+    "联合结构汇总.csv": "13b557fd365b7f1e05a75feea629f7b6d60613cb24c0eddfb2ab416962b3b3d7",
+    "联合结构逐折.csv": "bd64e99989de001c8e1f629681e3d39983a896a26d0b7a8b68389dc93535f0c6",
+    "聚合坐标实际变化.csv": "7c5046fcffdb6cdd103e8d1a8a8a702886dbb7a2e75452b07769a866765f64f8"
+  }
+}
