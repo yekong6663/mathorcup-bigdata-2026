@@ -1,0 +1,41 @@
+{
+  "rows": 150,
+  "targets": 50,
+  "ranking_changed": false,
+  "evidence_recomputed": false,
+  "counts": {
+    "探索性/低稳定": 78,
+    "有限": 49,
+    "较充分": 23
+  },
+  "source": "结果/A题/02_化合物风味分析/双建议诊断_v1/同规格Ridge证据卡_不改排名.csv",
+  "source_sha256": "a2083e3562c93eaa62d658e6732a997024f8b07ef522857f368223b8510918e3",
+  "column_sources": {
+    "target": "target",
+    "rank": "rank",
+    "feature": "feature",
+    "graph_label": "graph_label",
+    "reference_direction": "reference_direction",
+    "reference_coefficient": "reference_coefficient",
+    "frequency_1000": "frequency_1000",
+    "sign_consistency_1000": "sign_consistency_1000",
+    "fixed_ridge_mae": "fixed_ridge_mae",
+    "fixed_ridge_median_mae": "fixed_ridge_median_mae",
+    "fixed_ridge_relative_mae_reduction": "fixed_ridge_relative_mae_reduction",
+    "fixed_ridge_r2": "fixed_ridge_r2",
+    "fixed_ridge_permutation_mae_increase": "fixed_ridge_permutation_mae_increase",
+    "fixed_ridge_positive_fold_fraction": "fixed_ridge_positive_fold_fraction",
+    "fixed_ridge_evidence": "fixed_ridge_evidence",
+    "chemical_support": "chemical_support",
+    "reported_flavor": "reported_flavor",
+    "evidence_location": "evidence_location",
+    "source_url": "source_url"
+  },
+  "deprecated_columns_not_exported": [
+    "statistical_evidence",
+    "evidence_1000",
+    "q1_relative_mae_reduction",
+    "oof_permutation_mae_increase"
+  ],
+  "artifact_sha256": "417554dac26ba44ec4ad5a1f11eaef564000089fcf91cdda2c9c35d9b6c41556"
+}

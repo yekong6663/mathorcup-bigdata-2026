@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "predictions_directly_reloaded": true,
+  "models_refitted": false,
+  "difference_records_recomputed": 6120,
+  "max_delta_error": 0.0,
+  "target_summaries_recomputed": 60,
+  "joint_summaries_recomputed": 12,
+  "source_run_units": 22,
+  "observed_pairs": 204,
+  "observed_joint_nonincrease_pairs": 16,
+  "units_with_any_compatible_reference": 8,
+  "nearest_observed_joint_nonincrease": 4,
+  "unique_nearest_Tripel": 11,
+  "unique_nearest_source_target_pairs": 19,
+  "current_view_identity_and_values_unchanged": true,
+  "current_view_counts": {
+    "探索性/低稳定": 78,
+    "有限": 49,
+    "较充分": 23
+  },
+  "compatibility_is_posthoc_description_not_candidate_or_causal_validation": true,
+  "original_input_hashes_unchanged": true,
+  "execution_manifest_sha256": "ccc67261f93dded79ee26844410157a959798aa203ae90baac19858e8b01a44c",
+  "verification_code_sha256": "a4a1f9fd60bb2cecf359afd277d2f515bef9e26f0f910449c72583e9b30e5862",
+  "compatibility_sha256": "5300aa97d51d7d29e2231484fe72e3f6eada533282d00f1fc364dd6b111a6c71"
+}
