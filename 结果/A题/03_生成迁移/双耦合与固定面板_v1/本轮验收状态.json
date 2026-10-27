@@ -1,0 +1,13 @@
+{
+  "q1_q2_changed": false,
+  "generation_acid_empirical_coupling_verified": true,
+  "migration_sulfur_empirical_coupling_verified": true,
+  "dual_empirical_sulfur_nonincrease": 22,
+  "fixed_six_design_joint_nonincrease": 22,
+  "fixed_six_meaningful_and_substantial": 22,
+  "independent_cross_structure_generalization_verified": false,
+  "physical_unknowns_remaining": 44,
+  "physical_unknowns_resolved_with_new_data": 0,
+  "full_physical_nonworsening_verified": false,
+  "q3_fully_solved": false
+}

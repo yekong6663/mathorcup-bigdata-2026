@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "candidate_units": 88,
+  "response_values_recomputed": 26400,
+  "continuous_interval_leaves": 26570,
+  "tree_leaf_equalities_checked": 44,
+  "maximum_prediction_difference": 0.0,
+  "maximum_interval_upper_difference": 1.1102230246251565e-15,
+  "finite_panel_is_design_not_independent_validation": true,
+  "physical_evidence_added": false,
+  "input_hashes_unchanged": true,
+  "verifier_sha256": "b8e6010a7fb41659ead0fcffda9243eaf4991c7f976b771aeebd89532a9e49fe"
+}

@@ -1,0 +1,23 @@
+﻿beer,defect,field,repeated_evaluation_items,raw_source_value,calibrated_table_value,reference_metadata_unit,reference_metadata_threshold,required_evidence,source_evidence_file,source_excel_row,review_status,source_repeat_measurements_not_required_for_each_cv_fold,final_candidate_must_be_defined_before_candidate_measurement
+119,diacetyl,X2.3.butanedione,2,,0.0,mg/L,0.09,补源酒双乙酰实测；核对单位口径；最终候选定量与共同阈值适用证据,附件8.xlsx/Calibrated chemical dataset,106,pending_external_evidence,True,True
+119,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,106,pending_external_evidence,True,True
+124,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,10,pending_external_evidence,True,True
+124,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,10,pending_external_evidence,True,True
+139,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,43,pending_external_evidence,True,True
+139,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,43,pending_external_evidence,True,True
+185,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,38,pending_external_evidence,True,True
+185,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,38,pending_external_evidence,True,True
+209,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,53,pending_external_evidence,True,True
+209,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,53,pending_external_evidence,True,True
+218,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,24,pending_external_evidence,True,True
+218,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,24,pending_external_evidence,True,True
+230,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,26,pending_external_evidence,True,True
+28,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,173,pending_external_evidence,True,True
+28,diacetyl,X2.3.butanedione,2,,0.0,mg/L,0.09,补源酒双乙酰实测；核对单位口径；最终候选定量与共同阈值适用证据,附件8.xlsx/Calibrated chemical dataset,173,pending_external_evidence,True,True
+28,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,173,pending_external_evidence,True,True
+81,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,21,pending_external_evidence,True,True
+81,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,21,pending_external_evidence,True,True
+90,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,110,pending_external_evidence,True,True
+90,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,110,pending_external_evidence,True,True
+96,X4vg,X4VG,2,-2.013157381,0.0,mg/L,0.2,核实零编码规则、该基质LOD/LOQ及与阈值关系；最终候选定量与基质适用证据,附件8.xlsx/Calibrated chemical dataset,25,pending_external_evidence,True,True
+96,stale_hops,,2,,,,,建立陈旧酒花的化学指标/组合映射及感知阈值；源酒和最终候选检测/盲评,附件8.xlsx/Calibrated chemical dataset,25,pending_external_evidence,True,True

@@ -1,0 +1,17 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/双耦合与固定面板_v1",
+  "eta": 1.0,
+  "alpha_min": 10.0,
+  "alpha_max": 1000.0,
+  "initial_alpha_count": 9,
+  "max_cut_rounds": 24,
+  "certificate_tolerance": 1e-7,
+  "certificate_max_depth": 24,
+  "solver": {"ftol": 1e-12, "maxiter": 800, "tolerance": 1e-7},
+  "steps": [1.0, 0.75, 0.5, 0.25, 0.0],
+  "coupled_aggregates": ["acids_sum", "sulfur_sum"],
+  "variants": ["dual_empirical", "fixed_six_panel"],
+  "meaningful_target_reduction": 0.01,
+  "minimum_budget_fraction": 0.1,
+  "scope": "finite_preexisting_models_consistency_not_independent_generalization_or_physical_validation"
+}

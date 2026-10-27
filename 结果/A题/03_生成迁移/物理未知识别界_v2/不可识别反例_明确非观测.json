@@ -1,0 +1,46 @@
+[
+  {
+    "defect": "X4vg",
+    "is_synthetic_counterexample": true,
+    "not_observed_data": true,
+    "safe_world": {
+      "source_ratio": 0.5,
+      "candidate_ratio": 0.5,
+      "LOD_over_threshold": 2.0
+    },
+    "worsening_world": {
+      "source_ratio": 0.5,
+      "candidate_ratio": 1.5,
+      "LOD_over_threshold": 2.0
+    },
+    "explanation": "只假设两者未检出但无已核实共同LOD时，两种世界均可能；不声称LOD实际等于例值"
+  },
+  {
+    "defect": "diacetyl",
+    "is_synthetic_counterexample": true,
+    "not_observed_data": true,
+    "safe_world": {
+      "missing_source_ratio": 2.0,
+      "unmeasured_candidate_ratio": 1.5
+    },
+    "worsening_world": {
+      "missing_source_ratio": 0.5,
+      "unmeasured_candidate_ratio": 1.5
+    },
+    "explanation": "源观测缺失时校准表零和填补值不能排除这两类源浓度关系"
+  },
+  {
+    "defect": "stale_hops",
+    "is_synthetic_counterexample": true,
+    "not_observed_data": true,
+    "safe_world": {
+      "latent_source_exceedance": 0.0,
+      "latent_candidate_exceedance": 0.0
+    },
+    "worsening_world": {
+      "latent_source_exceedance": 0.0,
+      "latent_candidate_exceedance": 1.0
+    },
+    "explanation": "未给出候选物理指标与阈值映射，观测数据不限制候选该潜在超阈量；不是新定义一个已知单体"
+  }
+]

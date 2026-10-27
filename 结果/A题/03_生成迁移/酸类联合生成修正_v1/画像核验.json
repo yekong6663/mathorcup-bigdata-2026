@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "inputs": {
+    "代码/A题/验证/更新联合修正谱感官画像.py": "880e3575cc861d03c11a817f2ca0eb8a53cf71cab6ee5d4be18d9cb239946342",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/迁移谱与画像.npz": "5edbdcfce3bca045636f5ecd67f2558c24a7a14214f45a0145b87e0e35e14493",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱.npz": "99bf7f5171a02d52e124ea2ff27b4db300281ac45923dc2154afb7cacd63e0c7",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱索引.csv": "05cd50cd587cf864d88d2445b8fd9a0209e6335afa8bdcf66c3a18ebaed4a811",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f1.joblib": "628962f98b13910c81410af9a6b19117f7554d7f021483d24097241b0e694ecf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f2.joblib": "623e5063b617e6da6281cf0a74e487067409f480c2febd05270db8e1a762d7bf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f3.joblib": "1ea2cdc60d2e4db4ad60db899abeaf3fb7aab6ccf0a8784c224be64800275817",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f1.joblib": "9d855677f64e0538a9fe6d31d2d4c4cf82f85a8b447c763f6bacd526977cb5e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f2.joblib": "899fa3be74e9bd789a011d8dc1cd0f61b8967a9a6f3d5eb0eca1730c8c55c7db",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f3.joblib": "c5bd4f76a3167a42d27f46ebc6447029cdb3b832e88d14fce04201f401712194",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/full.joblib": "b7433540fa2bcc08a9d334aaaec44fa981b0c9d15c93d506f13200acc1437173"
+  },
+  "predicted_spectra": 2100,
+  "summary_rows": 1050,
+  "response_model_refitted": false,
+  "measured": false,
+  "artifacts": {
+    "修正后原量表感官画像.csv": "3ff704715aabb1a7e8faf069935c6e9575f15088aff937bb9b48945d5c7f9ad5",
+    "修正谱原量表预测.npz": "ca5bb0a68cd1bc0dd94528d048bc777bf42fe7aee867790f697dae1e8acf5ff3"
+  }
+}

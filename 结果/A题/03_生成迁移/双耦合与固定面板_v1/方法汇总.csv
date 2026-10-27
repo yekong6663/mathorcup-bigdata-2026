@@ -1,0 +1,5 @@
+﻿variant,units,nonzero,acid_nonincrease,sulfur_nonincrease,six_model_joint,continuous_pass,support_pass,distance_reduction,cost_mean,meaningful_target,substantial_step,meaningful_and_substantial,full_neighbor_reduction
+acid_only_eta1,22,22,22,2,0,22,22,0.6497819862078076,0.03627501980110954,22,22,22,0.06487181442026167
+dual_empirical,22,22,22,22,0,22,22,0.6472388524387143,0.03627501980112349,22,22,22,0.06500604085050612
+fixed_six_panel,22,22,22,22,22,22,22,0.5269265115519717,0.03627501980113951,22,22,22,0.05129372594178274
+frozen_baseline,22,22,2,2,0,22,22,0.6578475323803114,0.03627501980117646,22,22,22,0.06252356094301358
