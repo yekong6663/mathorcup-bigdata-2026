@@ -1,0 +1,63 @@
+{
+  "isValid": true,
+  "errors": [],
+  "warnings": [
+    {
+      "LineNumber": 0,
+      "LinePosition": 0,
+      "Element": "",
+      "Message": "Orphaned relationship: Id='rId3' is defined but never referenced",
+      "Severity": "Warning"
+    },
+    {
+      "LineNumber": 0,
+      "LinePosition": 0,
+      "Element": "",
+      "Message": "Orphaned relationship: Id='rId2' is defined but never referenced",
+      "Severity": "Warning"
+    },
+    {
+      "LineNumber": 0,
+      "LinePosition": 0,
+      "Element": "",
+      "Message": "Orphaned relationship: Id='rId29' is defined but never referenced",
+      "Severity": "Warning"
+    },
+    {
+      "LineNumber": 0,
+      "LinePosition": 0,
+      "Element": "",
+      "Message": "Orphaned relationship: Id='rId1' is defined but never referenced",
+      "Severity": "Warning"
+    },
+    {
+      "LineNumber": 0,
+      "LinePosition": 0,
+      "Element": "",
+      "Message": "Orphaned relationship: Id='rId6' is defined but never referenced",
+      "Severity": "Warning"
+    },
+    {
+      "LineNumber": 0,
+      "LinePosition": 0,
+      "Element": "",
+      "Message": "Orphaned relationship: Id='rId5' is defined but never referenced",
+      "Severity": "Warning"
+    },
+    {
+      "LineNumber": 0,
+      "LinePosition": 0,
+      "Element": "",
+      "Message": "Orphaned relationship: Id='rId4' is defined but never referenced",
+      "Severity": "Warning"
+    },
+    {
+      "LineNumber": 0,
+      "LinePosition": 0,
+      "Element": "",
+      "Message": "Orphaned relationship: Id='rId30' is defined but never referenced",
+      "Severity": "Warning"
+    }
+  ],
+  "gateCheck": null
+}

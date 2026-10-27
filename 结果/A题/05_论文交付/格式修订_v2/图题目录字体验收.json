@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "total_pages": 28,
+  "toc_pages": [
+    2
+  ],
+  "heading2_count": 34,
+  "heading2_visible_in_actual_pdf_toc": true,
+  "short_figure_titles": 11,
+  "original_descriptions_preserved_as_notes": true,
+  "unchanged_native_equation_count": 61,
+  "original_body_text_and_images_preserved": true,
+  "pdf_ascii_letter_digit_font_mismatches": [],
+  "pdf_font_character_counts": {
+    "SimSun": 21287,
+    "TimesNewRomanPSMT": 10811,
+    "CambriaMath": 538,
+    "TimesNewRomanPS-BoldMT": 6676,
+    "SimHei": 487,
+    "TimesNewRomanPS-ItalicMT": 632,
+    "ArialMT": 2
+  },
+  "special_math_scripts_and_structural_symbols_preserved": true,
+  "image_internal_fonts_not_changed": true,
+  "body_pages": 20,
+  "previous_nine_chapter_restructure_complete": false,
+  "all_source_code_appendix_complete": false,
+  "submission_ready": false,
+  "docx_sha256": "c5d9698ddee629769fa56533d36b6e272bec9ca230803e6530a401aa0b716ca2",
+  "pdf_sha256": "50f56b80ff26727d41d8f03aabec83e33ee64fe7c90e981ea8cc2b6abe38cfd7"
+}
