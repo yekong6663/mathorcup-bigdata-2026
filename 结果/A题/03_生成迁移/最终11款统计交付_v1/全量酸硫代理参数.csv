@@ -1,0 +1,3 @@
+﻿run,aggregate,n_train,proxy_count,intercept,slope,target_center,target_scale,members
+full,acids_sum,250,2,3.7565918113770705e-16,0.7771271286284295,0.28318596073199986,0.37319639008175387,"[""acetic_acid.g.L."", ""lactic_acid.mg.L.""]"
+full,sulfur_sum,250,7,-8.706867002070219e-16,0.6382919967207042,0.6730513402520002,0.22618427834627858,"[""CS2"", ""DES"", ""DMS"", ""H2S"", ""MeSH"", ""SO2.mg.L."", ""X3.methylthio.propanol""]"

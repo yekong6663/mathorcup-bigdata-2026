@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "full_training_beers": 250,
+  "source_beers": 11,
+  "candidate_variants": 3,
+  "response_values_recomputed": 9900,
+  "chemical_portrait_mappings_checked": 22,
+  "physical_ledgers": {
+    "fixed_six_panel": {
+      "items": 55,
+      "conditional": 33,
+      "unknown": 22
+    },
+    "dual_empirical": {
+      "items": 55,
+      "conditional": 33,
+      "unknown": 22
+    }
+  },
+  "continuous_interval_leaves": 7680,
+  "maximum_prediction_difference": 0.0,
+  "maximum_certificate_difference": 7.771561172376096e-16,
+  "display_not_heldout": true,
+  "physical_evidence_added": false,
+  "cross_validation_inputs_unchanged": true,
+  "verifier_sha256": "f7042b248ad41f0425d16b9e4be81dbd92814ac4adcdfe3e1afc9454681d5067"
+}

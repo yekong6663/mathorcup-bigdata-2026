@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "config": {
+    "output_dir": "结果/A题/03_生成迁移/最终11款统计交付_v1",
+    "cross_validation_dir": "结果/A题/03_生成迁移/双耦合与固定面板_v1",
+    "primary_variant": "fixed_six_panel",
+    "comparison_variant": "dual_empirical",
+    "scope": "full_training_display_not_heldout_not_physical_recipe",
+    "generated_spectra_dir": "结果/A题/03_生成迁移/酸类联合生成修正_v1",
+    "coupled_aggregates": [
+      "acids_sum",
+      "sulfur_sum"
+    ],
+    "defects": [
+      "dms",
+      "X4vg",
+      "diacetyl",
+      "t2n",
+      "stale_hops"
+    ]
+  },
+  "frozen_solver_config": {
+    "output_dir": "结果/A题/03_生成迁移/双耦合与固定面板_v1",
+    "eta": 1.0,
+    "alpha_min": 10.0,
+    "alpha_max": 1000.0,
+    "initial_alpha_count": 9,
+    "max_cut_rounds": 24,
+    "certificate_tolerance": 1e-07,
+    "certificate_max_depth": 24,
+    "solver": {
+      "ftol": 1e-12,
+      "maxiter": 800,
+      "tolerance": 1e-07
+    },
+    "steps": [
+      1.0,
+      0.75,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "coupled_aggregates": [
+      "acids_sum",
+      "sulfur_sum"
+    ],
+    "variants": [
+      "dual_empirical",
+      "fixed_six_panel"
+    ],
+    "meaningful_target_reduction": 0.01,
+    "minimum_budget_fraction": 0.1,
+    "scope": "finite_preexisting_models_consistency_not_independent_generalization_or_physical_validation"
+  },
+  "inputs": {
+    "代码/A题/生成迁移/最终11款统计交付.py": "6b3413cca117762b620e89e7a8b15921d72144cc03e04bbbd47ef3f72265b28d",
+    "代码/A题/配置/第三问最终11款统计交付.json": "c4bea2cfaed1693b53e87761ea879dc7662904fc1b99aee2bea4ff57213a5b75",
+    "代码/A题/配置/第三问原量表与迁移.json": "bf6d0882380372a8929f87a3bded63f9e2464d65b00237a7e7231a33fa97ee0c",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/full.joblib": "933f919abe2df94351498e754f2e02aaae2ccdce5adf092c2d901f487366dead",
+    "结果/A题/03_生成迁移/专项意见补充诊断_v1/聚合代理固定字段.csv": "28f31a09a389f45db0017157e853a88c3080b5c54c2619174320c517ef75c66c",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/Ridge谱分解.joblib": "94ca8076925203205ab519f15fa41480ebc5d651224cd7f7b1729baa9013fee1",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/逐源物理不变量修订账本.csv": "2137bf519a9e8f702429af0339202fdebeefd824d0475d17bf788749a38bb3bc",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/逐源对照.csv": "bd715ef5d75a3cb8e55235ce41fae9652928a9a9023356511d346ef1a5af289c",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/候选与预测.npz": "3105780a2c3f2869797a44d0a47a1faa298cdfeed45ea3870bd11fe7b37e3fc6",
+    "结果/A题/03_生成迁移/双耦合与固定面板_v1/运行记录.json": "2514451a68e1ab7561dccfb58bb69a8414617052f3423bfdfa2d4adddea1aa0e",
+    "结果/A题/03_生成迁移/双耦合与固定面板_v1/独立核验.json": "c3ce58cc253cb05c422cb7392be763d729da1e5d0fc0024180855ca057e82982",
+    "结果/A题/03_生成迁移/双耦合与固定面板_v1/方法汇总.csv": "9dcf7116d9b97e297a96e2aa85452c4006db850af3473c497a327e3719c185c6",
+    "结果/A题/03_生成迁移/双耦合与固定面板_v1/候选与响应.npz": "26a8c26f6c7a11f5a8f3cdeaf527b8ced90f467768c99ec8bfb98c661924f7bc",
+    "文档/03_第三问/A题_最终11款统计交付执行约定_20261028.md": "cc8d0de07e1515b494aad89ab78798e6c2c52c940d21c7fc86273c967e7e1d67",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/模型/full_PLS10_constraint.joblib": "94db0c62dfc5db0893d8150cfc7a3189f66c612f9b5c4e81f35cb22ecdf86a60",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/模型/full_Ridge1000_in_range.joblib": "afb28a4ee83fe693b83c7edd24ce5853740b0783e9a0c58702b84c90200fabc9",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/模型/full_PLS8_diagnostic.joblib": "28c48bdb606368b08b9e0ddcdad0fab2f7877a59cb350ae930285074f31a2a33",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/模型/full_ExtraTrees_diagnostic.joblib": "a4e22028830b639cc03f9e7d54ec382bf9fcea6a3f97c8ed65347e636a36c9e4",
+    "结果/A题/03_生成迁移/跨结构局部约束_v1/full_PLS6.joblib": "98dfa1ba6c28c8828bdf0e583212fd91ea7055e48b52e0da550aecded641c2f6",
+    "结果/A题/03_生成迁移/跨结构局部约束_v1/full_RandomForest.joblib": "d7e9caa723d8ce7964ccba5a47e5d91db621c8bad1a61741100d51b7b9d8c4f5",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱.npz": "99bf7f5171a02d52e124ea2ff27b4db300281ac45923dc2154afb7cacd63e0c7",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱索引.csv": "05cd50cd587cf864d88d2445b8fd9a0209e6335afa8bdcf66c3a18ebaed4a811",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/修正谱原量表预测.npz": "ca5bb0a68cd1bc0dd94528d048bc777bf42fe7aee867790f697dae1e8acf5ff3",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/修正后原量表感官画像.csv": "3ff704715aabb1a7e8faf069935c6e9575f15088aff937bb9b48945d5c7f9ad5",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/画像核验.json": "d6eb7d97f92b6aa8d9a9abc7454a69ac9d1cb62237ff748a1505d2b2e36d1109",
+    "代码/A题/生成迁移/第三问延续创新.py": "7573687ed66f6da2c05ededa84f02bc9f5ec058c58721fa31a999705b2b2a5f4",
+    "代码/A题/生成迁移/连续Ridge约束迁移.py": "ebc1654167b01f68c3531dd0cdc06182b41dbdde7798acf0bc2a223b151445ca",
+    "代码/A题/生成迁移/跨结构局部约束.py": "f8f0e1d627367742c9d3a04a31361cedff949bfef516f8c10f034f5fbb3eafb0",
+    "代码/A题/生成迁移/有界生成对照.py": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34"
+  },
+  "git_baseline": "6f79e00a4ac218d1f8f712d5202361e6c6e28b9f",
+  "preprocessing_training_beers": 250,
+  "response_model_sample_counts": [
+    250,
+    250,
+    250,
+    250,
+    250,
+    250
+  ],
+  "full_proxy_refitted": true,
+  "response_models_refitted": false,
+  "q1_q2_changed": false,
+  "physical_evidence_added": false,
+  "artifacts": {
+    "交付版本与分母.json": "f8515b831827661a47d87532284a541fb0d5281df1383d5e72af8bd884ae516f",
+    "候选与全模型画像.npz": "4a34ff519f4228f92e41c9bef26cf8f5cb2a1adda3ee8aacd61d939e6a3a8594",
+    "候选索引与数值验收.csv": "4ff426c0e6be61bbc6131d6695d8baf0d897f949b2f7a75462c21d5a7430289a",
+    "全模型逐项画像.csv": "afef36f46c3db30d1c6c491d301c1ca7313db4847d61a6c462a107ea29c3de34",
+    "全量展示汇总_非留出成绩.csv": "3c2bf209208880a9fc677eff314c2623fbf9626bb639cf559b8bccb39500eccc",
+    "全量酸硫代理参数.csv": "375a070c6574b7b245d3b5c0cd1f204b0179ddcdb31743aa58269fb3d255815e",
+    "双经验残差.csv": "c37e76c3310f91919811bbb410ea0647d01d1e25fd57e52e3e9eb9f2de7a052c",
+    "求解日志.csv": "f1014eeda94127c746c34fad6e52b01532e778ba59b7c0ede38cf77150cd91e7",
+    "连续区间证书.csv": "53ca25e6fee1d920fd5565fce1ddc43f434ffc09c3dbb9e49aa8f253b51bb476",
+    "保守主候选/11款50维预测画像.csv": "31a9de57b2c5e86623970bac2e87a8d2a950b82a72ba14f4a3146ef8170239a7",
+    "保守主候选/11款化合物谱.csv": "6aec4107ab65604d3348fef5bd1fb7b4b0f0487158ddfa362f73ce43697dda3b",
+    "保守主候选/55项缺陷条件账本.csv": "5cf80217d694b2bc3d942b7e47bde1c34369e9a9b69ac349a24cc108a279c00b",
+    "保守主候选/谱与画像一一对应索引.csv": "6278ea95ec0089cb42274cc864ed39ca6c6ddeec51a430f74a360fa3479b937b",
+    "收益对照/11款50维预测画像.csv": "ee26e05fe59723e033b1a22c7aab3c4242aa694e2abb12f336c41e1dec4a32e5",
+    "收益对照/11款化合物谱.csv": "0b9fd3ae7eaf85fb62fe149483b36a2a82278d00f3000a2f069ab8e2a76222df",
+    "收益对照/55项缺陷条件账本.csv": "5cf80217d694b2bc3d942b7e47bde1c34369e9a9b69ac349a24cc108a279c00b",
+    "收益对照/谱与画像一一对应索引.csv": "25ff239f9054e0d549e62883f57c78cf32adc5274688b69aa42cd6387f7f9673"
+  }
+}

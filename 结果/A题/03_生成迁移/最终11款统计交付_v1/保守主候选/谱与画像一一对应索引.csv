@@ -1,0 +1,12 @@
+﻿beer,row,variant,scope,csv_data_row_zero_based,chemical_file,portrait_file,portrait_model
+119,2,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,0,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+124,5,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,1,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+139,8,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,2,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+185,11,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,3,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+209,14,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,4,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+218,17,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,5,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+230,20,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,6,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+28,23,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,7,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+81,26,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,8,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+90,29,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,9,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10
+96,32,fixed_six_panel,full_training_display_not_heldout_not_physical_recipe,10,11款化合物谱.csv,11款50维预测画像.csv,full_PLS10

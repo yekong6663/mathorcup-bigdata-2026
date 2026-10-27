@@ -1,0 +1,4 @@
+﻿variant,n,nonzero,six_model_joint,continuous_pass,support_pass,acid_nonincrease,sulfur_nonincrease,distance_reduction,cost_mean,meaningful
+dual_empirical,11,11,0,11,11,11,11,0.700144101395672,0.05122086737614262,11
+fixed_six_panel,11,11,11,11,11,11,11,0.5359173008867887,0.05122086737613796,11
+historical_full_baseline,11,11,0,11,11,1,1,0.7097777280048164,0.05122086737615222,11

@@ -1,0 +1,17 @@
+{
+  "primary_variant": "fixed_six_panel",
+  "comparison_variant": "dual_empirical",
+  "full_training_beers": 250,
+  "display_source_beers": 11,
+  "physical_items_per_display_variant": 55,
+  "cross_validation_source_units": 22,
+  "unique_cross_validation_beers": 11,
+  "cross_validation_physical_items": 110,
+  "cross_validation_conditional": 66,
+  "cross_validation_unknown": 44,
+  "cross_validation_metrics_recomputed": false,
+  "full_display_is_independent_validation": false,
+  "generated_spectra_already_profiled": 2100,
+  "generated_portrait_summary_rows": 1050,
+  "generated_profile_evidence_sha256": "d6eb7d97f92b6aa8d9a9abc7454a69ac9d1cb62237ff748a1505d2b2e36d1109"
+}
