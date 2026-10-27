@@ -49,7 +49,7 @@
   "q3_migration_source_beers": 11,
   "q3_current_entry": "代码/A题/生成迁移/连续Ridge数值续算.py",
   "historical_progress_plot_entry": "代码/A题/可视化/绘制当前进度.py",
-  "current_progress_report": "文档/00_综合规划与审查/A题_连续参数修正收尾与待解决事项_20261027.md",
+  "current_progress_report": "文档/00_综合规划与审查/A题_八项问题逐项行动与验收_20261027.md",
   "q3_supplementary_review": "文档/03_第三问/A题_第三问补充推导与分项复审.md",
   "q3_supplementary_verification": "结果/A题/03_生成迁移/补充分项复审_v1/补充核验.json",
   "current_paper": "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md",
@@ -238,5 +238,20 @@
     "pending_real_measurement": true,
     "implementable_recipe": false,
     "new_research_search_frozen": true
+  },
+  "eight_issue_revision": {
+    "report": "文档/00_综合规划与审查/A题_八项问题逐项行动与验收_20261027.md",
+    "q1_experiment": "结果/A题/01_感官评分/稀有等级校准_v1",
+    "q3_experiment": "结果/A题/03_生成迁移/跨结构局部约束_v1",
+    "q1_adopted": false,
+    "q3_adopted": false,
+    "q3_new_diagnostics_joint_pass": 0,
+    "main_results_replaced": false,
+    "physical_unknown_closed": false
+  },
+  "fresh_environment_recovery": {
+    "verified": true,
+    "record": "结果/A题/00_审查修正/逐项收尾_v1/新环境恢复验收.json",
+    "scope": "selected_inference_and_refit_not_full_retraining"
   }
 }

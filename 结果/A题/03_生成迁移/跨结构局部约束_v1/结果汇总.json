@@ -1,0 +1,38 @@
+{
+  "heldout": 22,
+  "design_pass": 22,
+  "nonzero": 22,
+  "meaningful_gain": 22,
+  "distance_reduction": 0.5703507813344003,
+  "PLS6_pass": 1,
+  "RF_pass": 0,
+  "new_joint": 0,
+  "accepted_as_replacement": false,
+  "external_validation": false,
+  "inputs": {
+    "代码/A题/生成迁移/跨结构局部约束.py": "f8f0e1d627367742c9d3a04a31361cedff949bfef516f8c10f034f5fbb3eafb0",
+    "文档/03_第三问/A题_跨结构局部约束与八项修正协议.md": "356d96ffc36d0e0a7eed6bb6954bdbff2d36aa45d946268ea30e8796c880e8fb",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/运行记录.json": "35273e5721ae674a99e606041692e99b9a27bcfc8dd98e36db676fc4094faf01",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/候选与预测.npz": "3105780a2c3f2869797a44d0a47a1faa298cdfeed45ea3870bd11fe7b37e3fc6"
+  },
+  "artifacts": {
+    "full_PLS6.joblib": "98dfa1ba6c28c8828bdf0e583212fd91ea7055e48b52e0da550aecded641c2f6",
+    "full_RandomForest.joblib": "d7e9caa723d8ce7964ccba5a47e5d91db621c8bad1a61741100d51b7b9d8c4f5",
+    "r1f1_PLS6.joblib": "bb8a8e04264bdf46bf0b5e7efabb4f1919266e26048ec13f5b02c55c14d79c79",
+    "r1f1_RandomForest.joblib": "c9ee95b577cdb4acf9ea44bad31d9fe36932596a497e4253ef3346c5b675611e",
+    "r1f2_PLS6.joblib": "69f0b594451ddd14132e212833d310e46d35206695e40e71a566f29afce71058",
+    "r1f2_RandomForest.joblib": "80a649de4ee17eda5aa43072488c2e80d06438c7d495e17438f430c02bf8cabb",
+    "r1f3_PLS6.joblib": "ab60bf1c062d472b15ab871d6934a26d639a807a914920f99e32984d2251f976",
+    "r1f3_RandomForest.joblib": "74d426a72ea8a9cd24597d104346eb0ecf73e544754800369791e0295f00ed7d",
+    "r2f1_PLS6.joblib": "6d76e1ebdd3d7accf7b23c74dd32bebad438e66ae75813ecd1a8f1a26e07aeb5",
+    "r2f1_RandomForest.joblib": "3aeb895a6e4733052e5c7d58894e8d39b40dc7d3029e2800e28384c5e2a5ee76",
+    "r2f2_PLS6.joblib": "6222ef5ade480b17f27fb6efe8bfefe8026c4271da9a418296f64d0682ceb98c",
+    "r2f2_RandomForest.joblib": "8c4dcf20de6faba4be7872cf52d0401642715e69999ea7d6672158fa49ffef04",
+    "r2f3_PLS6.joblib": "bb2fd5fa276758e0f1e6a0544b6263e6b6ec3f6bed8e6ac535a26ecc3f6d35a3",
+    "r2f3_RandomForest.joblib": "8905dc5d2a5c05c0aa730a562e8815313701fccc310c3c372252d8da544d35d4",
+    "候选.npz": "0d32d715cf2601bcc637c9c819a8aba617616842426c889fa61d5204a74fcebc",
+    "求解记录.csv": "d1b65a1ccaa9f450a345b52b001716d06a6fe688d44bb7fd5e491bf0cb92b258",
+    "连续证书.csv": "8a665ac9d4b3558796e50646b0a44d2913d75bee70b478ea96a16e6540623e2a",
+    "逐源对照.csv": "e90b5d850335fff07b8a2aa732ecb5121863b6434f309d3d65df231e2f15087d"
+  }
+}

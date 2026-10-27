@@ -1,0 +1,38 @@
+{
+  "old": {
+    "accuracy": 0.5806222222222223,
+    "tail_exact": 0.2087912087912088,
+    "high_precision": 0.6239554317548747,
+    "high_recall": 0.3076923076923077
+  },
+  "new": {
+    "accuracy": 0.5800888888888889,
+    "tail_exact": 0.19917582417582416,
+    "high_precision": 0.613941018766756,
+    "high_recall": 0.31456043956043955
+  },
+  "checks": {
+    "grade5_gain": true,
+    "grade6_nonworse": true,
+    "tail_gain": false,
+    "accuracy": true,
+    "high_precision": true
+  },
+  "accepted": false,
+  "continuous_prediction_changed": false,
+  "external_validation": false,
+  "inputs": {
+    "代码/A题/评分预测/稀有等级专项校准.py": "39f40d5c633b252158fa49303d497a0185069fbe6ff46333bd9aeac84e023bd6",
+    "文档/01_第一问/A题_稀有等级专项校准协议.md": "b124e20208d38bd15fac7e81382aad0622ec601543e32664f1e56c85446bdfe1",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/折外预测.npz": "e61f441d00f4e0f3bb507b427bb7a9472a0211d1250c9addc0d5155b72fb6873",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/内层选择与训练规则.json": "ce601a7187b2c750a3f2ec1ca5718ccd68768247c3fa84b9aa2474377e1a52bc"
+  },
+  "artifacts": {
+    "内层候选.csv": "28f8e5efba9c74dacbb734354ff23bf5da4cb06364943be9f8f28962effe3052",
+    "外层索引.csv": "05cb4f64140d1c501772e01fa9a13071b8fba6e615cc1e253c570b5b172a9d5d",
+    "等级决策.npz": "09c278d72ee0c0587e70385afabe3c99133c2b21f4ed217a74518e611734e78d",
+    "训练选择.json": "37b140c7740c4a7552441a295e6b718e3638a300bf9c762927273ca5c16dda06",
+    "逐目标逐等级.csv": "8623add30c6c691b45e98dba8ce6e34c37a793f13fcdf6c56f50ca6e665f3604",
+    "逐等级汇总.csv": "6d73bc6a522d821119ea84a857b07d80af4f4d819ae27bf504970b157b0f93cc"
+  }
+}
