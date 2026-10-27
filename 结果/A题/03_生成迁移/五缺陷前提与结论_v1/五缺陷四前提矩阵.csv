@@ -1,0 +1,6 @@
+﻿defect,source_mapping,concentration_scale,unit,common_threshold
+dms,"{""local_source_mapping_verified"": 22}","{""local_log10_matches"": 22}","{""attachment_metadata_ug/L_conditional"": 22}","{""numeric_reference_available_common_matrix_assumed"": 22}"
+X4vg,"{""source_zero_semantics_not_verified"": 18, ""local_source_mapping_verified"": 4}","{""log10_positive_domain_supported_zero_domain_unknown"": 18, ""local_log10_matches"": 4}","{""attachment_metadata_mg/L_conditional"": 22}","{""numeric_reference_available_common_matrix_assumed"": 22}"
+diacetyl,"{""local_source_mapping_verified"": 18, ""source_observation_missing_calibration_zero_not_measurement"": 4}","{""local_identity_matches"": 18, ""field_identity_rule_available_source_value_missing"": 4}","{""attachment_metadata_mg/L_conditional"": 22}","{""numeric_reference_available_common_matrix_assumed"": 22}"
+t2n,"{""local_source_mapping_verified"": 22}","{""local_identity_matches"": 22}","{""attachment_metadata_mg/L_conditional"": 22}","{""any_common_fixed_positive_threshold_invariant_no_numeric_OAV"": 22}"
+stale_hops,"{""no_unique_chemical_mapping"": 22}","{""not_defined"": 22}","{""not_defined"": 22}","{""no_defined_chemical_threshold"": 22}"

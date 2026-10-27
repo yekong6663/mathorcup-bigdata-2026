@@ -1,0 +1,4 @@
+﻿primary_blocker,evaluation_items,unique_beers,unique_beer_defect_pairs
+no_unique_chemical_mapping,22,11,11
+source_measurement_missing,4,2,2
+zero_coding_or_LOD_unknown,18,9,9

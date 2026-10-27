@@ -1,0 +1,23 @@
+{
+  "primary_denominator": "unique_beer_compound_pairs_with_positive_matched_concentration",
+  "primary_numerator": "conditional_oav_using_reference_threshold_median_ge_1",
+  "valid_pairs": 5420,
+  "median_reference_above": 1844,
+  "median_reference_ratio": 0.34022140221402214,
+  "mean_reference_above": 1588,
+  "mean_reference_ratio": 0.29298892988929887,
+  "reference_metadata_positive_threshold_rows": 43,
+  "top3_relationships": 150,
+  "top3_unique_compounds": 68,
+  "top3_relationships_with_reference_threshold": 69,
+  "top3_unique_compounds_with_reference_threshold": 25,
+  "top3_relationships_with_conditional_pair_evidence": 67,
+  "top3_unique_compounds_with_conditional_pair_evidence": 24,
+  "possible_pairs_in_top3_unique_compounds": 17000,
+  "excluded_pairs": 11580,
+  "positive_matching_subset_not_full_population": true,
+  "reference_units_assumed_not_independently_calibrated": true,
+  "actual_matrix_applicability_verified": false,
+  "causal_or_target_description_gaps_closed": false,
+  "no_candidates_or_models_changed": true
+}

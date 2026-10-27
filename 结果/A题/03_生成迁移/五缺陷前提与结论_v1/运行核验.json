@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "git_baseline": "cdf237e1fce85b3e5ceb26b6dfce4e9e0bff4a05",
+  "models_refitted": false,
+  "candidates_reselected": false,
+  "input_sha256": {
+    "代码/A题/验证/五缺陷前提与条件OAV.py": "320be22574c547c0ab82c9a41c6713b45cc8a7c079abe62e195313499298322f",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题/A题/附件/8.xlsx": "f2316766792111d98281bd35c8403682be8c8069d166a7a7d5887ffbb227700a",
+    "结果/A题/00_数据审计/变换候选诊断.csv": "80b9215720e65eb5eaf542a961ff7eef0b92426609a863f11c087691e01d6615",
+    "结果/A题/02_化合物风味分析/当前同规格证据视图_v1/当前固定Ridge证据_唯一口径.csv": "417554dac26ba44ec4ad5a1f11eaef564000089fcf91cdda2c9c35d9b6c41556",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/逐源物理不变量修订账本.csv": "2137bf519a9e8f702429af0339202fdebeefd824d0475d17bf788749a38bb3bc",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/逐源对照.csv": "bd715ef5d75a3cb8e55235ce41fae9652928a9a9023356511d346ef1a5af289c",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/候选与预测.npz": "3105780a2c3f2869797a44d0a47a1faa298cdfeed45ea3870bd11fe7b37e3fc6",
+    "文档/00_综合规划与审查/A题_M1M2M3前提与OAV执行协议_20261027.md": "7c65bbe9f6e60a83c98fe87317abdbc9db3ef73887941ae1f0f4d2af9e261257"
+  },
+  "physical_output_sha256": {
+    "110项前提状态.csv": "849567097a7520db234ddaabe923a68f1bf70190c53c3e2530adbd094a84499e",
+    "44项未知及缺失前提.csv": "dbf1560c5c23b50cd846a1b0c394a68942ff2474804fa5764b5cae55a04e9260",
+    "五缺陷四前提矩阵.csv": "161878f8d4af9bdc98bfec81a3ce67bec46a13711cfd58a7085ad162f4916ead",
+    "未知互斥原因汇总.csv": "192df91322f0bc22b63196f1f3e94ebb37ce503e2bbb4e9ff1fcabac0ed601dd",
+    "结论范围.json": "4a74c9eead70958d3317992f3320e3f65ba8bcd5491ad2149cf6f286b8132f3b",
+    "统一结论.txt": "d7ed72a4248476dca6c06fea6af562005144b3728ca50734ee1cf434718da834",
+    "缺失前提重叠计数.csv": "09aa6aab4312a116aa70a2de25352e2eeb54a62114509aae45abcc5600b129f5"
+  },
+  "oav_output_sha256": {
+    "150条关系覆盖.csv": "9c531bf12cf5dbe2b9c14aafaccf641510fdda74850c9627b531dc2a0186b740",
+    "68个候选化合物资格与排除原因.csv": "5d401b794677fe56e2412e01c1badf061cc2f0d7c8107d7d3f3732901fad9363",
+    "主指标与覆盖分母.json": "59286c26ac866403d6ba6d71ce9924f2c6bf417e5d1d110c0c941ddc365ef04d",
+    "去重酒款化合物条件OAV.csv": "1988db293fcb73dd8f39711ba530dd51d3eab78bfa065536ae5bb97be25ad49d",
+    "逐化合物计数与比例.csv": "50c9155fbb9efd935d437069643ad254fad9033c7e1984e8f8a530819fb5c3c5"
+  }
+}

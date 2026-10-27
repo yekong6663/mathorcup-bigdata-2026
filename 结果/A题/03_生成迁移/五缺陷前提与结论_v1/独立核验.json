@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "physical_items_rebuilt": 110,
+  "conditional_items": 66,
+  "unknown_items": 44,
+  "unknown_unique_beer_defect_pairs": 22,
+  "oav_pairs_independently_rebuilt": 5420,
+  "median_reference_above": 1844,
+  "mean_reference_above": 1588,
+  "previous_candidates_models_and_inputs_unchanged": true,
+  "units_metadata_conditional_not_independent_measurement": true,
+  "source_manifest_sha256": "01ee5b2507c93528e1b4dd21b0714632c857567d71beb691826fe47f35b05f47",
+  "verification_code_sha256": "0966ed3b697d3b62e0b4c5ef0394b32abcbe0ad9e9d1aa040c27ea6f2a684017"
+}

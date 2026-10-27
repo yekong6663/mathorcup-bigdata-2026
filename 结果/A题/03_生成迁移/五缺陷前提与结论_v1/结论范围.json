@@ -1,0 +1,18 @@
+{
+  "statement": "在源值局部映射、坐标对应真实浓度且候选保持该浓度，以及源样与候选共用固定正阈值等前提成立时，110个源酒—划分—缺陷项中66项具有条件性非恶化依据，44项仍未知。五项联合非恶化单位数的条件逻辑范围为0至22，下界为0，不能声称22个单位均满足五项物理缺陷联合非恶化；指定预测模型族内22/22可行仅是模型内响应约束结果，不是候选实测或可实施配方证明。",
+  "evaluation_units": 22,
+  "unique_source_beers": 11,
+  "defect_items": 110,
+  "conditionally_nonworsening": 66,
+  "unknown_items": 44,
+  "five_defect_joint_nonworsening_min": 0,
+  "five_defect_joint_nonworsening_max": 22,
+  "conditional_worsening_fraction_min": 0,
+  "conditional_worsening_fraction_max": 0.4,
+  "bounds_require_all_66_mapping_and_common_threshold_assumptions": true,
+  "model_family_feasibility_is_not_physical_validation": true,
+  "complete_physical_verification": false,
+  "implementable_recipe_claim_allowed": false,
+  "missing_prerequisites_counts_overlap": true,
+  "all_candidate_measurement_and_matrix_applicability_still_unverified": true
+}
