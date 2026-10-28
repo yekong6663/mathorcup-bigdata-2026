@@ -1,0 +1,19 @@
+{
+  "status": "modeling_baseline_frozen_per_user",
+  "paper_finalized": false,
+  "date": "2026-10-28",
+  "scope": "Q1_Q2_no_more_tuning; preserve_missing_labels_high_grade_weakness_and_unstable_Top3",
+  "artifacts": {
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/改进候选模型.joblib": "6fa5527651d5541317a550a87cabab0281b4d8f9f46004bab5fa8deb54e0f970",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/全量训练选择.json": "c9e9ee8b392087fb7174367e41b3e786ede7ef46670f5cecf2263420756163ba",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/交付最终核验.json": "23c038246c5ffc183865416f960153b1b753b11215e3d2000b74c4b062f08339",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/折外预测.npz": "e61f441d00f4e0f3bb507b427bb7a9472a0211d1250c9addc0d5155b72fb6873",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/逐等级指标.csv": "4c73e9ed66f9c6dde2336bdb554702042de6838e6d7b60d5fb9982a3e342f0e6",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/场景汇总.csv": "1b49206b938088980f344a6223ecb46deb0a95547af536a10ed1523a7373db1b",
+    "结果/A题/02_化合物风味分析/关联_v1/化合物共表达图.graphml": "a1ff4f90d5a2f807c4050603beaa32f751da5b1a00fc1b2abba81cb00ce1d2ef",
+    "结果/A题/02_化合物风味分析/当前同规格证据视图_v1/当前固定Ridge证据_唯一口径.csv": "417554dac26ba44ec4ad5a1f11eaef564000089fcf91cdda2c9c35d9b6c41556",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/逐维Top3千次复审.csv": "74e2bc7e9bec3287779ab7ce41e2c6705a1ebbd241c902c41209cfc9d780d356",
+    "结果/A题/02_化合物风味分析/稳定性深化_v1/全变量千次频率.csv": "98edbec0d72a0b43057165c4bc041e4a416274fb8aaef44c07c7aadaeb788ab3",
+    "结果/A题/02_化合物风味分析/图正则固定对照_v1/独立核验.json": "43679039ccef1a6a216d152a8aa1bd293234bde4ccedffae92d074c2651e7dd3"
+  }
+}

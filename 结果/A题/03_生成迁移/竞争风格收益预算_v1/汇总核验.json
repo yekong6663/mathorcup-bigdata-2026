@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "code_sha256": "b2427417e7b909794b05631ca738370240d171fbd336b22dfba9dd0558577f6f",
+  "embedded_title": false,
+  "records": [
+    {
+      "label": "旧主候选",
+      "loss_percentage_points": 0.0,
+      "latent_distance_reduction": 0.5269265115519718,
+      "tripel_score": 0.05414416299368616,
+      "diagnostic_margin": -0.6117321155030475,
+      "tripel_class": 2
+    },
+    {
+      "label": "竞争目标，零代价",
+      "loss_percentage_points": 0.0,
+      "latent_distance_reduction": 0.5269265165963414,
+      "tripel_score": 0.0608601920483871,
+      "diagnostic_margin": -0.5959295998622361,
+      "tripel_class": 2
+    },
+    {
+      "label": "竞争目标，1个百分点",
+      "loss_percentage_points": 1.0,
+      "latent_distance_reduction": 0.5169265233143573,
+      "tripel_score": 0.07088816463753465,
+      "diagnostic_margin": -0.5562263198064771,
+      "tripel_class": 2
+    },
+    {
+      "label": "竞争目标，3个百分点",
+      "loss_percentage_points": 3.0,
+      "latent_distance_reduction": 0.4969265354184998,
+      "tripel_score": 0.08416479642346981,
+      "diagnostic_margin": -0.5049099756599476,
+      "tripel_class": 2
+    }
+  ],
+  "artifacts": {
+    "目标取舍绘图数据.csv": "2b3488c8bb75872713bfaa73531787f61f02e065fa0bedbf90e69d184ad65ec7",
+    "11款重复评价一致性.csv": "8066f48fa37956c173e38798f939106dd57bd063ab901c746a2ad997c215c69e",
+    "采用方案其他感官变化.csv": "9e790d1373b1b7e012977ee62322413193af82cff028ab9cdc89b316a67f4d39",
+    "图像/风格迁移取舍.png": "9c34faf00f55729d19a5edeae4daeb525f38a5940bb936404bc32016b6dddcb9",
+    "图像/风格迁移取舍.svg": "189800ab5f5036beffc7cf4f92c451d3e3f363836da3809c13dadc924f629a1e"
+  }
+}

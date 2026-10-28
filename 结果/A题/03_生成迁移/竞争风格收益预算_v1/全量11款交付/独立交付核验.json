@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "full_training_beers": 250,
+  "heldout_beers": 0,
+  "candidates": 11,
+  "prediction_values": 3300,
+  "max_prediction_error": 0.0,
+  "certificate_intervals_checked": 3635,
+  "hard_pass": 11,
+  "full_distance_reduction_mean": 0.5259173115103201,
+  "full_old_distance_reduction_mean": 0.5359173008867886,
+  "full_geometric_gain_mean": 0.015549417834340636,
+  "full_mean_cost": 0.05122086737609348,
+  "full_conditional": 33,
+  "full_unknown": 22,
+  "cv_conditional": 66,
+  "cv_unknown": 44,
+  "physical_joint_guarantee_lower_bound": 0,
+  "input_hashes_unchanged": true,
+  "verifier_sha256": "0cc9640d73f540745559e08965cf3e7519bef1540401f515a89c002c397a569d",
+  "source_ledger_sha256": "2137bf519a9e8f702429af0339202fdebeefd824d0475d17bf788749a38bb3bc",
+  "cv_ledger_sha256": "5315e7dea4449037d947e69712f99d00a751ee6d4ca9d22ca6e0d377f1b0d817"
+}

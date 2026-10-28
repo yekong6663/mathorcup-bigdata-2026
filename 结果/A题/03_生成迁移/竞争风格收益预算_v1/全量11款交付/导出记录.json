@@ -1,0 +1,41 @@
+{
+  "status": "pending_independent_verification",
+  "epsilon": 0.01,
+  "source_beers": 11,
+  "training_beers": 250,
+  "heldout_beers": 0,
+  "input_sha256": {
+    "代码/A题/生成迁移/竞争风格全量交付.py": "01e70ffd12903f8ab802c8f1580d2358b5fc7d0c1ac0170413dcfb0831d3cbd8",
+    "代码/A题/配置/第三问竞争风格收益预算.json": "1647de9bf9e85a31390b7313c668beb92268bdb98afe4b2a5751f8ae36192805",
+    "代码/A题/配置/第三问竞争风格约束迁移.json": "d02c73ee18cbc1daea2bb31cb3e441003081f798335b77afa88afd1c04019d89",
+    "结果/A题/03_生成迁移/竞争风格收益预算_v1/独立核验与取舍.json": "05095d83c1078b351d655a6d9e82a791ccb17d2b05ff2f066a1afc31fdf84262",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "代码/A题/配置/第三问原量表与迁移.json": "bf6d0882380372a8929f87a3bded63f9e2464d65b00237a7e7231a33fa97ee0c",
+    "结果/A题/03_生成迁移/最终11款统计交付_v1/保守主候选/55项缺陷条件账本.csv": "5cf80217d694b2bc3d942b7e47bde1c34369e9a9b69ac349a24cc108a279c00b",
+    "结果/A题/03_生成迁移/最终11款统计交付_v1/候选与全模型画像.npz": "4a34ff519f4228f92e41c9bef26cf8f5cb2a1adda3ee8aacd61d939e6a3a8594",
+    "结果/A题/03_生成迁移/最终11款统计交付_v1/候选索引与数值验收.csv": "4ff426c0e6be61bbc6131d6695d8baf0d897f949b2f7a75462c21d5a7430289a",
+    "结果/A题/03_生成迁移/最终11款统计交付_v1/全量酸硫代理参数.csv": "375a070c6574b7b245d3b5c0cd1f204b0179ddcdb31743aa58269fb3d255815e",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/full.joblib": "933f919abe2df94351498e754f2e02aaae2ccdce5adf092c2d901f487366dead",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/Ridge谱分解.joblib": "94ca8076925203205ab519f15fa41480ebc5d651224cd7f7b1729baa9013fee1",
+    "代码/A题/生成迁移/竞争风格约束迁移.py": "510eb14003912ad77f5c7dac347fe77770a38f499acefaaf0c5f2d75c918bb22",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/模型/full_PLS10_constraint.joblib": "94db0c62dfc5db0893d8150cfc7a3189f66c612f9b5c4e81f35cb22ecdf86a60",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/模型/full_Ridge1000_in_range.joblib": "afb28a4ee83fe693b83c7edd24ce5853740b0783e9a0c58702b84c90200fabc9",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/模型/full_PLS8_diagnostic.joblib": "28c48bdb606368b08b9e0ddcdad0fab2f7877a59cb350ae930285074f31a2a33",
+    "结果/A题/03_生成迁移/连续Ridge约束_v2/模型/full_ExtraTrees_diagnostic.joblib": "a4e22028830b639cc03f9e7d54ec382bf9fcea6a3f97c8ed65347e636a36c9e4",
+    "结果/A题/03_生成迁移/跨结构局部约束_v1/full_PLS6.joblib": "98dfa1ba6c28c8828bdf0e583212fd91ea7055e48b52e0da550aecded641c2f6",
+    "结果/A题/03_生成迁移/跨结构局部约束_v1/full_RandomForest.joblib": "d7e9caa723d8ce7964ccba5a47e5d91db621c8bad1a61741100d51b7b9d8c4f5"
+  },
+  "git_baseline": "e335f9c21bd5ab47c091abac4c8fe749483d68e5",
+  "physical_evidence_added": false,
+  "artifacts": {
+    "11款50维预测画像.csv": "6163161c36156b2ffe76d1ac3849e7d266dd99fd0e4ed0930416c55bb8861eb5",
+    "11款化合物谱.csv": "6e8b5f925e7fe7d1c18e077b423540681a575947c7e2a73de92ac1dc11efe47b",
+    "55项缺陷条件账本.csv": "6e77aff0d7f3ae809106403a9878ef52556172dafd677944e672f6a0d3cabd6e",
+    "候选与全模型画像.npz": "cab3d2ffdac9feafc50bca221495adcc460cf7679caf8913b4ab54e0d1f0d78d",
+    "候选索引与数值验收.csv": "58903d03d15fa040dfc1a2d86949d5a934289ccee878d5a02d59838e4557d178",
+    "回溯记录.csv": "701f66e5d165ca1eccd73147af8716f2c3c08cd8a462c7725f2e8c7d078edf5d",
+    "求解日志.csv": "e3cc1f5e6e7822c6ca4888b198586bfbdfa398f51eec5f79c5fdf34c85b8bc36",
+    "谱与画像对应索引.csv": "f653b94e293075e6ee007a31aa452bed39148f799043b7b72a4c7fa9dd261122",
+    "连续证书.csv": "06238ddca52fa1568d6cd491c6864455185d6957439f36eded6a84a9f4394e0d"
+  }
+}
