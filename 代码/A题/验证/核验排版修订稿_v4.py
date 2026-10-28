@@ -53,6 +53,12 @@ def main():
                 b=borders.find('w:'+edge,NS);assert b is None or b.get(W+'val') in ['nil','none']
             for edge in ['top','bottom']:
                 assert borders.find('w:'+edge,NS).get(W+'val')=='single'
+            for cell in e.findall('.//w:tc',NS):
+                vertical=cell.find('w:tcPr/w:vAlign',NS)
+                assert vertical is not None and vertical.get(W+'val')=='center'
+                for p in cell.findall('w:p',NS):
+                    align=p.find('w:pPr/w:jc',NS)
+                    assert align is not None and align.get(W+'val')=='center'
             if chapter==expected[3]:symbols=e
             table_details.append(dict(chapter=chapter,columns=len(cols),width_twips=sum(int(c.get(W+'w')) for c in cols)))
     assert heads==expected,heads
@@ -109,6 +115,7 @@ def main():
         chapters=heads,tables=table_count,table_details=table_details,native_symbol_rows=17,
         captions_centered=len(captions),caption_font_pt=9.5,body_font_pt=10.5,
         prose_paragraphs_with_two_character_indent=indented,
+        table_text_horizontal_and_vertical_center=True,
         decorative_rules=0,forbidden_phrases=0,horizontal_table_rule_min_pt=min(horizontal),
         horizontal_table_rule_max_pt=max(horizontal),artifacts_sha256=hashes)
     (OUT/'实际PDF与结构核验.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')

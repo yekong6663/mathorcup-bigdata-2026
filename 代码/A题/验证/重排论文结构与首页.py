@@ -7,6 +7,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.style import WD_STYLE_TYPE
+from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
 from copy import deepcopy
 
 ROOT=Path(__file__).resolve().parents[3]
@@ -417,6 +418,7 @@ def main():
             if i==0:trpr.append(OxmlElement('w:tblHeader'))
             for j,cell in enumerate(row.cells):
                 cell.width=Pt(widths[j]/20)
+                cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
                 tc=cell._tc.get_or_add_tcPr()
                 for el in list(tc):
                     if el.tag in [qn('w:tcBorders'),qn('w:shd')]:tc.remove(el)
@@ -425,6 +427,7 @@ def main():
                     el=OxmlElement('w:bottom');el.set(qn('w:val'),'single');el.set(qn('w:sz'),'4');cb.append(el)
                 tc.append(cb)
                 for p in cell.paragraphs:
+                    p.alignment=WD_ALIGN_PARAGRAPH.CENTER
                     p.paragraph_format.line_spacing=Pt(13);p.paragraph_format.space_after=Pt(2);p.paragraph_format.first_line_indent=Pt(0)
                     p._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'0')
                     if len(table.rows)<=6:p.paragraph_format.keep_with_next=i<len(table.rows)-1

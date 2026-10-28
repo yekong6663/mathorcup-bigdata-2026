@@ -1,0 +1,9 @@
+{
+  "tables": 16,
+  "cells": 329,
+  "paragraphs": 329,
+  "text_unchanged": true,
+  "change": "table_text_horizontal_and_vertical_center",
+  "source_sha256": "15dbe5a6c7133cdbe8470903292a5487c484dcec66d2b00b27349809e613424b",
+  "target_sha256": "53755efe46209c718c158529fae2a3530041f6463fba12fc874078c16f5567ab"
+}
