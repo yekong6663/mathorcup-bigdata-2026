@@ -1,0 +1,33 @@
+{
+  "version": "targeted-corrections-v1",
+  "date": "2026-10-28",
+  "seed": 2026102803,
+  "q1": {
+    "output": "结果/A题/01_感官评分/品评不确定性_v1",
+    "change_predictor": false,
+    "cluster": "beer-taster; keep all repeat trials within taster",
+    "interval": "descriptive_cluster_SE_not_prediction_interval"
+  },
+  "q2": {
+    "output": "结果/A题/02_化合物风味分析/图正则固定对照_v1",
+    "alpha": 1000.0,
+    "gamma": 250.0,
+    "bootstrap_count": 200,
+    "graph": "fixed_supplied_spearman_abs_ge_0.6_signed_normalized_laplacian",
+    "accept_min_jaccard_gain": 0.02,
+    "accept_max_oob_mae_ratio": 1.05,
+    "fallback": "keep_original_top3; no_second_gamma_search"
+  },
+  "q3": {
+    "output": "结果/A题/03_生成迁移/多风格特异性_v1",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "folds": "reuse_frozen_six_outer_folds",
+    "target_support_quantile": 0.9,
+    "role": "unused_in_optimization_but_internal_exploratory_not_blind"
+  },
+  "stop_rule": "one_fixed_comparison_per_module; preserve negative_results; no_physical_completion_claim",
+  "promotion_rule": "Q2_only_if_both_predeclared_thresholds_pass; Q1_Q3_do_not_change_candidates",
+  "historical_data_reuse": true
+}
