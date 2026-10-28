@@ -1,0 +1,53 @@
+{
+  "status": "accepted_after_independent_verification",
+  "generation_method": "gated_segment",
+  "generation_directory": "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付",
+  "supersedes_for_generation_only": "结果/A题/03_生成迁移/酸类联合生成修正_v1",
+  "selected_from_fixed_protocol": true,
+  "experiment_checks": {
+    "status": "passed",
+    "checked_batches": 720,
+    "checked_points": 72000,
+    "feasible_points_preserved_across_variants": 50484,
+    "independent_qp_checks": 216,
+    "qp_max_objective_error": 3.552713678800501e-15,
+    "kkt_max_error": 8.881784197001252e-16,
+    "distribution_batches_checked": 72,
+    "selected_variant": "gated_segment",
+    "original_inputs_unchanged": true,
+    "physical_evidence_added": false
+  },
+  "delivery_checks": {
+    "status": "passed",
+    "promoted_generation_method": "gated_segment",
+    "spectra_checked": 2100,
+    "response_values_checked": 105000,
+    "portrait_groups_checked": 1050,
+    "already_feasible_preserved": 1462,
+    "spectrum_max_error": 0.0,
+    "prediction_max_error": 0.0,
+    "old_delivery_unchanged": true,
+    "migration_changed": false,
+    "physical_evidence_added": false,
+    "external_validation": false
+  },
+  "migration_directory_unchanged": "结果/A题/03_生成迁移/最终11款统计交付_v1",
+  "physical_unknown_cv_items": 44,
+  "physical_joint_guarantee_lower_bound": 0,
+  "report": "文档/03_第三问/A题_带外修正生成改进与交付结果_20261028.md",
+  "report_sha256": "e0b0860c52a9a69fc20bcb8939d27d969bac27b7cd4aea9e041b4c58468cdf4c",
+  "linked_files_checked": 9,
+  "figure_visually_inspected": true,
+  "current_artifacts": {
+    "交付独立核验.json": "f221e49cd807ed30037ce9063b398d51e20a07882ed6fb5158819ec4f5e836e2",
+    "交付逐风格修正收益.csv": "0ae26c953ecb4befaa3b6d675a0cee75a4c79a33646405ecbd4e0a0f257c3823",
+    "修正后原量表感官画像.csv": "703623c98b3b8c9f10d1a0267adfa62b407bac60bc177c5372f4469151e3af38",
+    "修正谱原量表预测.npz": "5e2c16c0b4a6446b1c621e9abffc2bf8740b213760f34b739847b971ad3ca632",
+    "候选谱.npz": "c4874a3a8dbcbe094f21f1090c0d2bf47778acd611fa2cb0caf12e0b4990841f",
+    "全量修正参数.joblib": "1d26ce5ccebbc0e0ae8685686ef49f4c69f3e3408cfd3b2d6c8d0513490d7f3b",
+    "冻结谱留出分布对照.csv": "9759a69d4a1eab386db96d9e52a00140020cbe891a6d8c5823b660fb06470129",
+    "导出记录.json": "94fa158e555209e63cf4aa1ba970405fdc50b5e1c47cc49043159ba04040820e",
+    "谱与画像对应索引.csv": "fe535e586269cb4d8b64598894a477c4416b70599f7d03a958582e556d02a36f",
+    "逐点修正账本.csv": "f34bc29a038e020fa2dfeae66de58e9b57447c42438ced08cd705005a94ea12e"
+  }
+}

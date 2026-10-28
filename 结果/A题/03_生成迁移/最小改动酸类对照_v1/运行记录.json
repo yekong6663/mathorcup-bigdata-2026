@@ -1,0 +1,76 @@
+{
+  "status": "completed",
+  "config": {
+    "version": "q3-minimal-acid-repair-v1",
+    "date": "2026-10-28",
+    "reference_dir": "结果/A题/03_生成迁移/多种子与局部多样性_v1",
+    "output_dir": "结果/A题/03_生成迁移/最小改动酸类对照_v1",
+    "variants": [
+      "gated_segment",
+      "minimum_band_box"
+    ],
+    "preserve_feasible_points_exactly": true,
+    "feasible_tolerance": 1e-10,
+    "projection_iterations": 80,
+    "acceptance": {
+      "all_band_and_style_box_feasible": true,
+      "all_nonacid_unchanged": true,
+      "all_feasible_inputs_unchanged": true,
+      "all_movement_not_above_old": true,
+      "max_primary_distribution_mean_ratio": 1.01,
+      "max_covariance_mean_ratio": 1.02,
+      "max_mmd_mean_increase": 0.0005,
+      "max_support_reject_mean_increase": 0.02,
+      "max_unique_fraction_mean_decrease": 0.01,
+      "max_block_copy_mean_increase": 0.01,
+      "max_crossblock_corr_error_mean_increase": 0.01,
+      "max_mean_absolute_log_variance_calibration_increase": 0.02,
+      "scope": "each_of_three_styles_all_checks; no_posthoc_style_switch"
+    },
+    "if_both_pass_priority": "minimum_band_box",
+    "if_no_pass": "retain_current_delivery_and_all_negative_results",
+    "promotion": "only_after_independent_verification; export_all_2100_and_recompute_same_model_50d_portraits",
+    "migration_changed": false,
+    "q1_q2_changed": false,
+    "physical_evidence_added": false,
+    "stop_rule": "one_fixed_comparison_no_tolerance_or_threshold_search"
+  },
+  "code_sha256": "b5c4ae9f9b600208ad57dcc25e3df628fe5b0f2f1714673977238743cac68c45",
+  "input_sha256": {
+    "代码/A题/配置/第三问最小改动酸类修正.json": "82cef705c07477ec2a70e54a9530fa578ac9ec8fb9a6f96a7278d4490bd5998f",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱.npz": "99bf7f5171a02d52e124ea2ff27b4db300281ac45923dc2154afb7cacd63e0c7",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/运行记录.json": "109b8eab33c362ee28a90e190cc16e168b915b4bc88d960197d2a0329c41b679",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/独立核验.json": "4500113fb6bd6f197d00b9177938378e25652d6d702ac651cbab4427a458b363",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/全部种子分布与多样性.csv": "597b5d80ec4784ffc84a748eb65f83e5125b8b37bf654e89b3880b8fa5b6dfa9",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/酸类块索引.csv": "a83331c64b894d7509318c72423883fbc16394e843950e0148c4c4e4cc1bf7b6",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/全部酸类块.npz": "118368cc5e0abcb77b83be95792ad1593a724e270c3a92789856b93b767ac193",
+    "代码/A题/生成迁移/最小改动酸类修正.py": "d66dbd029a49b98dd2026d6d6fd753e4bc01ceb2fe33d272ac8e6b63cfe6c3e4",
+    "代码/A题/验证/生成多种子与局部多样性.py": "12f8b98a832f933defddd1b005c7e963c133cc55637dae0ae7c924f5e5dad736",
+    "文档/03_第三问/A题_最小改动酸类修正执行协议_20261028.md": "d59930b0251388be64261619c327ba4895a9815e0756924097bae501bf5cbc4e",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/固定生成参数/r1f1.joblib": "e0837d2c6b720f0e211ae4eba9ae4b426ed0d68f5bc884ff9f8f3b9d0b9793fd",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/固定生成参数/r1f2.joblib": "8e79c75a6c62c0cc1eb84faf5f9cf0030c314343b0c8a759096372a721b311ad",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/固定生成参数/r1f3.joblib": "2bda72c14a6063bff82d99332c01d418ad95c87aa877e0eec8c025cc7676ff30",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/固定生成参数/r2f1.joblib": "bfbe799fc32f0e77bbe2b1b3db1034a86999ee387d877737f9aa5cc22150ca32",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/固定生成参数/r2f2.joblib": "d8ba67517d00f4554d5e94ba4475d87f82267ce4e2550beeacd337a6f90206c1",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/固定生成参数/r2f3.joblib": "721e70b0f55369b5934e4d70a7395c1b17ead76649295d415805038ef7382dce"
+  },
+  "git_baseline": "849832113dfb73249ac7a74a5bfedeef7350948c",
+  "metric_groups": 720,
+  "point_records": 72000,
+  "hard_checks_passed": true,
+  "accepted_variants": [
+    "gated_segment"
+  ],
+  "provisionally_selected": "gated_segment",
+  "promotion_completed": false,
+  "physical_evidence_added": false,
+  "artifacts": {
+    "全部种子对照.csv": "a4627015d1f25f80e419e95896ad2d24e338a6bb1ecc9cc17fa8bf361662fd48",
+    "全部酸类块.npz": "8bc96eff403a1a257bf5a5d5b34a9cdc0f7343230106279c9f9897829cd1238b",
+    "按风格取舍摘要.csv": "d928338ba0d0abfea20f755d90888eb1deeac7c7c05c778709aaf4538c4d5ef4",
+    "逐点最小性证据.csv": "ae1ec61e79ff64a813123bb7cf831a763291878582a6033bfa003b9dd4e447f0",
+    "酸类块索引.csv": "bdf203e35cb6c12d9e45df03260493d013739c60547558d9fbff2eb73c3d492d",
+    "预设逐项验收.csv": "ea38a5afd62bfea093152bc37a75dbffd82c65143ca1b35798d63af30e422a41"
+  }
+}

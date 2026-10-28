@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "promoted_generation_method": "gated_segment",
+  "spectra_checked": 2100,
+  "response_values_checked": 105000,
+  "portrait_groups_checked": 1050,
+  "already_feasible_preserved": 1462,
+  "spectrum_max_error": 0.0,
+  "prediction_max_error": 0.0,
+  "old_delivery_unchanged": true,
+  "migration_changed": false,
+  "physical_evidence_added": false,
+  "external_validation": false
+}

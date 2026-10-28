@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checked_batches": 720,
+  "checked_points": 72000,
+  "feasible_points_preserved_across_variants": 50484,
+  "independent_qp_checks": 216,
+  "qp_max_objective_error": 3.552713678800501e-15,
+  "kkt_max_error": 8.881784197001252e-16,
+  "distribution_batches_checked": 72,
+  "selected_variant": "gated_segment",
+  "original_inputs_unchanged": true,
+  "physical_evidence_added": false
+}

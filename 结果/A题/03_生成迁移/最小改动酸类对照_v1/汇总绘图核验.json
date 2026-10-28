@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "code_sha256": "a517a92c9adf0e50c65952b610bc5800b7ba728400e03d155c72f4f2d08f3b10",
+  "all_20_seeds_included": true,
+  "embedded_title": false,
+  "statistics": "120_fold_seed_batches_per_style_internal",
+  "artifacts": {
+    "改进收益绘图数据.csv": "8d20ef6e94c2387ed4e2b8ae2894f837925fc1db01a4a775352d31ab5832b2b6",
+    "图像/酸类修正对照.png": "894681bcfa4b81c78978267b5fddb2f9ad9bc9754998b83babe6b40b0ace6e6c",
+    "图像/酸类修正对照.svg": "8f6fb34cf2ba17d18d53e45b0e8abf0cd84e5d1cb9d912dd69482e12c06c2f3d"
+  }
+}
