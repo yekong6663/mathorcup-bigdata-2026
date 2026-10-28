@@ -16,5 +16,6 @@
   "final_artifacts_sha256": {
     "A2603529_排版修订稿.docx": "56096f75c9e30c060948ea7f18ac7b19dcfa67fac97fc06f3b74e9d32fe73c3a",
     "A2603529_排版修订稿.pdf": "0165b9ef139426b605f006755c27c81e21e5e148506dd6c0da0964a10cf621ad"
-  }
+  },
+  "preview_images_generated": false
 }
