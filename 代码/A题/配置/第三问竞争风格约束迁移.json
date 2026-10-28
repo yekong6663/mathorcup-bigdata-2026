@@ -1,0 +1,30 @@
+{
+  "version": "q3-competitive-centroid-v1",
+  "output_dir": "结果/A题/03_生成迁移/竞争风格迁移_v1",
+  "baseline_dir": "结果/A题/03_生成迁移/双耦合与固定面板_v1",
+  "baseline_variant": "fixed_six_panel",
+  "geometry": "training_standardized_full231_squared_distance_difference_divided_by231_all21_competitors",
+  "stages": ["maximize_minimum_competitive_margin", "minimize_latent_distance_plus_cost_with_margin_floor"],
+  "stage2_margin_tolerance": 1e-8,
+  "baseline_distance_slack": 1e-9,
+  "constraint_tolerance": 1e-7,
+  "certificate_tolerance": 1e-7,
+  "certificate_max_depth": 24,
+  "max_cut_rounds": 24,
+  "initial_alpha_count": 9,
+  "solver": {"ftol": 1e-12, "maxiter": 1000},
+  "backtracking": [1.0, 0.75, 0.5, 0.25, 0.0],
+  "acceptance": {
+    "hard_conditions_all22": true,
+    "minimum_training_margin_gain": 0.0001,
+    "minimum_geometrically_improved_units": 11,
+    "minimum_diagnostic_margin_improved_units": 15,
+    "diagnostic_score_mean_not_decrease": true,
+    "diagnostic_tripel_count_not_decrease": true
+  },
+  "diagnostic_role": "existing_multiclass_judge_not_used_in_solver; development_evaluation_not_fresh_external_validation",
+  "stop_rule": "one_fixed_objective_comparison_no_parameter_search; no_automatic_promotion_without_independent_check",
+  "q1_q2_changed": false,
+  "generation_changed": false,
+  "physical_evidence_added": false
+}
