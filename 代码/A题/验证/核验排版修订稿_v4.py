@@ -76,6 +76,14 @@ def main():
         assert not ''.join(cells[0].xpath('.//w:t/text()',namespaces=NS)).replace('\u200b','').strip()
         # OMML variables are italic unless explicitly marked plain.
         for sty in cells[0].findall('.//m:sty',NS):assert sty.get('{'+NS['m']+'}val')!='p'
+    explanation_math=[]
+    for row in symrows[1:]:
+        cell=row.findall('w:tc',NS)[1]
+        for formula in cell.findall('.//m:oMath',NS):
+            explanation_math.append(''.join(formula.xpath('.//m:t/text()',namespaces=NS)))
+            for sty in formula.findall('.//m:sty',NS):assert sty.get('{'+NS['m']+'}val')!='p'
+        assert not re.search(r'第[ijk]|风格s',text(cell))
+    assert explanation_math==['s','i','j','j'],explanation_math
     assert not root.findall('.//w:pBdr',NS) and not root.findall('.//w:pgBorders',NS)
     assert not any(h.findall('.//w:pBdr',NS) for h in headers)
     alltext=text(body)
@@ -155,6 +163,7 @@ def main():
     result=dict(status='passed',pages=len(d),body_pages=len(d)-2,abstract_and_keywords_only_page1=True,
         first_page_bottom_pt=last,first_page_usable_height_fill=(last-56.7)/(785.2-56.7),toc_page=2,
         chapters=heads,tables=table_count,table_details=table_details,native_symbol_rows=17,
+        native_symbol_explanation_variables=explanation_math,
         captions_centered=len(captions),caption_font_pt=9.5,body_font_pt=10.5,
         prose_paragraphs_with_two_character_indent=indented,
         table_text_horizontal_and_vertical_center=True,

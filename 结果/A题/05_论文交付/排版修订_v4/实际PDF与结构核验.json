@@ -122,6 +122,12 @@
     }
   ],
   "native_symbol_rows": 17,
+  "native_symbol_explanation_variables": [
+    "s",
+    "i",
+    "j",
+    "j"
+  ],
   "captions_centered": 33,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
@@ -161,7 +167,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "f01660c09fbd95734674b755eebb9faa7b95c86fb7b0a8550f7f983e6eaa350d",
-    "A2603529_排版修订稿.pdf": "eb108bbefce70e1fedb6326c6c89ec1e1324ea55f2112a89bd909d1238866283"
+    "A2603529_排版修订稿.docx": "2ac8f2a84e340225e0887b8870823031bb3ea16f56c1292762877738b7510ef2",
+    "A2603529_排版修订稿.pdf": "5a204fde3792125d5e04ddd107f2fef9564f354936fcc42bca62d4b5f04398ea"
   }
 }
