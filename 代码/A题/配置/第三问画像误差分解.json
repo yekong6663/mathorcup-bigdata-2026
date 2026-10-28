@@ -1,0 +1,16 @@
+{
+  "version": "q3-portrait-error-decomposition-v1",
+  "output_dir": "结果/A题/03_生成迁移/画像误差分解_v1",
+  "generation_dir": "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付",
+  "old_generation_dir": "结果/A题/03_生成迁移/酸类联合生成修正_v1",
+  "predictor_dir": "结果/A题/03_生成迁移/原量表与迁移_v1/预测器",
+  "splits": "结果/A题/03_生成迁移/首轮生成_v1/样本划分.csv",
+  "labels": "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv",
+  "styles": ["Tripel", "Kriek", "Lambic"],
+  "methods": ["gated_segment", "old_every_point_segment", "empirical_training_predictions"],
+  "clip": [0, 6],
+  "aggregation": "per_fold_and_per_repeat_heldout_beer_weighted_signed_means_before_absolute_value",
+  "missing_policy": "fail_on_missing_labels_or_empty_style; retain_chemical_missingness_for_frozen_predictor",
+  "decision": "diagnostic_only_no_candidate_selection_no_calibration_no_refit",
+  "physical_evidence_added": false
+}
