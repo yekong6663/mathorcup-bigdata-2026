@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "code_sha256": "9fc87b455f92e87aa51195dce9c7cf11709c4e6d7c926d2c7b05534793f311d1",
+  "source_portrait_sha256": "703623c98b3b8c9f10d1a0267adfa62b407bac60bc177c5372f4469151e3af38",
+  "joined_targets": 150,
+  "predicted_values_unchanged": true,
+  "all_fold_results_included": true,
+  "absolute_components_are_not_additive": true,
+  "embedded_title": false,
+  "artifacts": {
+    "150项当前画像及留出使用依据.csv": "6b2612a7120e9dc3fa5cf47364b4cbeac17281dcfb51a3766472df6a33a15878",
+    "逐风格六折描述汇总.csv": "4ceae8d7350fb95c43927f0ac095b70ff4cf7f1c5829148f7a3c7e242aa34830",
+    "图像/画像误差对照.png": "aa65c739cfd767e2735eb59707da5ac676b418cf9dacd6dc0d15dd1e51e12369",
+    "图像/画像误差对照.svg": "2977c37e89113098b52992b68b9b181851d2bd69576ec40be95d01daf316dccb"
+  }
+}

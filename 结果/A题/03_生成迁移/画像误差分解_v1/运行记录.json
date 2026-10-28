@@ -1,0 +1,77 @@
+{
+  "status": "completed_pending_independent_check",
+  "config": {
+    "version": "q3-portrait-error-decomposition-v1",
+    "output_dir": "结果/A题/03_生成迁移/画像误差分解_v1",
+    "generation_dir": "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付",
+    "old_generation_dir": "结果/A题/03_生成迁移/酸类联合生成修正_v1",
+    "predictor_dir": "结果/A题/03_生成迁移/原量表与迁移_v1/预测器",
+    "splits": "结果/A题/03_生成迁移/首轮生成_v1/样本划分.csv",
+    "labels": "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv",
+    "styles": [
+      "Tripel",
+      "Kriek",
+      "Lambic"
+    ],
+    "methods": [
+      "gated_segment",
+      "old_every_point_segment",
+      "empirical_training_predictions"
+    ],
+    "clip": [
+      0,
+      6
+    ],
+    "aggregation": "per_fold_and_per_repeat_heldout_beer_weighted_signed_means_before_absolute_value",
+    "missing_policy": "fail_on_missing_labels_or_empty_style; retain_chemical_missingness_for_frozen_predictor",
+    "decision": "diagnostic_only_no_candidate_selection_no_calibration_no_refit",
+    "physical_evidence_added": false
+  },
+  "input_sha256": {
+    "代码/A题/配置/第三问画像误差分解.json": "80bd0ba1c47e7568cfdb99a953c27f4d954f0fc9a3696a67ab42e4cb22195125",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/01_感官评分/原始评分来源_v4/真实0至6评分均值宽表.csv": "db34987d4a453c309cf975efa9ace2a5f263d6284f14177bb75eb35b2a21fd03",
+    "结果/A题/03_生成迁移/首轮生成_v1/样本划分.csv": "fabf97a02caf5934d43bef7b93919e7fe2ada8a25ce03cd3bc08677f782df256",
+    "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/交付独立核验.json": "f221e49cd807ed30037ce9063b398d51e20a07882ed6fb5158819ec4f5e836e2",
+    "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/谱与画像对应索引.csv": "fe535e586269cb4d8b64598894a477c4416b70599f7d03a958582e556d02a36f",
+    "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/候选谱.npz": "c4874a3a8dbcbe094f21f1090c0d2bf47778acd611fa2cb0caf12e0b4990841f",
+    "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/修正谱原量表预测.npz": "5e2c16c0b4a6446b1c621e9abffc2bf8740b213760f34b739847b971ad3ca632",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱.npz": "99bf7f5171a02d52e124ea2ff27b4db300281ac45923dc2154afb7cacd63e0c7",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱索引.csv": "05cd50cd587cf864d88d2445b8fd9a0209e6335afa8bdcf66c3a18ebaed4a811",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f1.joblib": "628962f98b13910c81410af9a6b19117f7554d7f021483d24097241b0e694ecf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f2.joblib": "623e5063b617e6da6281cf0a74e487067409f480c2febd05270db8e1a762d7bf",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r1f3.joblib": "1ea2cdc60d2e4db4ad60db899abeaf3fb7aab6ccf0a8784c224be64800275817",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f1.joblib": "9d855677f64e0538a9fe6d31d2d4c4cf82f85a8b447c763f6bacd526977cb5e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f2.joblib": "899fa3be74e9bd789a011d8dc1cd0f61b8967a9a6f3d5eb0eca1730c8c55c7db",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/预测器/r2f3.joblib": "c5bd4f76a3167a42d27f46ebc6447029cdb3b832e88d14fce04201f401712194",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b"
+  },
+  "code_sha256": "2b0f2c5dd783a6e7f30ec1d2b7723b3360b961bdf0984231b433b6ddd2f04b2b",
+  "git_baseline": "520556aa80562d0e905ad99b6d8c5524dead88eb",
+  "folds": 6,
+  "real_unique_beers": 250,
+  "repeats": 2,
+  "real_prediction_values": 25000,
+  "decomposition_rows": 2700,
+  "pooled_rows": 900,
+  "full_run_excluded": true,
+  "predictor_refitted": false,
+  "calibration_applied": false,
+  "candidate_changed": false,
+  "physical_evidence_added": false,
+  "artifacts": {
+    "分布预测.npz": "845ccf5d05991f75416709745881d5568d34a796ab35d628e4075bb14a3d3874",
+    "按轮去重加权分解.csv": "56abf942eacbdc43c86e292613c62cf151181691777636c59fce198e3489b39a",
+    "按轮画像误差.csv": "a5022442cb2af5b01a38514fb8b046e3bde380b8409824463a00449c04b1b251",
+    "样本与截断分母.csv": "8060a340add59dd19bca4a48022f55fc156a9ba4defae772d95a904fd940f397",
+    "真实留出预测.csv": "5889dab21f113c91d08a3a2cb78e483211bf78480d61e9ae3e50dcdfe3bd2998",
+    "逐折画像误差.csv": "038525a28a95a9ec5fb0a84bfe558840c6ce51bb637e7f5510319a52e595864d",
+    "逐折逐目标分解.csv": "bcfcdc1ed40f9e182f4da78d83e4b825b06fc8e7f20beae609f3b10e399ac641",
+    "预测数组索引.csv": "f2f277bdf933d39b14b4557a416ac3f13224cb0072c50b094b0ab7e675565dac"
+  }
+}

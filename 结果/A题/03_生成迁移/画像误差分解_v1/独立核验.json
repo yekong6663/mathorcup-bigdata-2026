@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "real_prediction_values": 25000,
+  "distribution_prediction_values": 189800,
+  "decomposition_rows": 2700,
+  "pooled_rows": 900,
+  "summary_rows": 288,
+  "max_numeric_error": 4.440892098500626e-15,
+  "unique_beers_by_style": {
+    "Tripel": 28,
+    "Lambic": 11,
+    "Kriek": 10
+  },
+  "input_hashes_unchanged": true,
+  "full_run_excluded": true,
+  "no_refit": true,
+  "no_physical_evidence": true,
+  "verifier_sha256": "e6dc4875e359ab227505505e10a4fd580c1fa31ff5dd0fc06bd0d2b467e52903"
+}
