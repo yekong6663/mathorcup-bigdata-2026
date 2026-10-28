@@ -187,6 +187,7 @@ def main():
         results_extension_sha256=hashlib.sha256((ROOT/'代码/A题/验证/补充三问结果图正文.py').read_bytes()).hexdigest(),
         method_rationale_revision_sha256=hashlib.sha256((ROOT/'代码/A题/验证/润色论文方法依据.py').read_bytes()).hexdigest(),
         data_dictionary_prose_sha256=hashlib.sha256((ROOT/'代码/A题/验证/数据字典改为文字.py').read_bytes()).hexdigest(),
+        table_width_allocator_sha256=hashlib.sha256((ROOT/'代码/A题/验证/按实际字宽分配表格列宽.py').read_bytes()).hexdigest(),
         final_artifacts_sha256=hashes)
     (OUT/'构建记录.json').write_text(json.dumps(build,ensure_ascii=False,indent=2),encoding='utf8')
     print(json.dumps({k:v for k,v in result.items() if k not in ['table_details','chapters','artifacts_sha256']},ensure_ascii=False))

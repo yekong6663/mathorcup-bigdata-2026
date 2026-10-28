@@ -1,0 +1,2688 @@
+{
+    "stage":  "before",
+    "pages":  27,
+    "tables":  [
+                   {
+                       "table":  1,
+                       "rows":  18,
+                       "columns":  2,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "符号",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "说明",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "𝑖​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "啤酒样本的编号",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "𝑗​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "化学字段的编号",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "𝑘​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "感官属性的编号",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "𝑋​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "啤酒化学测量矩阵",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  1,
+                                         "text":  "𝑌​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  2,
+                                         "text":  "按酒款汇总的原始感官评分矩阵",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  7,
+                                         "column":  1,
+                                         "text":  "𝑇​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  7,
+                                         "column":  2,
+                                         "text":  "在训练样本上拟合的预处理映射",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  8,
+                                         "column":  1,
+                                         "text":  "𝑢​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  8,
+                                         "column":  2,
+                                         "text":  "化合物谱的标准化坐标",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  9,
+                                         "column":  1,
+                                         "text":  "𝑢\r0\r​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  9,
+                                         "column":  2,
+                                         "text":  "源啤酒的标准化化合物谱",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  10,
+                                         "column":  1,
+                                         "text":  "𝛿​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  10,
+                                         "column":  2,
+                                         "text":  "候选谱相对源谱的改变量",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  11,
+                                         "column":  1,
+                                         "text":  "𝜇\r𝑠\r​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  11,
+                                         "column":  2,
+                                         "text":  "风格𝑠在标准化空间中的中心",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  12,
+                                         "column":  1,
+                                         "text":  "𝐷\r𝑇\r​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  12,
+                                         "column":  2,
+                                         "text":  "候选谱到Tripel中心的潜空间距离",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  13,
+                                         "column":  1,
+                                         "text":  "𝐵\r𝑖\r​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  13,
+                                         "column":  2,
+                                         "text":  "第𝑖款源啤酒的均方改动预算",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  14,
+                                         "column":  1,
+                                         "text":  "𝜀​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  14,
+                                         "column":  2,
+                                         "text":  "目标距离收益的允许损失比例",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  15,
+                                         "column":  1,
+                                         "text":  "𝜏\r𝑗\r​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  15,
+                                         "column":  2,
+                                         "text":  "第𝑗个化合物的感官阈值",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  16,
+                                         "column":  1,
+                                         "text":  "𝐸\r𝑗\r​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  16,
+                                         "column":  2,
+                                         "text":  "第𝑗个化合物的超阈程度",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  17,
+                                         "column":  1,
+                                         "text":  "𝑦\r​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  17,
+                                         "column":  2,
+                                         "text":  "模型预测的感官均分",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     },
+                                     {
+                                         "row":  18,
+                                         "column":  1,
+                                         "text":  "𝑔\r​",
+                                         "lines":  1,
+                                         "width_pt":  81.6
+                                     },
+                                     {
+                                         "row":  18,
+                                         "column":  2,
+                                         "text":  "由预测均分得到的整数等级",
+                                         "lines":  1,
+                                         "width_pt":  372
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  2,
+                       "rows":  5,
+                       "columns":  3,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "检验假设",
+                                         "lines":  1,
+                                         "width_pt":  107.2
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "命中字段",
+                                         "lines":  1,
+                                         "width_pt":  156.65
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "相对误差",
+                                         "lines":  1,
+                                         "width_pt":  189.75
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "校准值 ≈ \r10\r𝑥\r（底数 10）",
+                                         "lines":  2,
+                                         "width_pt":  107.2
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "37 / 70",
+                                         "lines":  1,
+                                         "width_pt":  156.65
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "中位 ≈ 5×10⁻¹⁰",
+                                         "lines":  1,
+                                         "width_pt":  189.75
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "校准值 ≈ \r𝑒\r𝑥\r（底数 e）",
+                                         "lines":  2,
+                                         "width_pt":  107.2
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "0 / 70",
+                                         "lines":  1,
+                                         "width_pt":  156.65
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "中位 3.2",
+                                         "lines":  1,
+                                         "width_pt":  189.75
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "校准值 ≈ 𝑥（已是线性）",
+                                         "lines":  2,
+                                         "width_pt":  107.2
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "32 列以恒等为主 + 1 列完全恒等",
+                                         "lines":  1,
+                                         "width_pt":  156.65
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "中位 \u003c 10⁻⁶（含 80 项正值配对例外）",
+                                         "lines":  1,
+                                         "width_pt":  189.75
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "无校准覆盖",
+                                         "lines":  1,
+                                         "width_pt":  107.2
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "161",
+                                         "lines":  1,
+                                         "width_pt":  156.65
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  3,
+                                         "text":  "—",
+                                         "lines":  1,
+                                         "width_pt":  189.75
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  3,
+                       "rows":  3,
+                       "columns":  5,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "对照",
+                                         "lines":  1,
+                                         "width_pt":  126.3
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "可比对数",
+                                         "lines":  2,
+                                         "width_pt":  34.45
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "Pearson 假设下最大绝对差",
+                                         "lines":  2,
+                                         "width_pt":  91.85
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "Spearman 假设下最大绝对差",
+                                         "lines":  2,
+                                         "width_pt":  97.6
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  5,
+                                         "text":  "判定",
+                                         "lines":  1,
+                                         "width_pt":  103.4
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "2.csv vs 1.csv 实算",
+                                         "lines":  1,
+                                         "width_pt":  126.3
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "26565",
+                                         "lines":  2,
+                                         "width_pt":  34.45
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "1.123",
+                                         "lines":  1,
+                                         "width_pt":  91.85
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "6.66×10⁻¹⁶",
+                                         "lines":  1,
+                                         "width_pt":  97.6
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  5,
+                                         "text":  "Spearman",
+                                         "lines":  1,
+                                         "width_pt":  103.4
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "5.csv vs 4.csv 已匹配子集实算",
+                                         "lines":  2,
+                                         "width_pt":  126.3
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "361",
+                                         "lines":  1,
+                                         "width_pt":  34.45
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "4.52×10⁻²",
+                                         "lines":  1,
+                                         "width_pt":  91.85
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "5.55×10⁻¹⁷",
+                                         "lines":  1,
+                                         "width_pt":  97.6
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  5,
+                                         "text":  "361个匹配列对支持Spearman",
+                                         "lines":  2,
+                                         "width_pt":  103.4
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  4,
+                       "rows":  4,
+                       "columns":  4,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "字段",
+                                         "lines":  1,
+                                         "width_pt":  52.3
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "均值（前→后）",
+                                         "lines":  1,
+                                         "width_pt":  165.7
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "方差（前→后）",
+                                         "lines":  1,
+                                         "width_pt":  165.7
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "缺失率（前→后）",
+                                         "lines":  2,
+                                         "width_pt":  69.9
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "乙酸戊酯",
+                                         "lines":  1,
+                                         "width_pt":  52.3
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "0.0077711→0.0069364",
+                                         "lines":  1,
+                                         "width_pt":  165.7
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.00010935→7.85e-05",
+                                         "lines":  1,
+                                         "width_pt":  165.7
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "10.8%→0%",
+                                         "lines":  1,
+                                         "width_pt":  69.9
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "酒花香聚合列",
+                                         "lines":  2,
+                                         "width_pt":  52.3
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "2.075→2.0709",
+                                         "lines":  1,
+                                         "width_pt":  165.7
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.4179→0.38858",
+                                         "lines":  1,
+                                         "width_pt":  165.7
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "5.2%→0%",
+                                         "lines":  1,
+                                         "width_pt":  69.9
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "重尾诊断字段",
+                                         "lines":  2,
+                                         "width_pt":  52.3
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "51.286→0.8165",
+                                         "lines":  1,
+                                         "width_pt":  165.7
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "6.3209e+05→17.009",
+                                         "lines":  1,
+                                         "width_pt":  165.7
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "0.0%→0%",
+                                         "lines":  1,
+                                         "width_pt":  69.9
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  5,
+                       "rows":  5,
+                       "columns":  7,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "范围",
+                                         "lines":  1,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "方法",
+                                         "lines":  1,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "MAE/分",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "宏RMSE/分",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  5,
+                                         "text":  "宏R²",
+                                         "lines":  1,
+                                         "width_pt":  80
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  6,
+                                         "text":  "均分等级准确率",
+                                         "lines":  2,
+                                         "width_pt":  62.25
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  7,
+                                         "text":  "相差不超过一级",
+                                         "lines":  2,
+                                         "width_pt":  62.35
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "45维",
+                                         "lines":  1,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "中位数基线",
+                                         "lines":  2,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.516755",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "0.753654",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  5,
+                                         "text":  "−0.075453",
+                                         "lines":  1,
+                                         "width_pt":  80
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  6,
+                                         "text":  "56.04%",
+                                         "lines":  1,
+                                         "width_pt":  62.25
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  7,
+                                         "text":  "92.09%",
+                                         "lines":  1,
+                                         "width_pt":  62.35
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "45维",
+                                         "lines":  1,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "内层选模流程",
+                                         "lines":  2,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.456458",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "0.622261",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  5,
+                                         "text":  "0.224115",
+                                         "lines":  1,
+                                         "width_pt":  80
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  6,
+                                         "text":  "57.69%",
+                                         "lines":  1,
+                                         "width_pt":  62.25
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  7,
+                                         "text":  "95.81%",
+                                         "lines":  1,
+                                         "width_pt":  62.35
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "30维",
+                                         "lines":  1,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "内层选模流程",
+                                         "lines":  2,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "0.521333",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "0.692957",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  5,
+                                         "text":  "0.205978",
+                                         "lines":  1,
+                                         "width_pt":  80
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  6,
+                                         "text":  "52.02%",
+                                         "lines":  1,
+                                         "width_pt":  62.25
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  7,
+                                         "text":  "95.05%",
+                                         "lines":  1,
+                                         "width_pt":  62.35
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "50维",
+                                         "lines":  1,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "内层选模流程",
+                                         "lines":  2,
+                                         "width_pt":  53.35
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  3,
+                                         "text":  "0.454648",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  4,
+                                         "text":  "0.614796",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  5,
+                                         "text":  "0.243681",
+                                         "lines":  1,
+                                         "width_pt":  80
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  6,
+                                         "text":  "57.59%",
+                                         "lines":  1,
+                                         "width_pt":  62.25
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  7,
+                                         "text":  "96.06%",
+                                         "lines":  1,
+                                         "width_pt":  62.35
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  6,
+                       "rows":  8,
+                       "columns":  3,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "45维评价",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "冻结PLS",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "改进流程",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "干净MAE",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "0.456458",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.459348",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "低值q=0.10 MAE",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "0.501145",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.455228",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "低值q=0.20 MAE",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "0.523288",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "0.457346",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "随机20% MAE",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "0.489327",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  3,
+                                         "text":  "0.463382",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  1,
+                                         "text":  "相关块20% MAE",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  2,
+                                         "text":  "0.455043",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  3,
+                                         "text":  "0.458645",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  7,
+                                         "column":  1,
+                                         "text":  "干净精确等级准确率",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  7,
+                                         "column":  2,
+                                         "text":  "57.6889%",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  7,
+                                         "column":  3,
+                                         "text":  "58.0622%",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  8,
+                                         "column":  1,
+                                         "text":  "真实4–6级精确命中率",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  8,
+                                         "column":  2,
+                                         "text":  "13.4615%",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  8,
+                                         "column":  3,
+                                         "text":  "20.8791%",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  7,
+                       "rows":  6,
+                       "columns":  6,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "方法",
+                                         "lines":  1,
+                                         "width_pt":  97.8
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "未附加遮蔽",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "低值q=0.20",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "随机20%",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  5,
+                                         "text":  "整列块20%",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  6,
+                                         "text":  "五场景均值",
+                                         "lines":  1,
+                                         "width_pt":  71.2
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "冻结PLS(10)",
+                                         "lines":  1,
+                                         "width_pt":  97.8
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "0.456458",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.523288",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "0.489327",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  5,
+                                         "text":  "0.455043",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  6,
+                                         "text":  "0.485052",
+                                         "lines":  1,
+                                         "width_pt":  71.2
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "增强PLS(10)",
+                                         "lines":  1,
+                                         "width_pt":  97.8
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "0.457752",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.456520",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "0.456497",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  5,
+                                         "text":  "0.455067",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  6,
+                                         "text":  "0.456131",
+                                         "lines":  1,
+                                         "width_pt":  71.2
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "增强Ridge100",
+                                         "lines":  1,
+                                         "width_pt":  97.8
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "0.459657",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "0.456246",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "0.465919",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  5,
+                                         "text":  "0.458422",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  6,
+                                         "text":  "0.458885",
+                                         "lines":  1,
+                                         "width_pt":  71.2
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "增强Ridge1000",
+                                         "lines":  1,
+                                         "width_pt":  97.8
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "0.464486",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  3,
+                                         "text":  "0.484536",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  4,
+                                         "text":  "0.475807",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  5,
+                                         "text":  "0.469280",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  6,
+                                         "text":  "0.474749",
+                                         "lines":  1,
+                                         "width_pt":  71.2
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  1,
+                                         "text":  "内层选择流程",
+                                         "lines":  1,
+                                         "width_pt":  97.8
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  2,
+                                         "text":  "0.459348",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  3,
+                                         "text":  "0.457346",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  4,
+                                         "text":  "0.463382",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  5,
+                                         "text":  "0.458645",
+                                         "lines":  1,
+                                         "width_pt":  71.15
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  6,
+                                         "text":  "0.458790",
+                                         "lines":  1,
+                                         "width_pt":  71.2
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  8,
+                       "rows":  6,
+                       "columns":  4,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "候选配置",
+                                         "lines":  1,
+                                         "width_pt":  127.9
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "未附加遮蔽MAE",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "低值q=0.20 MAE",
+                                         "lines":  1,
+                                         "width_pt":  139.55
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "五场景均值",
+                                         "lines":  1,
+                                         "width_pt":  93.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "冻结PLS(10)",
+                                         "lines":  1,
+                                         "width_pt":  127.9
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "0.457848",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.506464",
+                                         "lines":  1,
+                                         "width_pt":  139.55
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "0.479076",
+                                         "lines":  1,
+                                         "width_pt":  93.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "增强PLS(10)",
+                                         "lines":  1,
+                                         "width_pt":  127.9
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "0.465250",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.462161",
+                                         "lines":  1,
+                                         "width_pt":  139.55
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "0.462928",
+                                         "lines":  1,
+                                         "width_pt":  93.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "增强Ridge100",
+                                         "lines":  1,
+                                         "width_pt":  127.9
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "0.462413",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "0.459331",
+                                         "lines":  1,
+                                         "width_pt":  139.55
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "0.461996",
+                                         "lines":  1,
+                                         "width_pt":  93.15
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "增强Ridge1000",
+                                         "lines":  1,
+                                         "width_pt":  127.9
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "0.469922",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  3,
+                                         "text":  "0.489595",
+                                         "lines":  1,
+                                         "width_pt":  139.55
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  4,
+                                         "text":  "0.479955",
+                                         "lines":  1,
+                                         "width_pt":  93.15
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  1,
+                                         "text":  "PLS等权融合",
+                                         "lines":  1,
+                                         "width_pt":  127.9
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  2,
+                                         "text":  "0.458998",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  3,
+                                         "text":  "0.475391",
+                                         "lines":  1,
+                                         "width_pt":  139.55
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  4,
+                                         "text":  "0.465550",
+                                         "lines":  1,
+                                         "width_pt":  93.15
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  9,
+                       "rows":  4,
+                       "columns":  2,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "项目",
+                                         "lines":  1,
+                                         "width_pt":  264.6
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "数值",
+                                         "lines":  1,
+                                         "width_pt":  189
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "节点 / 边 / 孤立点（|ρ|≥0.6）",
+                                         "lines":  1,
+                                         "width_pt":  264.6
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "231 / 266 / 101",
+                                         "lines":  1,
+                                         "width_pt":  189
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "阈值 0.4 → 0.8 的边数",
+                                         "lines":  1,
+                                         "width_pt":  264.6
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "1660 → 39",
+                                         "lines":  1,
+                                         "width_pt":  189
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "阈值 0.4 → 0.8 的孤立点",
+                                         "lines":  1,
+                                         "width_pt":  264.6
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "14 → 194",
+                                         "lines":  1,
+                                         "width_pt":  189
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  10,
+                       "rows":  6,
+                       "columns":  4,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "目标",
+                                         "lines":  1,
+                                         "width_pt":  49.15
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "Top-1",
+                                         "lines":  1,
+                                         "width_pt":  87.4
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "Top-2",
+                                         "lines":  1,
+                                         "width_pt":  169.4
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "Top-3",
+                                         "lines":  1,
+                                         "width_pt":  147.65
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "acidity",
+                                         "lines":  1,
+                                         "width_pt":  49.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "乳酸 100.0%",
+                                         "lines":  1,
+                                         "width_pt":  87.4
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "乙酸 76.1%",
+                                         "lines":  1,
+                                         "width_pt":  169.4
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "Perillyl acetate 12.0%",
+                                         "lines":  1,
+                                         "width_pt":  147.65
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "X4vg",
+                                         "lines":  1,
+                                         "width_pt":  49.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "4-乙烯基愈创木酚 100.0%",
+                                         "lines":  2,
+                                         "width_pt":  87.4
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "Terpinyl acetate 27.4%",
+                                         "lines":  1,
+                                         "width_pt":  169.4
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "3-甲基丁酸乙酯 14.4%",
+                                         "lines":  1,
+                                         "width_pt":  147.65
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "bitternes",
+                                         "lines":  1,
+                                         "width_pt":  49.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "辛酸乙酯 84.6%",
+                                         "lines":  1,
+                                         "width_pt":  87.4
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "cis-二氢-β-松油醇 71.5%",
+                                         "lines":  1,
+                                         "width_pt":  169.4
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "癸酸乙酯 72.6%",
+                                         "lines":  1,
+                                         "width_pt":  147.65
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "alcohol",
+                                         "lines":  1,
+                                         "width_pt":  49.15
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "乙醛 79.1%",
+                                         "lines":  1,
+                                         "width_pt":  87.4
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  3,
+                                         "text":  "乙醇 82.4%",
+                                         "lines":  1,
+                                         "width_pt":  169.4
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  4,
+                                         "text":  "己酸乙酯 37.6%",
+                                         "lines":  1,
+                                         "width_pt":  147.65
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  1,
+                                         "text":  "dms",
+                                         "lines":  1,
+                                         "width_pt":  49.15
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  2,
+                                         "text":  "二氧化硫 54.2%",
+                                         "lines":  1,
+                                         "width_pt":  87.4
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  3,
+                                         "text":  "Caryophylla-4,8-dien-5-ol 26.3%",
+                                         "lines":  1,
+                                         "width_pt":  169.4
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  4,
+                                         "text":  "Z-dihydro-apofarnesal 10.3%",
+                                         "lines":  1,
+                                         "width_pt":  147.65
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  11,
+                       "rows":  5,
+                       "columns":  4,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "口径",
+                                         "lines":  1,
+                                         "width_pt":  169.3
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "200 次",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "1000 次",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "含义",
+                                         "lines":  1,
+                                         "width_pt":  187.6
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "重采样集合两两平均 Jaccard",
+                                         "lines":  1,
+                                         "width_pt":  169.3
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "0.188241",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.190774",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "集合自身的稳定性（C(1000,2)=499500 个无序对）",
+                                         "lines":  2,
+                                         "width_pt":  187.6
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "相对参考集合的平均 Jaccard",
+                                         "lines":  1,
+                                         "width_pt":  169.3
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "0.289330",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.293200",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "与全量参考的相似度",
+                                         "lines":  1,
+                                         "width_pt":  187.6
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "跨方法（Ridge vs PLS）平均 Jaccard",
+                                         "lines":  1,
+                                         "width_pt":  169.3
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "0.268",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "0.268",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "方法依赖性",
+                                         "lines":  1,
+                                         "width_pt":  187.6
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "逐目标两两 Jaccard 最大变动（200→1000）",
+                                         "lines":  2,
+                                         "width_pt":  169.3
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "—",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  3,
+                                         "text":  "0.02223",
+                                         "lines":  1,
+                                         "width_pt":  48.35
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  4,
+                                         "text":  "迭代数的边际影响",
+                                         "lines":  1,
+                                         "width_pt":  187.6
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  12,
+                       "rows":  4,
+                       "columns":  3,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "分级",
+                                         "lines":  1,
+                                         "width_pt":  57.9
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "条数",
+                                         "lines":  1,
+                                         "width_pt":  57.9
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "判据",
+                                         "lines":  1,
+                                         "width_pt":  337.8
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "较充分",
+                                         "lines":  1,
+                                         "width_pt":  57.9
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "23",
+                                         "lines":  1,
+                                         "width_pt":  57.9
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "固定Ridge旧Z目标MAE改善、R²\u003e0、频率≥0.6、符号一致率≥0.9、同规格折外置换平均误差增量\u003e0且正增量折比例≥0.7",
+                                         "lines":  2,
+                                         "width_pt":  337.8
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "有限",
+                                         "lines":  1,
+                                         "width_pt":  57.9
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "49",
+                                         "lines":  1,
+                                         "width_pt":  57.9
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "未达较充分，且固定Ridge旧Z目标MAE改善、频率≥0.3、同规格置换平均误差增量\u003e0",
+                                         "lines":  2,
+                                         "width_pt":  337.8
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "探索性",
+                                         "lines":  1,
+                                         "width_pt":  57.9
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "78",
+                                         "lines":  1,
+                                         "width_pt":  57.9
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "其余候选，保留为不确定线索",
+                                         "lines":  1,
+                                         "width_pt":  337.8
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  13,
+                       "rows":  6,
+                       "columns":  2,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "分级",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "条数",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "描述相符",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "26",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "来源线索",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "7",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "待核实",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "12",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "缺口",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "14",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  1,
+                                         "text":  "无直接支持",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  2,
+                                         "text":  "91",
+                                         "lines":  1,
+                                         "width_pt":  226.8
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  14,
+                       "rows":  4,
+                       "columns":  4,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "证据",
+                                         "lines":  1,
+                                         "width_pt":  113.4
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "对象",
+                                         "lines":  1,
+                                         "width_pt":  134
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "能支持",
+                                         "lines":  1,
+                                         "width_pt":  103.05
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "不能支持",
+                                         "lines":  1,
+                                         "width_pt":  103.15
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "全量 Ridge 系数",
+                                         "lines":  1,
+                                         "width_pt":  113.4
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "给定数据与预处理坐标",
+                                         "lines":  1,
+                                         "width_pt":  134
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "条件关联、排序",
+                                         "lines":  1,
+                                         "width_pt":  103.05
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "因果、方向性干预",
+                                         "lines":  1,
+                                         "width_pt":  103.15
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "固定配置重采样",
+                                         "lines":  1,
+                                         "width_pt":  113.4
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "既定模型下的抽样稳定性",
+                                         "lines":  1,
+                                         "width_pt":  134
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "稳定性诊断",
+                                         "lines":  1,
+                                         "width_pt":  103.05
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "模型族选择的不确定性",
+                                         "lines":  2,
+                                         "width_pt":  103.15
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "同规格折外置换",
+                                         "lines":  1,
+                                         "width_pt":  113.4
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "固定Ridge的预测敏感性",
+                                         "lines":  1,
+                                         "width_pt":  134
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "模型条件下的信息利用",
+                                         "lines":  2,
+                                         "width_pt":  103.05
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "单一化合物的独立贡献",
+                                         "lines":  2,
+                                         "width_pt":  103.15
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  15,
+                       "rows":  4,
+                       "columns":  3,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "相同200次外层方案",
+                                         "lines":  1,
+                                         "width_pt":  159.35
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "两两平均Jaccard",
+                                         "lines":  1,
+                                         "width_pt":  134.85
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "三字段袋外旧Z宏平均MAE",
+                                         "lines":  1,
+                                         "width_pt":  159.4
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "原单次系数排序",
+                                         "lines":  1,
+                                         "width_pt":  159.35
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "0.188241",
+                                         "lines":  1,
+                                         "width_pt":  134.85
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.409941",
+                                         "lines":  1,
+                                         "width_pt":  159.4
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "内层频率汇总，预设主方法",
+                                         "lines":  1,
+                                         "width_pt":  159.35
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "0.185855",
+                                         "lines":  1,
+                                         "width_pt":  134.85
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.411330",
+                                         "lines":  1,
+                                         "width_pt":  159.4
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "内层平均绝对系数，比较方法",
+                                         "lines":  1,
+                                         "width_pt":  159.35
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "0.190979",
+                                         "lines":  1,
+                                         "width_pt":  134.85
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "0.406136",
+                                         "lines":  1,
+                                         "width_pt":  159.4
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  16,
+                       "rows":  4,
+                       "columns":  4,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "风格",
+                                         "lines":  1,
+                                         "width_pt":  82.45
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "条件生成谱总数",
+                                         "lines":  1,
+                                         "width_pt":  96.2
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "画像均值绝对差/分",
+                                         "lines":  1,
+                                         "width_pt":  123.7
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "边缘距离优于重采样次数",
+                                         "lines":  1,
+                                         "width_pt":  151.25
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "Tripel",
+                                         "lines":  1,
+                                         "width_pt":  82.45
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "700",
+                                         "lines":  1,
+                                         "width_pt":  96.2
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.176682",
+                                         "lines":  1,
+                                         "width_pt":  123.7
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "13/20",
+                                         "lines":  1,
+                                         "width_pt":  151.25
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "Kriek",
+                                         "lines":  1,
+                                         "width_pt":  82.45
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "700",
+                                         "lines":  1,
+                                         "width_pt":  96.2
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.297917",
+                                         "lines":  1,
+                                         "width_pt":  123.7
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "19/20",
+                                         "lines":  1,
+                                         "width_pt":  151.25
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "Lambic",
+                                         "lines":  1,
+                                         "width_pt":  82.45
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "700",
+                                         "lines":  1,
+                                         "width_pt":  96.2
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "0.244842",
+                                         "lines":  1,
+                                         "width_pt":  123.7
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "7/20",
+                                         "lines":  1,
+                                         "width_pt":  151.25
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  17,
+                       "rows":  8,
+                       "columns":  3,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "指标",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "原六模型方案",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "当前竞争风格方案",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "潜空间目标距离平均下降",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "52.69%",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "51.69%",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "Tripel平均判别分数",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "0.054144",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.070888",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "相对原方案几何余量提高",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "—",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "22/22",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  1,
+                                         "text":  "相对原方案判别余量提高",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  2,
+                                         "text":  "—",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  5,
+                                         "column":  3,
+                                         "text":  "20/22",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  1,
+                                         "text":  "既定模型约束通过",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  2,
+                                         "text":  "22/22",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  6,
+                                         "column":  3,
+                                         "text":  "22/22",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  7,
+                                         "column":  1,
+                                         "text":  "目标经验支持范围内",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  7,
+                                         "column":  2,
+                                         "text":  "17/22",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  7,
+                                         "column":  3,
+                                         "text":  "18/22",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  8,
+                                         "column":  1,
+                                         "text":  "平均均方改动成本",
+                                         "lines":  1,
+                                         "width_pt":  194.4
+                                     },
+                                     {
+                                         "row":  8,
+                                         "column":  2,
+                                         "text":  "0.036275",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     },
+                                     {
+                                         "row":  8,
+                                         "column":  3,
+                                         "text":  "0.036275",
+                                         "lines":  1,
+                                         "width_pt":  129.6
+                                     }
+                                 ]
+                   },
+                   {
+                       "table":  18,
+                       "rows":  4,
+                       "columns":  5,
+                       "cells":  [
+                                     {
+                                         "row":  1,
+                                         "column":  1,
+                                         "text":  "距离收益允许损失",
+                                         "lines":  1,
+                                         "width_pt":  104.65
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  2,
+                                         "text":  "潜距离下降",
+                                         "lines":  1,
+                                         "width_pt":  69.75
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  3,
+                                         "text":  "Tripel平均分数",
+                                         "lines":  1,
+                                         "width_pt":  116.3
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  4,
+                                         "text":  "较原方案余量提高",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  1,
+                                         "column":  5,
+                                         "text":  "模型约束通过",
+                                         "lines":  1,
+                                         "width_pt":  69.9
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  1,
+                                         "text":  "0个百分点",
+                                         "lines":  1,
+                                         "width_pt":  104.65
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  2,
+                                         "text":  "52.69%",
+                                         "lines":  1,
+                                         "width_pt":  69.75
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  3,
+                                         "text":  "0.060860",
+                                         "lines":  1,
+                                         "width_pt":  116.3
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  4,
+                                         "text":  "6/22",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  2,
+                                         "column":  5,
+                                         "text":  "22/22",
+                                         "lines":  1,
+                                         "width_pt":  69.9
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  1,
+                                         "text":  "1个百分点（采用）",
+                                         "lines":  1,
+                                         "width_pt":  104.65
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  2,
+                                         "text":  "51.69%",
+                                         "lines":  1,
+                                         "width_pt":  69.75
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  3,
+                                         "text":  "0.070888",
+                                         "lines":  1,
+                                         "width_pt":  116.3
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  4,
+                                         "text":  "20/22",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  3,
+                                         "column":  5,
+                                         "text":  "22/22",
+                                         "lines":  1,
+                                         "width_pt":  69.9
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  1,
+                                         "text":  "3个百分点",
+                                         "lines":  1,
+                                         "width_pt":  104.65
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  2,
+                                         "text":  "49.69%",
+                                         "lines":  1,
+                                         "width_pt":  69.75
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  3,
+                                         "text":  "0.084165",
+                                         "lines":  1,
+                                         "width_pt":  116.3
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  4,
+                                         "text":  "21/22",
+                                         "lines":  1,
+                                         "width_pt":  93
+                                     },
+                                     {
+                                         "row":  4,
+                                         "column":  5,
+                                         "text":  "22/22",
+                                         "lines":  1,
+                                         "width_pt":  69.9
+                                     }
+                                 ]
+                   }
+               ],
+    "preview_images_generated":  false
+}

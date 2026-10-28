@@ -1,0 +1,183 @@
+{
+  "passed": true,
+  "tables": 18,
+  "cells": 365,
+  "before_wrapped_cells": 26,
+  "after_wrapped_cells": 5,
+  "before_single_line_cells": 339,
+  "after_single_line_cells": 360,
+  "all_single_line_tables": 15,
+  "single_line_fraction": 0.9863013698630136,
+  "before_total_row_line_units": 125,
+  "after_total_row_line_units": 108,
+  "content_and_structure_unchanged": true,
+  "font_pt": 9.5,
+  "total_width_cm": 16,
+  "forced_nowrap_or_text_compression": false,
+  "tables_detail": [
+    {
+      "table": 1,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 18,
+      "after_row_line_units": 18
+    },
+    {
+      "table": 2,
+      "before_wrapped_cells": 3,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 8,
+      "after_row_line_units": 5
+    },
+    {
+      "table": 3,
+      "before_wrapped_cells": 6,
+      "after_wrapped_cells": 2,
+      "before_row_line_units": 6,
+      "after_row_line_units": 4
+    },
+    {
+      "table": 4,
+      "before_wrapped_cells": 3,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 7,
+      "after_row_line_units": 4
+    },
+    {
+      "table": 5,
+      "before_wrapped_cells": 6,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 10,
+      "after_row_line_units": 5
+    },
+    {
+      "table": 6,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 8,
+      "after_row_line_units": 8
+    },
+    {
+      "table": 7,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 6,
+      "after_row_line_units": 6
+    },
+    {
+      "table": 8,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 6,
+      "after_row_line_units": 6
+    },
+    {
+      "table": 9,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 4,
+      "after_row_line_units": 4
+    },
+    {
+      "table": 10,
+      "before_wrapped_cells": 1,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 7,
+      "after_row_line_units": 6
+    },
+    {
+      "table": 11,
+      "before_wrapped_cells": 2,
+      "after_wrapped_cells": 2,
+      "before_row_line_units": 7,
+      "after_row_line_units": 7
+    },
+    {
+      "table": 12,
+      "before_wrapped_cells": 2,
+      "after_wrapped_cells": 1,
+      "before_row_line_units": 6,
+      "after_row_line_units": 5
+    },
+    {
+      "table": 13,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 6,
+      "after_row_line_units": 6
+    },
+    {
+      "table": 14,
+      "before_wrapped_cells": 3,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 6,
+      "after_row_line_units": 4
+    },
+    {
+      "table": 15,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 4,
+      "after_row_line_units": 4
+    },
+    {
+      "table": 16,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 4,
+      "after_row_line_units": 4
+    },
+    {
+      "table": 17,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 8,
+      "after_row_line_units": 8
+    },
+    {
+      "table": 18,
+      "before_wrapped_cells": 0,
+      "after_wrapped_cells": 0,
+      "before_row_line_units": 4,
+      "after_row_line_units": 4
+    }
+  ],
+  "remaining_wrapped_cells": [
+    {
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "text": "5.csv vs 4.csv 已匹配子集实算",
+      "lines": 2
+    },
+    {
+      "table": 3,
+      "row": 3,
+      "column": 5,
+      "text": "361个匹配列对支持Spearman",
+      "lines": 2
+    },
+    {
+      "table": 11,
+      "row": 2,
+      "column": 4,
+      "text": "集合自身的稳定性（C(1000,2)=499500 个无序对）",
+      "lines": 2
+    },
+    {
+      "table": 11,
+      "row": 5,
+      "column": 1,
+      "text": "逐目标两两 Jaccard 最大变动（200→1000）",
+      "lines": 2
+    },
+    {
+      "table": 12,
+      "row": 2,
+      "column": 3,
+      "text": "固定Ridge旧Z目标MAE改善、R²>0、频率≥0.6、符号一致率≥0.9、同规格折外置换平均误差增量>0且正增量折比例≥0.7",
+      "lines": 2
+    }
+  ],
+  "preview_images_generated": false
+}

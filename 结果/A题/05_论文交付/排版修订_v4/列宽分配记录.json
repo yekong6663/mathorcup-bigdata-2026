@@ -1,0 +1,462 @@
+{
+  "tables": [
+    {
+      "longest_content_widths_pt": [
+        27.2,
+        145.2
+      ],
+      "assigned_widths_pt": [
+        71.55,
+        382.05
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 1,
+      "headers": [
+        "符号",
+        "说明"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        110.9,
+        141.9,
+        162.2
+      ],
+      "assigned_widths_pt": [
+        121.2,
+        155.05,
+        177.35
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 2,
+      "headers": [
+        "检验假设",
+        "命中字段",
+        "相对误差"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        129.7,
+        46.4,
+        120.0,
+        129.0,
+        126.9
+      ],
+      "assigned_widths_pt": [
+        82.3,
+        46.4,
+        120.0,
+        129.0,
+        75.9
+      ],
+      "all_columns_single_line_fit_possible": false,
+      "predicted_wrapped_cells": 2,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 3,
+      "headers": [
+        "对照",
+        "可比对数",
+        "Pearson 假设下最大绝对差",
+        "Spearman 假设下最大绝对差",
+        "判定"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        65.0,
+        99.1,
+        96.89999999999999,
+        84.7
+      ],
+      "assigned_widths_pt": [
+        85.25,
+        130.0,
+        127.1,
+        111.25
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 4,
+      "headers": [
+        "字段",
+        "均值（前→后）",
+        "方差（前→后）",
+        "缺失率（前→后）"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        27.2,
+        65.0,
+        44.0,
+        57.3,
+        49.4,
+        75.2,
+        75.2
+      ],
+      "assigned_widths_pt": [
+        31.35,
+        74.95,
+        50.7,
+        66.05,
+        56.95,
+        86.7,
+        86.9
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 5,
+      "headers": [
+        "范围",
+        "方法",
+        "MAE/分",
+        "宏RMSE/分",
+        "宏R²",
+        "均分等级准确率",
+        "相差不超过一级"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        98.4,
+        47.1,
+        47.1
+      ],
+      "assigned_widths_pt": [
+        231.7,
+        110.9,
+        111.0
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 6,
+      "headers": [
+        "45维评价",
+        "冻结PLS",
+        "改进流程"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        68.8,
+        56.0,
+        54.699999999999996,
+        46.4,
+        56.0,
+        56.0
+      ],
+      "assigned_widths_pt": [
+        92.35,
+        75.15,
+        73.4,
+        62.25,
+        75.15,
+        75.3
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 7,
+      "headers": [
+        "方法",
+        "未附加遮蔽",
+        "低值q=0.20",
+        "随机20%",
+        "整列块20%",
+        "五场景均值"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        68.8,
+        78.2,
+        79.3,
+        56.0
+      ],
+      "assigned_widths_pt": [
+        110.5,
+        125.65,
+        127.4,
+        90.05
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 8,
+      "headers": [
+        "候选配置",
+        "未附加遮蔽MAE",
+        "低值q=0.20 MAE",
+        "五场景均值"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        124.3,
+        66.0
+      ],
+      "assigned_widths_pt": [
+        296.25,
+        157.35
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 9,
+      "headers": [
+        "项目",
+        "数值"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        40.7,
+        114.4,
+        135.2,
+        120.7
+      ],
+      "assigned_widths_pt": [
+        44.9,
+        126.25,
+        149.2,
+        133.25
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 10,
+      "headers": [
+        "目标",
+        "Top-1",
+        "Top-2",
+        "Top-3"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        188.9,
+        44.0,
+        44.0,
+        216.7
+      ],
+      "assigned_widths_pt": [
+        188.9,
+        44.0,
+        44.0,
+        176.7
+      ],
+      "all_columns_single_line_fit_possible": false,
+      "predicted_wrapped_cells": 1,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 11,
+      "headers": [
+        "口径",
+        "200 次",
+        "1000 次",
+        "含义"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        36.5,
+        27.2,
+        499.5
+      ],
+      "assigned_widths_pt": [
+        36.5,
+        27.2,
+        389.9
+      ],
+      "all_columns_single_line_fit_possible": false,
+      "predicted_wrapped_cells": 1,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 12,
+      "headers": [
+        "分级",
+        "条数",
+        "判据"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        55.5,
+        27.2
+      ],
+      "assigned_widths_pt": [
+        304.4,
+        149.2
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 13,
+      "headers": [
+        "分级",
+        "条数"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        74.5,
+        112.5,
+        103.0,
+        103.0
+      ],
+      "assigned_widths_pt": [
+        85.95,
+        129.8,
+        118.85,
+        119.0
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 14,
+      "headers": [
+        "证据",
+        "对象",
+        "能支持",
+        "不能支持"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        131.5,
+        78.7,
+        122.89999999999999
+      ],
+      "assigned_widths_pt": [
+        179.05,
+        107.15,
+        167.4
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 15,
+      "headers": [
+        "相同200次外层方案",
+        "两两平均Jaccard",
+        "三字段袋外旧Z宏平均MAE"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        36.8,
+        75.2,
+        87.39999999999999,
+        113.6
+      ],
+      "assigned_widths_pt": [
+        53.3,
+        108.95,
+        126.65,
+        164.7
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 16,
+      "headers": [
+        "风格",
+        "条件生成谱总数",
+        "画像均值绝对差/分",
+        "边缘距离优于重采样次数"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        112.5,
+        65.6,
+        84.8
+      ],
+      "assigned_widths_pt": [
+        194.1,
+        113.15,
+        146.35
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 17,
+      "headers": [
+        "指标",
+        "原六模型方案",
+        "当前竞争风格方案"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        88.8,
+        56.0,
+        71.6,
+        84.8,
+        65.6
+      ],
+      "assigned_widths_pt": [
+        109.8,
+        69.25,
+        88.5,
+        104.85,
+        81.2
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 18,
+      "headers": [
+        "距离收益允许损失",
+        "潜距离下降",
+        "Tripel平均分数",
+        "较原方案余量提高",
+        "模型约束通过"
+      ]
+    }
+  ],
+  "table_width_twips": 9072,
+  "font_pt": 9.5
+}

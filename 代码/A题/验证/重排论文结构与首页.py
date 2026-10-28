@@ -14,6 +14,7 @@ from 补充论文图表与建模内容 import enhance
 from 补充三问结果图正文 import enhance_results
 from 润色论文方法依据 import revise
 from 数据字典改为文字 import convert
+from 按实际字宽分配表格列宽 import allocate
 
 ROOT=Path(__file__).resolve().parents[3]
 OUT=ROOT/'结果/A题/05_论文交付/排版修订_v4'
@@ -418,6 +419,7 @@ def main():
     footer=s.footer.paragraphs[0];footer.alignment=WD_ALIGN_PARAGRAPH.CENTER
     field=OxmlElement('w:fldSimple');field.set(qn('w:instr'),'PAGE');footer._p.append(field)
     width=int(round(16*567))
+    width_records=[]
     for table in doc.tables:
         table.autofit=False;table.alignment=WD_ALIGN_PARAGRAPH.CENTER
         pr=table._tbl.tblPr
@@ -429,11 +431,15 @@ def main():
             el=OxmlElement('w:'+edge);el.set(qn('w:val'),'single' if edge in ['top','bottom'] else 'nil');el.set(qn('w:sz'),'8');borders.append(el)
         pr.append(borders)
         n=len(table.columns)
-        if n==2 and table.cell(0,0).text=='符号':weights=[.18,.82]
-        else:
-            raw=[max(6,min(35,max(len(row.cells[j].text) for row in table.rows[:8]))) for j in range(n)]
-            weights=[v/sum(raw) for v in raw]
-        widths=[int(width*w) for w in weights];widths[-1]+=width-sum(widths)
+        widths,details=allocate(table,width)
+        details.update(table=len(width_records)+1,headers=[c.text for c in table.rows[0].cells])
+        width_records.append(details)
+        margins=pr.find(qn('w:tblCellMar'))
+        if margins is None:margins=OxmlElement('w:tblCellMar');pr.append(margins)
+        for side in ['left','right']:
+            e=margins.find(qn('w:'+side))
+            if e is None:e=OxmlElement('w:'+side);margins.append(e)
+            e.set(qn('w:w'),'40');e.set(qn('w:type'),'dxa')
         for j,col in enumerate(table.columns):col.width=Pt(widths[j]/20)
         for i,row in enumerate(table.rows):
             trpr=row._tr.get_or_add_trPr();trpr.append(OxmlElement('w:cantSplit'))
@@ -464,6 +470,8 @@ def main():
     cp=doc.core_properties;cp.title=TITLE;cp.author='';cp.last_modified_by='';cp.comments=''
     apply_emphasis(doc._element)
     doc.save(target)
+    (OUT/'列宽分配记录.json').write_text(json.dumps(dict(tables=width_records,
+        table_width_twips=width,font_pt=9.5),ensure_ascii=False,indent=2),encoding='utf8')
     record=dict(source_markdown=src.relative_to(ROOT).as_posix(),source_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),
         markdown=MD.relative_to(ROOT).as_posix(),target=target.relative_to(ROOT).as_posix(),
         abstract_characters=sum(len(p) for p in ABSTRACT),tables=len(doc.tables),images=len(doc.inline_shapes),
