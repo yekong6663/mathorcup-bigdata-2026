@@ -71,9 +71,6 @@ def importance(path):
         c=COLORS['warning'],marker='D',label='Top-3无共同成分')
     ax.axvline(rho,color=COLORS['baseline'],lw=.9,ls='--')
     ax.axhline(jac,color=COLORS['baseline'],lw=.9,ls='--')
-    ax.text(.02,.95,f'50个感官目标\n排序相关中位数 {rho:.3f}\n集合重合中位数 {jac:.2f}',
-        transform=ax.transAxes,va='top',fontsize=8,
-        bbox=dict(facecolor='white',edgecolor='none',alpha=.9))
     for _,row in a[~normal].iterrows():
         ax.annotate(row.target,(row.spearman,row.top3_jaccard),xytext=(6,7),textcoords='offset points',fontsize=7.5)
     ax.set_xlabel('系数排序与置换排序的Spearman相关');ax.set_ylabel('Top-3集合Jaccard')
@@ -197,7 +194,8 @@ def main():
         generation=generation(paths[4],paths[5]),portrait=portrait(*paths[6:10]))
     for p in paths:assert sha(p)==hashes[p.relative_to(ROOT).as_posix()]
     result.update(source_sha256=hashes,source_files_unchanged=True,models_retrained=False,
-        preview_images_generated=False,figure_count=4,code_sha256=sha(Path(__file__)))
+        preview_images_generated=False,embedded_statistic_summary_boxes=False,
+        figure_count=4,code_sha256=sha(Path(__file__)))
     (OUT/'绘图记录.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
     print(json.dumps({k:v for k,v in result.items() if k!='source_sha256'},ensure_ascii=False,indent=2))
 

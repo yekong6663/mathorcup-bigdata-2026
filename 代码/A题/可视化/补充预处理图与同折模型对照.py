@@ -69,9 +69,6 @@ def main():
     bx.set_xlabel('单款啤酒缺失字段数'); bx.set_ylabel('啤酒数量'); bx.set_xticks(values)
     bx.set_ylim(0, max(freq)*1.23); bx.grid(axis='y', alpha=.35)
     for v, n in zip(values, freq): bx.text(v, n+3, str(n), ha='center', fontsize=9)
-    bx.text(.98, .95, f'总缺失率 {np.isnan(X).mean():.4%} → 0%\n中位数填补；保留缺失指示',
-            transform=bx.transAxes, ha='right', va='top', fontsize=8.5,
-            bbox=dict(facecolor='white', edgecolor='none', alpha=.9))
     save_figure(fig, OUT, '缺失分布图'); plt.close(fig)
 
     # The representative fields were selected by missingness/extreme-tail diagnosis, not prediction performance.
@@ -85,7 +82,6 @@ def main():
         for data, color, lab in [(a, RED, '处理前（已观测）'), (b, BLUE, '填补并截断后')]:
             ordered = np.sort(data)
             ax.step(ordered, np.arange(1, len(data)+1)/len(data), where='post', color=color, lw=1.35, label=lab)
-        s = st.set_index('field').loc[name]
         ax.set_xlabel(label+'（附件坐标）', fontsize=8.5); ax.set_ylabel('累计比例'); ax.set_ylim(-.02, 1.03)
         # Symmetric logarithmic x-axis keeps zeros and negative coordinates; no concentration inversion.
         if np.ptp(a) > 20:
@@ -93,11 +89,6 @@ def main():
             ax.set_xticks([-100, 0, 100, 10000], ['$-10^2$', '0', '$10^2$', '$10^4$'])
             ax.set_xlabel('重尾字段（对称对数轴）', fontsize=8.5)
         ax.grid(alpha=.3)
-        ax.text(.03, .97, f'均值 {s.mean_before:.3g} → {s.mean_after:.3g}\n'
-                f'方差 {s.variance_before:.3g} → {s.variance_after:.3g}\n'
-                f'缺失率 {s.missing_rate_before:.1%} → 0%',
-                transform=ax.transAxes, va='top', fontsize=8.3,
-                bbox=dict(facecolor='white', edgecolor='none', alpha=.9))
         boxes = bx.boxplot([a, b], orientation='horizontal', tick_labels=['处理前', '处理后'],
                            patch_artist=True, widths=.48, showfliers=False,
                            medianprops=dict(color='#222222', lw=1.1))
@@ -152,6 +143,7 @@ def main():
         missing_rate_before=float(np.isnan(X).mean()), missing_after=int(np.isnan(clipped).sum()),
         clipped_cells=int((filled!=clipped).sum()), clipped_fields=int(np.any(filled!=clipped,axis=0).sum()),
         variance_ddof=0, correlation=corr, selected_fields=[a[0] for a in chosen],
+        embedded_statistic_summary_boxes=False,statistics_location='paper_body_and_native_table_5_3',
         source_sha256=before, source_files_unchanged=True, models_retrained=False,
         comparison_protocol='2 repeats x 5 outer folds; same saved identities; 45 targets; 5 scenarios',
         figure_count_before=7, figure_count_after=10, increase_fraction=3/7)

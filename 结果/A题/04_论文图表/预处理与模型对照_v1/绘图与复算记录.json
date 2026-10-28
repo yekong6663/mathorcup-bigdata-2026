@@ -31,6 +31,8 @@
     "aroma_hops_sum",
     "X2.methyltetrahydrofuran.3.one"
   ],
+  "embedded_statistic_summary_boxes": false,
+  "statistics_location": "paper_body_and_native_table_5_3",
   "source_sha256": {
     "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
     "结果/A题/01_感官评分/缺失与尾部改进_v1/改进候选模型.joblib": "6fa5527651d5541317a550a87cabab0281b4d8f9f46004bab5fa8deb54e0f970",

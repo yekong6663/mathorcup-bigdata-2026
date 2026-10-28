@@ -66,6 +66,11 @@ def main():
         paragraph=tail.split('\n\n',1)[0]
         assert 2<=paragraph.count('。')<=3,(name,paragraph)
     assert len(re.findall(r'^\*\*表\s*\d+-\d+',md,re.M))==17 # symbols have no caption
+    for stem in ['缺失分布图','处理前后分布图']:
+        svg=(OUT/(stem+'.svg')).read_text('utf8')
+        assert not any(term in svg for term in ['总缺失率','中位数填补；保留缺失指示','均值 ','方差 ','缺失率 '])
+    assert '图中同时标出均值、方差和缺失率' not in md
+    assert '处理前后的均值、方差及缺失率列于表 5-3' in md
     evidence=pd.read_csv(ROOT/'结果/A题/02_化合物风味分析/当前同规格证据视图_v1/当前固定Ridge证据_唯一口径.csv')
     counts=evidence.fixed_ridge_evidence.value_counts().to_dict()
     assert counts=={'探索性/低稳定':78,'有限':49,'较充分':23}
@@ -79,6 +84,7 @@ def main():
         tables_before=16,tables_after=tables,all_visuals_increase_fraction=(len(figures)+tables)/(7+16)-1,
         Q2_evidence_counts=counts,
         new_figure_explanations_sentences='2–3 each',
+        statistic_summary_boxes_removed=True,statistics_in_body_and_native_table=True,
         figures={name:sha(OUT/(name+'.png')) for _,name in figures[1:4]})
     (OUT/'独立核验.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
     print(json.dumps(result,ensure_ascii=False,indent=2))

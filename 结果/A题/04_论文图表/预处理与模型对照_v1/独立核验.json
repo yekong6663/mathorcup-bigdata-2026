@@ -27,9 +27,11 @@
     "较充分": 23
   },
   "new_figure_explanations_sentences": "2–3 each",
+  "statistic_summary_boxes_removed": true,
+  "statistics_in_body_and_native_table": true,
   "figures": {
-    "缺失分布图": "3ea6b93474c210ede2a3cf645215b73a3734292fb4052745e33f1dce65275f12",
-    "处理前后分布图": "972913eafe90bac46c3d0495f628b2ed5538667bd2dbe33b1f18e55eac2c6031",
+    "缺失分布图": "ddbd338e4fcf41ac14b12c8e3cb90a5e48c0bb10c868e50ce0ffbf3e1252a0cb",
+    "处理前后分布图": "454670b3ce62d79e1e92db5a4e3ee892463c9fb87e8d7fd649225434850ca7a7",
     "相关结构对比图": "92960323d6017979b2672deb8f1c1fe6e2b52b9a3fe754fe1d5feedde4914ea9"
   }
 }

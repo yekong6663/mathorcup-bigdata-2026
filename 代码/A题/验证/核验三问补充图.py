@@ -32,6 +32,8 @@ def main():
     raw=raw[raw.comparison.eq('fixed_Ridge1000')].set_index('target').sort_index()
     pd.testing.assert_frame_equal(imp.set_index('target').sort_index(),raw)
     assert len(imp)==50 and imp.top3_jaccard.eq(0).sum()==1
+    svg=(OUT/'重要性一致图.svg').read_text('utf8')
+    assert not any(term in svg for term in ['50个感官目标','排序相关中位数','集合重合中位数'])
     srcnew=pd.read_csv(Q3/'最小改动酸类对照_v1/全部种子对照.csv')
     srcnew=srcnew[srcnew.method.eq('gated_segment')]
     srcold=pd.read_csv(Q3/'多种子与局部多样性_v1/全部种子分布与多样性.csv')
