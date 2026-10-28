@@ -102,17 +102,18 @@
     }
   ],
   "native_symbol_rows": 17,
-  "captions_centered": 24,
+  "captions_centered": 22,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 116,
+  "prose_paragraphs_with_two_character_indent": 117,
   "table_text_horizontal_and_vertical_center": true,
+  "analysis_mindmaps": 1,
   "decorative_rules": 0,
   "forbidden_phrases": 0,
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "0e8285645c50639224dc11503a7872f51d01fe999f8a15e5621d0dc1bcb03dca",
-    "A2603529_排版修订稿.pdf": "d8b13c436cddba492f765d7b0cee3dd8c493a515c34349bdf195f278871dab55"
+    "A2603529_排版修订稿.docx": "48761d83cb5ca28205cf769fecfaca7be4df3d9a929c928c9e8fdea9c3d14ea4",
+    "A2603529_排版修订稿.pdf": "a7eb964161c801e9a22eb292b30fdddc9a65cc45791ee7d9b20b285d58f2e7c4"
   }
 }

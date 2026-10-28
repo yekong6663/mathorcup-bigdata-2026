@@ -1,0 +1,122 @@
+{
+  "date": "2026-10-29",
+  "diagram_count": 1,
+  "style": "black_white_rectangular_boxes",
+  "embedded_title": false,
+  "nodes": [
+    {
+      "label": "化学测量与感官品评数据",
+      "x": 2.7,
+      "y": 8.95,
+      "width": 5.2,
+      "height": 0.7
+    },
+    {
+      "label": "酒款与字段对齐 · 量纲核验 · 训练侧预处理",
+      "x": 1.55,
+      "y": 7.65,
+      "width": 7.5,
+      "height": 0.8
+    },
+    {
+      "label": "问题一：感官评分",
+      "x": 0.30000000000000004,
+      "y": 6.1,
+      "width": 3.1,
+      "height": 0.7
+    },
+    {
+      "label": "原始评分重建\n逐人记录按酒款汇总",
+      "x": 0.30000000000000004,
+      "y": 4.4,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "缺失增强与多输出回归\n连续评分及整数分级",
+      "x": 0.30000000000000004,
+      "y": 2.7,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "嵌套交叉验证\n逐级命中与缺失情景",
+      "x": 0.30000000000000004,
+      "y": 1.0,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "问题二：化合物关联",
+      "x": 3.75,
+      "y": 6.1,
+      "width": 3.1,
+      "height": 0.7
+    },
+    {
+      "label": "秩相关共表达网络\n固定Ridge提取Top-3",
+      "x": 3.75,
+      "y": 4.4,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "Bootstrap入选频率\n系数与置换重要性对照",
+      "x": 3.75,
+      "y": 2.7,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "候选因素与证据分级\n稳定性及化学解释",
+      "x": 3.75,
+      "y": 1.0,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "问题三：风格生成与迁移",
+      "x": 7.2,
+      "y": 6.1,
+      "width": 3.1,
+      "height": 0.7
+    },
+    {
+      "label": "风格条件生成\n经验关系局部修正",
+      "x": 7.2,
+      "y": 4.4,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "感官画像与约束迁移\n竞争风格目标及改动预算",
+      "x": 7.2,
+      "y": 2.7,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "分布与支持域检验\n模型响应及阈值比较",
+      "x": 7.2,
+      "y": 1.0,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "关联证据与风格候选的综合解释",
+      "x": 3.25,
+      "y": -0.95,
+      "width": 5.2,
+      "height": 0.75
+    }
+  ],
+  "relationships": [
+    "shared_data_preprocessing",
+    "Q1_method_refitted_for_Q3_portraits",
+    "Q2_association_evidence_and_Q3_candidates_joint_interpretation"
+  ],
+  "files": {
+    "A题整体思维导图.png": "a0979847c4f45086ea4f5d6dc7acdc14dcedf65de0ab2ddde7f7caa5d8f84bf1",
+    "A题整体思维导图.svg": "4d6fb9c5ceeb20703e734cad2540e897fa9302a3ef884048a630a549f682660f"
+  }
+}

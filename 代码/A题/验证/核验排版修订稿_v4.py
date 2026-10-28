@@ -25,11 +25,12 @@ def main():
     expected=['一、问题重述','二、问题分析','三、模型假设','四、符号说明','五、数据预处理',
         '六、问题一的建模与求解','七、问题二的建模与求解','八、问题三的建模与求解',
         '九、模型的评价、改进与推广','十、参考文献']
-    heads=[];chapter='';table_count=0;captions=[];symbols=None;table_details=[];indented=0
+    heads=[];chapter='';table_count=0;captions=[];symbols=None;table_details=[];indented=0;analysis_drawings=0
     for e in body:
         if e.tag==W+'p':
             t=text(e)
             if t in expected:heads.append(t);chapter=t
+            if chapter=='二、问题分析':analysis_drawings+=len(e.findall('.//w:drawing',NS))
             sty=e.find('w:pPr/w:pStyle',NS)
             heading=sty is not None and sty.get(W+'val') in ['1','2','3','Heading1','Heading2','Heading3','TOC1','TOC2']
             # Only ordinary prose paragraphs, excluding captions, fields and displayed mathematics.
@@ -62,6 +63,7 @@ def main():
             if chapter==expected[3]:symbols=e
             table_details.append(dict(chapter=chapter,columns=len(cols),width_twips=sum(int(c.get(W+'w')) for c in cols)))
     assert heads==expected,heads
+    assert analysis_drawings==1,analysis_drawings
     assert symbols is not None
     symrows=symbols.findall('w:tr',NS)
     assert len(symrows)==18
@@ -116,6 +118,7 @@ def main():
         captions_centered=len(captions),caption_font_pt=9.5,body_font_pt=10.5,
         prose_paragraphs_with_two_character_indent=indented,
         table_text_horizontal_and_vertical_center=True,
+        analysis_mindmaps=analysis_drawings,
         decorative_rules=0,forbidden_phrases=0,horizontal_table_rule_min_pt=min(horizontal),
         horizontal_table_rule_max_pt=max(horizontal),artifacts_sha256=hashes)
     (OUT/'实际PDF与结构核验.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
