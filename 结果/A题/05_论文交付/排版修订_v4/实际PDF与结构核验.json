@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "pages": 18,
-  "body_pages": 16,
+  "pages": 25,
+  "body_pages": 23,
   "abstract_and_keywords_only_page1": true,
   "first_page_bottom_pt": 719.0209350585938,
   "first_page_usable_height_fill": 0.9091570831277882,
@@ -18,7 +18,7 @@
     "九、模型的评价、改进与推广",
     "十、参考文献"
   ],
-  "tables": 16,
+  "tables": 20,
   "table_details": [
     {
       "chapter": "四、符号说明",
@@ -46,6 +46,11 @@
       "width_twips": 9072
     },
     {
+      "chapter": "五、数据预处理",
+      "columns": 4,
+      "width_twips": 9072
+    },
+    {
       "chapter": "六、问题一的建模与求解",
       "columns": 7,
       "width_twips": 9072
@@ -56,6 +61,16 @@
       "width_twips": 9072
     },
     {
+      "chapter": "六、问题一的建模与求解",
+      "columns": 6,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "六、问题一的建模与求解",
+      "columns": 4,
+      "width_twips": 9072
+    },
+    {
       "chapter": "七、问题二的建模与求解",
       "columns": 2,
       "width_twips": 9072
@@ -98,16 +113,45 @@
     {
       "chapter": "八、问题三的建模与求解",
       "columns": 3,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "八、问题三的建模与求解",
+      "columns": 5,
       "width_twips": 9072
     }
   ],
   "native_symbol_rows": 17,
-  "captions_centered": 22,
+  "captions_centered": 29,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 117,
+  "prose_paragraphs_with_two_character_indent": 164,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
+  "figures": 10,
+  "modeling_chapter_page_spans": {
+    "六、问题一的建模与求解": {
+      "physical_pages": [
+        9,
+        15
+      ],
+      "equivalent_text_area_pages": 5.572654119889061
+    },
+    "七、问题二的建模与求解": {
+      "physical_pages": [
+        15,
+        20
+      ],
+      "equivalent_text_area_pages": 5.359152839643704
+    },
+    "八、问题三的建模与求解": {
+      "physical_pages": [
+        20,
+        24
+      ],
+      "equivalent_text_area_pages": 3.640847160356296
+    }
+  },
   "abstract_bold_phrases": 18,
   "abstract_bold_characters": 192,
   "abstract_bold_fraction": 0.17695852534562212,
@@ -116,7 +160,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "d1aac1845594c71215426c1d4ace0bbfda1e602a52ac001d85095490c4cf694f",
-    "A2603529_排版修订稿.pdf": "18c4bd7e20dc279c30d67cd2f22c3df124c2e63ba737cea92ea1189aa0048ddf"
+    "A2603529_排版修订稿.docx": "56096f75c9e30c060948ea7f18ac7b19dcfa67fac97fc06f3b74e9d32fe73c3a",
+    "A2603529_排版修订稿.pdf": "0165b9ef139426b605f006755c27c81e21e5e148506dd6c0da0964a10cf621ad"
   }
 }

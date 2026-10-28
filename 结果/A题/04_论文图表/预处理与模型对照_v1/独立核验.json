@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "original_models_retrained": false,
+  "frozen_Q1_Q2_artifacts_unchanged": 11,
+  "input_hashes_unchanged": 6,
+  "preprocessing_shape": [
+    250,
+    231
+  ],
+  "statistic_fields_checked": 231,
+  "variance_ddof": 0,
+  "correlation_pairs_independently_recomputed": 66,
+  "same_protocol_comparisons": 35,
+  "maximum_mae_recalculation_difference": 1.6653345369377348e-16,
+  "full_training_selection": "aug_ridge100",
+  "added_figures": 3,
+  "figures_before": 7,
+  "figures_after": 10,
+  "figure_increase_fraction": 0.42857142857142855,
+  "tables_before": 16,
+  "tables_after": 20,
+  "all_visuals_increase_fraction": 0.30434782608695654,
+  "Q2_evidence_counts": {
+    "探索性/低稳定": 78,
+    "有限": 49,
+    "较充分": 23
+  },
+  "new_figure_explanations_sentences": "2–3 each",
+  "figures": {
+    "缺失分布图": "3ea6b93474c210ede2a3cf645215b73a3734292fb4052745e33f1dce65275f12",
+    "处理前后分布图": "972913eafe90bac46c3d0495f628b2ed5538667bd2dbe33b1f18e55eac2c6031",
+    "相关结构对比图": "92960323d6017979b2672deb8f1c1fe6e2b52b9a3fe754fe1d5feedde4914ea9"
+  }
+}

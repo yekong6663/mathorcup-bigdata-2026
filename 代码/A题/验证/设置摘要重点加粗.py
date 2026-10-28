@@ -19,11 +19,11 @@ def phrase_config():
 def apply_emphasis(root):
     active=False;paragraphs=[];hits=[];bold_count=0;total=0
     for p in root.findall('w:body/w:p',NS):
-        text=''.join(p.xpath('.//w:t/text()',namespaces=NS))
+        text=''.join(t.text or '' for t in p.iter(W+'t'))
         if text=='摘要':active=True;continue
         if text.startswith('关键词'):break
         if not active:continue
-        assert not p.xpath('.//w:hyperlink|.//w:fldChar|.//w:drawing',namespaces=NS)
+        assert not any(p.find('.//'+W+tag) is not None for tag in ['hyperlink','fldChar','drawing'])
         paragraphs.append(p);spans=[]
         for phrase in phrase_config():
             start=text.find(phrase)
@@ -35,7 +35,7 @@ def apply_emphasis(root):
         total+=len(text);bold_count+=sum(b-a for a,b in spans)
         offset=0
         for run in list(p.findall('w:r',NS)):
-            value=''.join(run.xpath('./w:t/text()',namespaces=NS))
+            value=''.join(t.text or '' for t in run.findall(W+'t'))
             if not value:continue
             assert all(child.tag in [W+'rPr',W+'t'] for child in run)
             cuts={0,len(value)}
@@ -57,7 +57,7 @@ def apply_emphasis(root):
                 new.append(pr);t=E.SubElement(new,W+'t');t.set('{http://www.w3.org/XML/1998/namespace}space','preserve');t.text=value[a:b]
                 run.addprevious(new)
             p.remove(run);offset+=len(value)
-        assert ''.join(p.xpath('.//w:t/text()',namespaces=NS))==text
+        assert ''.join(t.text or '' for t in p.iter(W+'t'))==text
     assert len(paragraphs)==5
     assert sorted(hits)==sorted(phrase_config())
     assert .08<bold_count/total<.30

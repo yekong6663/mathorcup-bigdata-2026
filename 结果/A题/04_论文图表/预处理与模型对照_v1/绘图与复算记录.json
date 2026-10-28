@@ -1,0 +1,48 @@
+{
+  "scope": "frozen_full_deployment_preprocessing_descriptive_only_not_CV_performance",
+  "n_beers": 250,
+  "n_features": 231,
+  "missing_before": 73,
+  "missing_rate_before": 0.0012640692640692641,
+  "missing_after": 0,
+  "clipped_cells": 962,
+  "clipped_fields": 231,
+  "variance_ddof": 0,
+  "correlation": {
+    "mean_absolute_change": 0.005292647852385066,
+    "maximum_absolute_change": 0.03851936320177696,
+    "fields": {
+      "AA": "amyl.acetate",
+      "HOP": "aroma_hops_sum",
+      "MP": "methylpyrazine",
+      "DA": "X2.3.butanedione",
+      "MB": "X3.methylbutanal",
+      "EI": "ethyl.isobutyrate",
+      "FUR": "furfural",
+      "PA": "phenylacetaldehyde",
+      "EN": "ethyl.nicotinate",
+      "EST": "esters_sum",
+      "ACID": "acids_sum",
+      "SUL": "sulfur_sum"
+    }
+  },
+  "selected_fields": [
+    "amyl.acetate",
+    "aroma_hops_sum",
+    "X2.methyltetrahydrofuran.3.one"
+  ],
+  "source_sha256": {
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/改进候选模型.joblib": "6fa5527651d5541317a550a87cabab0281b4d8f9f46004bab5fa8deb54e0f970",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/折外预测.npz": "e61f441d00f4e0f3bb507b427bb7a9472a0211d1250c9addc0d5155b72fb6873",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/折外索引.csv": "14678450f33e7a6eed06693f0d4463797c8f6d91c6032f4c60416a5c042c4612",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/场景汇总.csv": "1b49206b938088980f344a6223ecb46deb0a95547af536a10ed1523a7373db1b",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/全量训练选择.json": "c9e9ee8b392087fb7174367e41b3e786ede7ef46670f5cecf2263420756163ba"
+  },
+  "source_files_unchanged": true,
+  "models_retrained": false,
+  "comparison_protocol": "2 repeats x 5 outer folds; same saved identities; 45 targets; 5 scenarios",
+  "figure_count_before": 7,
+  "figure_count_after": 10,
+  "increase_fraction": 0.42857142857142855
+}

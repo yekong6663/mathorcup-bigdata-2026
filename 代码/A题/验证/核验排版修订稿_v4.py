@@ -32,7 +32,10 @@ def main():
             if t in expected:heads.append(t);chapter=t
             if chapter=='二、问题分析':analysis_drawings+=len(e.findall('.//w:drawing',NS))
             sty=e.find('w:pPr/w:pStyle',NS)
-            heading=sty is not None and sty.get(W+'val') in ['1','2','3','Heading1','Heading2','Heading3','TOC1','TOC2']
+            style_id=sty.get(W+'val') if sty is not None else ''
+            matched=styles.xpath('./w:style[@w:styleId=$value]/w:pPr/w:outlineLvl',namespaces=NS,value=style_id)
+            heading=(style_id in ['1','2','3','Heading1','Heading2','Heading3','TOC1','TOC2'] or
+                     bool(matched and int(matched[0].get(W+'val'))<=2))
             # Only ordinary prose paragraphs, excluding captions, fields and displayed mathematics.
             if t.strip() and not heading and not re.match(r'^(图\s*\d+|表\s*\d+-\d+)',t) and t not in ['摘要','目录'] and not t.startswith(('关键词','基于多输出回归')) and not e.findall('.//w:instrText',NS) and not e.findall('.//m:oMathPara',NS):
                 indent=e.find('w:pPr/w:ind',NS)
@@ -130,8 +133,35 @@ def main():
                     start,end=a,b
             if end-start>250:horizontal.append(end-start)
     assert horizontal and min(horizontal)>440,('窄表线',min(horizontal) if horizontal else None)
-    preview_pages={0,1,2,3,4,5,len(d)-1}
+    figure_captions=[t for t in captions if t.startswith('图')]
+    assert len(figure_captions)==10 and table_count==20
+    positions={}
+    for i in range(2,len(d)):
+        for label in ['六、问题一的建模与求解','七、问题二的建模与求解',
+                      '八、问题三的建模与求解','九、模型的评价、改进与推广']:
+            found=d[i].search_for(label)
+            if found and label not in positions:positions[label]=(i,found[0].y0)
+    chapter_spans={}
+    labels=list(positions)
+    for left,right in zip(labels,labels[1:]):
+        start,y0=positions[left];stop,y1=positions[right]
+        equivalent=(stop-start)+(y1-y0)/(d[start].rect.height-113.4)
+        assert equivalent>=2,(left,equivalent)
+        chapter_spans[left]={'physical_pages':[start+1,stop+1],
+                            'equivalent_text_area_pages':equivalent}
+    preview_pages={0,1,2,3,4,5,17,len(d)-1}
+    preview_pages.update(int(p.stem.rsplit('_',1)[1])-1 for p in OUT.glob('核验预览_*.png')
+                         if 1<=int(p.stem.rsplit('_',1)[1])<=len(d))
+    for i,page in enumerate(d):
+        if any(t in page.get_text() for t in ['图2 缺失分布图','图3 处理前后分布图','图4 相关结构对比图','6.7 同划分模型对比','6.8 训练侧参数选择记录']):preview_pages.add(i)
     for i in preview_pages:d[i].get_pixmap(matrix=fitz.Matrix(1.25,1.25)).save(OUT/f'核验预览_{i+1:02}.png')
+    montage=fitz.open();canvas=montage.new_page(width=1200,height=((len(d)+3)//4)*440)
+    for i,page in enumerate(d):
+        col,row=i%4,i//4
+        rect=fitz.Rect(col*300+5,row*440+5,(col+1)*300-5,(row+1)*440-18)
+        canvas.insert_image(rect,pixmap=page.get_pixmap(matrix=fitz.Matrix(.5,.5)))
+        canvas.insert_text((col*300+130,(row+1)*440-5),str(i+1),fontsize=9)
+    canvas.get_pixmap().save(OUT/'全篇预览.png')
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in [docx,pdf]}
     result=dict(status='passed',pages=len(d),body_pages=len(d)-2,abstract_and_keywords_only_page1=True,
         first_page_bottom_pt=last,first_page_usable_height_fill=(last-56.7)/(785.2-56.7),toc_page=2,
@@ -140,11 +170,17 @@ def main():
         prose_paragraphs_with_two_character_indent=indented,
         table_text_horizontal_and_vertical_center=True,
         analysis_mindmaps=analysis_drawings,
+        figures=len(figure_captions),modeling_chapter_page_spans=chapter_spans,
         abstract_bold_phrases=len(actual_hits),abstract_bold_characters=highlighted,
         abstract_bold_fraction=highlighted/abstract_chars,
         decorative_rules=0,forbidden_phrases=0,horizontal_table_rule_min_pt=min(horizontal),
         horizontal_table_rule_max_pt=max(horizontal),artifacts_sha256=hashes)
     (OUT/'实际PDF与结构核验.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
+    build=json.loads((OUT/'构建记录.json').read_text(encoding='utf8'))
+    build.update(status='verified_after_actual_Word_render',pdf_pages=len(d),body_pages=len(d)-2,
+        extension_sha256=hashlib.sha256((ROOT/'代码/A题/验证/补充论文图表与建模内容.py').read_bytes()).hexdigest(),
+        final_artifacts_sha256=hashes)
+    (OUT/'构建记录.json').write_text(json.dumps(build,ensure_ascii=False,indent=2),encoding='utf8')
     print(json.dumps({k:v for k,v in result.items() if k not in ['table_details','chapters','artifacts_sha256']},ensure_ascii=False))
 
 

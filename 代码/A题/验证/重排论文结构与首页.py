@@ -10,6 +10,7 @@ from docx.enum.style import WD_STYLE_TYPE
 from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
 from copy import deepcopy
 from 设置摘要重点加粗 import apply_emphasis,phrase_config
+from 补充论文图表与建模内容 import enhance
 
 ROOT=Path(__file__).resolve().parents[3]
 OUT=ROOT/'结果/A题/05_论文交付/排版修订_v4'
@@ -297,6 +298,7 @@ def main():
     text='# '+TITLE+'\n\n## 摘要\n\n'+abstract_markdown+'\n\n**关键词**：感官评分；缺失增强；化合物关联；风格生成；约束优化\n\n【目录插入位置】\n\n'+front+'\n\n'+middle+'\n\n'+Q3+'\n\n'+references
     text=re.sub(r'!\[([^\]]*)\]\(([^)]+)\)',lambda m:'!['+m[1]+']('+str((src.parent/m[2]).resolve()).replace('\\','/')+')' if not re.match(r'^[A-Za-z]:/',m[2]) else m[0],text)
     text=re.sub(r'(?<!!)\[([^\]]+)\]\(([^)]+)\)',lambda m:m[0] if m[2].startswith(('http:','https:')) else m[1],text)
+    text=enhance(text)
     # Assign concise captions to quantitative tables that previously had no title.
     lines=text.splitlines();named=[];chapter=0;counts={};in_table=False
     chapters={'五':5,'六':6,'七':7,'八':8}
