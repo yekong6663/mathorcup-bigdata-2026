@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "local_links": 23,
+  "code_syntax": 5,
+  "input_and_frozen_output_hashes_checked": 109,
+  "current_primary_unchanged": true,
+  "q1_q2_baseline_unchanged": true,
+  "report_sha256": "56a22824be459e0cd2d0cbf5f0ad68013c5e41276bd59d7359c747bc18509da2",
+  "checks_scope": "version_links_and_saved_numeric_certificates_not_new_external_validation"
+}

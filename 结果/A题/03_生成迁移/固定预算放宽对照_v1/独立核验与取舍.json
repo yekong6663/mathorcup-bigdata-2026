@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "units": 22,
+  "unique_beers": 11,
+  "prediction_values": 6600,
+  "prediction_max_error": 0.0,
+  "tree_leaf_checks": 44,
+  "certificate_intervals": 7190,
+  "original_budget_pass": 0,
+  "expanded_budget_pass": 22,
+  "geometric_improved": 22,
+  "margin_improved": 22,
+  "margin_worse": 0,
+  "tripel_score_mean": 0.13293728559578175,
+  "baseline_tripel_score_mean": 0.07088816463753471,
+  "tripel_units": 2,
+  "baseline_tripel_units": 2,
+  "tripel_unique_beers": 1,
+  "cost_mean": 0.05441252970162361,
+  "baseline_cost_mean": 0.036275019801088076,
+  "distance_reduction_mean": 0.5169265857689225,
+  "baseline_distance_reduction_mean": 0.5169265233143573,
+  "effect_gate_passed": false,
+  "role": "budget_tradeoff_only_primary_unchanged",
+  "judge_sha256": {
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r1f1.joblib": "37434a7a98a82925ca87b1d6722defa11fec32908421173536dcbfba93a0cdb8",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r1f2.joblib": "cb707d6b7e226713180cd36c5e2bf835d0e35b40c206cccb07904e0c996ecf0d",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r1f3.joblib": "b361943d65ef44e5a07b97fbcb108ce549eadd98491ed72eedeb435c4dfd530e",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r2f1.joblib": "5445f8004d5aec54642a58a43544d014d04e529656e9d5ef210f931aa8cebee6",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r2f2.joblib": "959bffddbc6f66bc232df0a7fba502348ded9d5b5c5b2a4ff2f536822ab5cb0c",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r2f3.joblib": "4c5ede5228a7f0041e7e2b8bd70cef79259cec80d0242f0cdaface1977c480c3"
+  },
+  "verifier_sha256": "c633cd3f5f5dc82ba8f6d87c3d75f7cf8ac2eefe1fc4f96035b5987293a3d15e",
+  "physical_evidence_added": false,
+  "physical_unknowns": 44,
+  "artifacts": {
+    "冻结诊断与成本.csv": "c1661ba685ce44d06397e0338ffaa9cebb2c2888dee15a99b8dcc4d50dd850e8",
+    "固定门槛验收.csv": "4a66f90a2eb807a9c2f719f767321f8d59a864755bc4afaf1613293f3abdf6c4",
+    "同谱50维画像.csv": "6a208d16c2c5c951a0dae4af1154fe295554b85e1d465ce3c852c331cf149d77"
+  }
+}

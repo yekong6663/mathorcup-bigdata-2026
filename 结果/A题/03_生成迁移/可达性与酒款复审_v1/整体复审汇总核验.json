@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "q1_q2_frozen_files": 11,
+  "current_primary_artifacts": 9,
+  "primary_replaced": false,
+  "budget_comparison_effect_gate": false,
+  "embedded_figure_title": false,
+  "code_sha256": "f7893695bea7e5ba436205f2bf07b0f40aaae1621d8336213a847632b2e98f87",
+  "artifacts": {
+    "固定版本复核.csv": "fd28de25923b70b08029f2822301e34331ebb2dd5140f29befe0ce206eddf516",
+    "三问题意与执行链核查.csv": "9f74df0c58f0d1d5780c649548055b9e2a315a521d3170c2a7b878176123eb92",
+    "预算取舍绘图数据.csv": "8e814cbabe835948aa32945003ecbfe2a73b6b47ed20a3cec3f354e1efc96cbb",
+    "预算取舍图.png": "498f0b9ab3c140b42ad96ade0612f234c3c1734cfe6c3e847a7cf2422d391c45",
+    "预算取舍图.svg": "ad9f5813a9f284386ff3aab21b1227b8625e6a6b7b1d2814654e8857444d8423"
+  }
+}

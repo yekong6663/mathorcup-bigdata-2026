@@ -1,0 +1,6 @@
+﻿criterion,passed
+all_modified_hard_conditions,True
+geometric_ge11,True
+diagnostic_margin_ge11,True
+score_mean_not_decrease,True
+tripel_unique_beers_increase,False
