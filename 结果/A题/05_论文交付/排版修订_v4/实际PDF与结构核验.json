@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "pages": 25,
-  "body_pages": 23,
+  "pages": 27,
+  "body_pages": 25,
   "abstract_and_keywords_only_page1": true,
   "first_page_bottom_pt": 719.0209350585938,
   "first_page_usable_height_fill": 0.9091570831277882,
@@ -122,34 +122,34 @@
     }
   ],
   "native_symbol_rows": 17,
-  "captions_centered": 29,
+  "captions_centered": 33,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 164,
+  "prose_paragraphs_with_two_character_indent": 168,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
-  "figures": 10,
+  "figures": 14,
   "modeling_chapter_page_spans": {
     "六、问题一的建模与求解": {
       "physical_pages": [
         9,
         15
       ],
-      "equivalent_text_area_pages": 5.572654119889061
+      "equivalent_text_area_pages": 5.9138527271209185
     },
     "七、问题二的建模与求解": {
       "physical_pages": [
         15,
-        20
+        21
       ],
-      "equivalent_text_area_pages": 5.359152839643704
+      "equivalent_text_area_pages": 5.712362059094251
     },
     "八、问题三的建模与求解": {
       "physical_pages": [
-        20,
-        24
+        21,
+        26
       ],
-      "equivalent_text_area_pages": 3.640847160356296
+      "equivalent_text_area_pages": 4.946439333673892
     }
   },
   "preview_images_generated": false,
@@ -161,7 +161,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "56096f75c9e30c060948ea7f18ac7b19dcfa67fac97fc06f3b74e9d32fe73c3a",
-    "A2603529_排版修订稿.pdf": "0165b9ef139426b605f006755c27c81e21e5e148506dd6c0da0964a10cf621ad"
+    "A2603529_排版修订稿.docx": "abe8be08699c802d5e9f446838d3dabd101ca5860432689f65a083a07de95c57",
+    "A2603529_排版修订稿.pdf": "83758054d216c8e8d5face0e76daaa21798f75eb824db31d16afcd9173861362"
   }
 }

@@ -11,6 +11,8 @@ from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
 from copy import deepcopy
 from 设置摘要重点加粗 import apply_emphasis,phrase_config
 from 补充论文图表与建模内容 import enhance
+from 补充三问结果图正文 import enhance_results
+from 润色论文方法依据 import revise
 
 ROOT=Path(__file__).resolve().parents[3]
 OUT=ROOT/'结果/A题/05_论文交付/排版修订_v4'
@@ -126,7 +128,7 @@ R(x)=\begin{cases}x,&x\in C,\\P(x),&x\notin C.\end{cases}
 
 ## 8.2 生成谱检验与感官画像
 
-采用边缘Wasserstein距离、投影距离、相关结构误差和协方差距离比较生成谱与留出样本，并辅以支持域、复制率及局部方差检查。20个固定种子下，新修正相对原强制投影在投影距离、相关误差和协方差误差上的改善均为20/20；边缘距离改善次数分别为Tripel 13/20、Kriek 19/20、Lambic 7/20。
+采用边缘Wasserstein距离、投影距离、相关结构误差和协方差距离比较生成谱与留出样本，并辅以支持域、复制率及局部方差检查。在20组固定随机重复中，当前生成谱相对同预算训练样本重采样的投影距离、相关误差和协方差误差改善均为20/20；边缘距离改善次数分别为Tripel 13/20、Kriek 19/20、Lambic 7/20。
 
 同一训练划分的原量表PLS预测器将每条谱映射为50维感官画像：
 
@@ -299,6 +301,8 @@ def main():
     text=re.sub(r'!\[([^\]]*)\]\(([^)]+)\)',lambda m:'!['+m[1]+']('+str((src.parent/m[2]).resolve()).replace('\\','/')+')' if not re.match(r'^[A-Za-z]:/',m[2]) else m[0],text)
     text=re.sub(r'(?<!!)\[([^\]]+)\]\(([^)]+)\)',lambda m:m[0] if m[2].startswith(('http:','https:')) else m[1],text)
     text=enhance(text)
+    text=enhance_results(text)
+    text=revise(text)
     # Assign concise captions to quantitative tables that previously had no title.
     lines=text.splitlines();named=[];chapter=0;counts={};in_table=False
     chapters={'五':5,'六':6,'七':7,'八':8}

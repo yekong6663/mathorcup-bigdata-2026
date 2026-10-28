@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "pages": 27,
+  "body_pages": 25,
+  "figures": {
+    "等级混淆图": {
+      "physical_page": 14,
+      "image_rectangle_pt": [
+        73.7249984741211,
+        233.6999969482422,
+        521.5150146484375,
+        443.1499938964844
+      ],
+      "caption_same_page": true
+    },
+    "重要性一致图": {
+      "physical_page": 19,
+      "image_rectangle_pt": [
+        73.7249984741211,
+        212.19996643066406,
+        521.5549926757812,
+        416.2499694824219
+      ],
+      "caption_same_page": true
+    },
+    "生成质量对比图": {
+      "physical_page": 22,
+      "image_rectangle_pt": [
+        73.7249984741211,
+        193.69998168945312,
+        521.5650024414062,
+        488.4999694824219
+      ],
+      "caption_same_page": true
+    },
+    "风格画像对照图": {
+      "physical_page": 23,
+      "image_rectangle_pt": [
+        73.7249984741211,
+        56.69999694824219,
+        521.5750122070312,
+        307.489990234375
+      ],
+      "caption_same_page": true
+    }
+  },
+  "preview_images_generated": false
+}

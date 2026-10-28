@@ -81,6 +81,7 @@ def main():
     alltext=text(body)
     banned=['本文的处理对象限定为','本稿状态','假设的必要条件与例外处理','赛题要求','题面明文要求']
     assert not [s for s in banned if s in alltext]
+    assert not re.search(r'(?:实现依据|根据文献|依据文献|参照文献)\s*[\[【]|依据\s*[\[【]\s*\d',alltext)
     phrases=json.loads((ROOT/'代码/A题/配置/摘要重点加粗.json').read_text(encoding='utf8'))['phrases']
     active=False;highlighted=0;abstract_chars=0;actual_hits=[]
     for p in body.findall('w:p',NS):
@@ -134,7 +135,7 @@ def main():
             if end-start>250:horizontal.append(end-start)
     assert horizontal and min(horizontal)>440,('窄表线',min(horizontal) if horizontal else None)
     figure_captions=[t for t in captions if t.startswith('图')]
-    assert len(figure_captions)==10 and table_count==20
+    assert len(figure_captions)==14 and table_count==20
     positions={}
     for i in range(2,len(d)):
         for label in ['六、问题一的建模与求解','七、问题二的建模与求解',
@@ -168,6 +169,8 @@ def main():
     build.update(status='verified_after_actual_Word_render',pdf_pages=len(d),body_pages=len(d)-2,
         preview_images_generated=False,
         extension_sha256=hashlib.sha256((ROOT/'代码/A题/验证/补充论文图表与建模内容.py').read_bytes()).hexdigest(),
+        results_extension_sha256=hashlib.sha256((ROOT/'代码/A题/验证/补充三问结果图正文.py').read_bytes()).hexdigest(),
+        method_rationale_revision_sha256=hashlib.sha256((ROOT/'代码/A题/验证/润色论文方法依据.py').read_bytes()).hexdigest(),
         final_artifacts_sha256=hashes)
     (OUT/'构建记录.json').write_text(json.dumps(build,ensure_ascii=False,indent=2),encoding='utf8')
     print(json.dumps({k:v for k,v in result.items() if k not in ['table_details','chapters','artifacts_sha256']},ensure_ascii=False))

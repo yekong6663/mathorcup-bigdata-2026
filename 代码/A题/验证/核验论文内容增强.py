@@ -60,7 +60,7 @@ def main():
     assert selected=='aug_ridge100'
     md=(ROOT/'文档/04_写作与图表/论文排版内容_v4.md').read_text('utf8')
     figures=re.findall(r'^\*\*图(\d+)\s+([^\n]+)\*\*',md,re.M)
-    assert [int(n) for n,_ in figures]==list(range(1,11)),figures
+    assert len(figures)>=10 and [int(n) for n,_ in figures]==list(range(1,len(figures)+1)),figures
     for number,name in figures[1:4]:
         tail=md.split('**图'+number+'　'+name+'**',1)[1].lstrip()
         paragraph=tail.split('\n\n',1)[0]
@@ -75,7 +75,7 @@ def main():
         preprocessing_shape=list(X.shape),statistic_fields_checked=len(st),variance_ddof=0,
         correlation_pairs_independently_recomputed=66,same_protocol_comparisons=len(errors),
         maximum_mae_recalculation_difference=max(errors),full_training_selection=selected,
-        added_figures=3,figures_before=7,figures_after=10,figure_increase_fraction=3/7,
+        added_figures=3,figures_before=7,figures_after=10,figure_increase_fraction=3/7,current_paper_figures=len(figures),
         tables_before=16,tables_after=tables,all_visuals_increase_fraction=(10+tables)/(7+16)-1,
         Q2_evidence_counts=counts,
         new_figure_explanations_sentences='2–3 each',

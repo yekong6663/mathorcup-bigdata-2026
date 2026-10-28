@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "revised_passages": 10,
+  "equations_unchanged": true,
+  "tables_unchanged": true,
+  "images_unchanged": true,
+  "reference_list_unchanged": true,
+  "normal_citations_preserved": [
+    3,
+    4,
+    6
+  ],
+  "source_only_rationale_phrases_found": 0,
+  "preview_images_generated": false
+}

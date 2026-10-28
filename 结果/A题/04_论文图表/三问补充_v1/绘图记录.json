@@ -1,0 +1,158 @@
+{
+  "confusion": {
+    "baseline": {
+      "tail_correct": 98,
+      "tail_total": 728
+    },
+    "selected": {
+      "tail_correct": 152,
+      "tail_total": 728
+    }
+  },
+  "importance": {
+    "targets": 50,
+    "spearman_median": 0.6282034794412887,
+    "jaccard_median": 0.5,
+    "no_intersection": 1
+  },
+  "generation": {
+    "resample_Tripel_marginal_wasserstein": {
+      "improved_seeds": 13,
+      "mean_change_percent": -1.7564424199899733
+    },
+    "acid_repaired_Tripel_marginal_wasserstein": {
+      "improved_seeds": 7,
+      "mean_change_percent": 0.0030992868992441025
+    },
+    "resample_Kriek_marginal_wasserstein": {
+      "improved_seeds": 19,
+      "mean_change_percent": -0.4198221972032689
+    },
+    "acid_repaired_Kriek_marginal_wasserstein": {
+      "improved_seeds": 0,
+      "mean_change_percent": 0.009129308228762456
+    },
+    "resample_Lambic_marginal_wasserstein": {
+      "improved_seeds": 7,
+      "mean_change_percent": 0.37485412910217786
+    },
+    "acid_repaired_Lambic_marginal_wasserstein": {
+      "improved_seeds": 18,
+      "mean_change_percent": -0.011581871812397226
+    },
+    "resample_Tripel_projection_wasserstein": {
+      "improved_seeds": 20,
+      "mean_change_percent": -7.239185226190822
+    },
+    "acid_repaired_Tripel_projection_wasserstein": {
+      "improved_seeds": 1,
+      "mean_change_percent": 0.020903538687199186
+    },
+    "resample_Kriek_projection_wasserstein": {
+      "improved_seeds": 20,
+      "mean_change_percent": -0.3262240193062821
+    },
+    "acid_repaired_Kriek_projection_wasserstein": {
+      "improved_seeds": 4,
+      "mean_change_percent": 0.0009468130551909537
+    },
+    "resample_Lambic_projection_wasserstein": {
+      "improved_seeds": 20,
+      "mean_change_percent": -4.205284925573103
+    },
+    "acid_repaired_Lambic_projection_wasserstein": {
+      "improved_seeds": 9,
+      "mean_change_percent": 0.004229563275116033
+    },
+    "resample_Tripel_common_pair_spearman_mae": {
+      "improved_seeds": 20,
+      "mean_change_percent": -8.464050323902654
+    },
+    "acid_repaired_Tripel_common_pair_spearman_mae": {
+      "improved_seeds": 6,
+      "mean_change_percent": 0.0039557391179684265
+    },
+    "resample_Kriek_common_pair_spearman_mae": {
+      "improved_seeds": 20,
+      "mean_change_percent": -7.108790217411024
+    },
+    "acid_repaired_Kriek_common_pair_spearman_mae": {
+      "improved_seeds": 3,
+      "mean_change_percent": 0.0044681678189312235
+    },
+    "resample_Lambic_common_pair_spearman_mae": {
+      "improved_seeds": 20,
+      "mean_change_percent": -8.25442597246193
+    },
+    "acid_repaired_Lambic_common_pair_spearman_mae": {
+      "improved_seeds": 8,
+      "mean_change_percent": 0.002303315189906008
+    },
+    "resample_Tripel_covariance_relative_frobenius": {
+      "improved_seeds": 20,
+      "mean_change_percent": -31.85466029990552
+    },
+    "acid_repaired_Tripel_covariance_relative_frobenius": {
+      "improved_seeds": 0,
+      "mean_change_percent": 0.004492035087324542
+    },
+    "resample_Kriek_covariance_relative_frobenius": {
+      "improved_seeds": 20,
+      "mean_change_percent": -11.399960240143207
+    },
+    "acid_repaired_Kriek_covariance_relative_frobenius": {
+      "improved_seeds": 2,
+      "mean_change_percent": 0.002250672354259242
+    },
+    "resample_Lambic_covariance_relative_frobenius": {
+      "improved_seeds": 20,
+      "mean_change_percent": -10.426621344483674
+    },
+    "acid_repaired_Lambic_covariance_relative_frobenius": {
+      "improved_seeds": 2,
+      "mean_change_percent": 0.001388699474009214
+    }
+  },
+  "portrait": {
+    "unique_beers": {
+      "Tripel": 28,
+      "Kriek": 10,
+      "Lambic": 11
+    },
+    "displayed_targets": [
+      "A_malt_all",
+      "A_hops_all",
+      "A_esters_all",
+      "acidity",
+      "bitternes",
+      "alcohol",
+      "body",
+      "co2"
+    ],
+    "all_targets": 50,
+    "mixture_mean_absolute_gap_all50": {
+      "Tripel": 0.09753028261996238,
+      "Kriek": 0.15680367761152755,
+      "Lambic": 0.13215088216798132
+    },
+    "quantile_definition": "left_inverse_of_weighted_empirical_CDF",
+    "quantiles_are_confidence_intervals": false
+  },
+  "source_sha256": {
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/折外预测.npz": "e61f441d00f4e0f3bb507b427bb7a9472a0211d1250c9addc0d5155b72fb6873",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/折外索引.csv": "14678450f33e7a6eed06693f0d4463797c8f6d91c6032f4c60416a5c042c4612",
+    "结果/A题/01_感官评分/缺失与尾部改进_v1/逐等级指标.csv": "4c73e9ed66f9c6dde2336bdb554702042de6838e6d7b60d5fb9982a3e342f0e6",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/两种重要性口径对照.csv": "21b1f053e686acdc0e6466056a38593a196b71a927623f13f10d37d6ed800f24",
+    "结果/A题/03_生成迁移/最小改动酸类对照_v1/全部种子对照.csv": "a4627015d1f25f80e419e95896ad2d24e338a6bb1ecc9cc17fa8bf361662fd48",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/全部种子分布与多样性.csv": "597b5d80ec4784ffc84a748eb65f83e5125b8b37bf654e89b3880b8fa5b6dfa9",
+    "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/修正谱原量表预测.npz": "5e2c16c0b4a6446b1c621e9abffc2bf8740b213760f34b739847b971ad3ca632",
+    "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/谱与画像对应索引.csv": "fe535e586269cb4d8b64598894a477c4416b70599f7d03a958582e556d02a36f",
+    "结果/A题/03_生成迁移/画像误差分解_v1/真实留出预测.csv": "5889dab21f113c91d08a3a2cb78e483211bf78480d61e9ae3e50dcdfe3bd2998",
+    "结果/A题/03_生成迁移/画像误差分解_v1/逐折逐目标分解.csv": "bcfcdc1ed40f9e182f4da78d83e4b825b06fc8e7f20beae609f3b10e399ac641"
+  },
+  "source_files_unchanged": true,
+  "models_retrained": false,
+  "preview_images_generated": false,
+  "figure_count": 4,
+  "code_sha256": "743987e995f5a0c9a1ad1cb5d7f1993e95aff6ffde6a877415ed049ddf98b209"
+}

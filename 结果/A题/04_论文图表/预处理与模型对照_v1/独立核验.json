@@ -17,6 +17,7 @@
   "figures_before": 7,
   "figures_after": 10,
   "figure_increase_fraction": 0.42857142857142855,
+  "current_paper_figures": 14,
   "tables_before": 16,
   "tables_after": 20,
   "all_visuals_increase_fraction": 0.30434782608695654,

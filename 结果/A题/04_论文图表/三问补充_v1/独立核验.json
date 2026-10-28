@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "input_hashes_unchanged": 10,
+  "frozen_Q1_Q2_artifacts_unchanged": 11,
+  "confusion_cells_checked": 98,
+  "importance_targets_checked": 50,
+  "seed_metric_comparisons_checked": 480,
+  "maximum_generation_recalculation_difference": 5.728750807065808e-14,
+  "portrait_dimensions_checked": 150,
+  "real_beers_by_style": {
+    "Tripel": 28,
+    "Kriek": 10,
+    "Lambic": 11
+  },
+  "quantiles_are_confidence_intervals": false,
+  "reference_method_misstatement_corrected": true,
+  "models_retrained": false,
+  "preview_images_generated": false,
+  "paper_figures": 14,
+  "figures_sha256": {
+    "生成质量对比图.png": "d9c05b418fa9427a07ed55c18b08affb3e2629b32a089d503ff11faf9b89a46b",
+    "等级混淆图.png": "9cf541cc5b410e7f24332e299580dc7b560ed1fa89e660304b1281c90b6daff4",
+    "重要性一致图.png": "3673574d870ff4a5455bcf1dea0d19bb770aac468a37a8fbd2d6f2fa9fad1d93",
+    "风格画像对照图.png": "a0295bfc019ba659baddc1a1a4e43bd90a64f287e9314c1b10cde24147c1b4c8"
+  }
+}
