@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="662.4pt" height="223.2pt" viewBox="0 0 662.4 223.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 223.2
+L 662.4 223.2
+L 662.4 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 234.869988 136.989
+L 427.530012 136.989
+Q 435.085307 136.989 435.085307 129.0375
+L 435.085307 85.30425
+Q 435.085307 77.35275 427.530012 77.35275
+L 234.869988 77.35275
+Q 227.314693 77.35275 227.314693 85.30425
+L 227.314693 129.0375
+Q 227.314693 136.989 234.869988 136.989
+z
+" clip-path="url(#p5c50a03a84)" style="fill: #eef3f8; stroke: #49677f; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 23.951335 92.593125
+L 207.16724 92.593125
+Q 213.463319 92.593125 213.463319 85.966875
+L 213.463319 19.04175
+Q 213.463319 12.4155 207.16724 12.4155
+L 23.951335 12.4155
+Q 17.655255 12.4155 17.655255 19.04175
+L 17.655255 85.966875
+Q 17.655255 92.593125 23.951335 92.593125
+z
+" clip-path="url(#p5c50a03a84)" style="fill: #ffffff; stroke: #377eba; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 227.314422 105.168604
+Q 227.098718 78.592899 215.601923 54.631579
+" clip-path="url(#p5c50a03a84)" style="fill: none; stroke: #377eba; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 455.23276 92.593125
+L 638.448665 92.593125
+Q 644.744745 92.593125 644.744745 85.966875
+L 644.744745 19.04175
+Q 644.744745 12.4155 638.448665 12.4155
+L 455.23276 12.4155
+Q 448.936681 12.4155 448.936681 19.04175
+L 448.936681 85.966875
+Q 448.936681 92.593125 455.23276 92.593125
+z
+" clip-path="url(#p5c50a03a84)" style="fill: #ffffff; stroke: #d85b55; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 435.96581 105.372597
+Q 447.462058 81.41115 447.677215 54.835318
+" clip-path="url(#p5c50a03a84)" style="fill: none; stroke: #d85b55; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 23.951335 208.5525
+L 207.16724 208.5525
+Q 213.463319 208.5525 213.463319 201.92625
+L 213.463319 135.001125
+Q 213.463319 128.374875 207.16724 128.374875
+L 23.951335 128.374875
+Q 17.655255 128.374875 17.655255 135.001125
+L 17.655255 201.92625
+Q 17.655255 208.5525 23.951335 208.5525
+z
+" clip-path="url(#p5c50a03a84)" style="fill: #ffffff; stroke: #42966b; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 226.481526 108.987198
+Q 214.067075 136.562834 214.668706 166.798152
+" clip-path="url(#p5c50a03a84)" style="fill: none; stroke: #42966b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 455.23276 208.5525
+L 638.448665 208.5525
+Q 644.744745 208.5525 644.744745 201.92625
+L 644.744745 135.001125
+Q 644.744745 128.374875 638.448665 128.374875
+L 455.23276 128.374875
+Q 448.936681 128.374875 448.936681 135.001125
+L 448.936681 201.92625
+Q 448.936681 208.5525 455.23276 208.5525
+z
+" clip-path="url(#p5c50a03a84)" style="fill: #ffffff; stroke: #d4a72c; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 435.031464 109.168448
+Q 434.429989 139.403734 446.844596 166.979338
+" clip-path="url(#p5c50a03a84)" style="fill: none; stroke: #d4a72c; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle" x="331.2" y="111.429664" transform="rotate(-0 331.2 111.429664)">风格生成与受约束迁移</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #377eba" x="115.559287" y="38.92473" transform="rotate(-0 115.559287 38.92473)">条件生成</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'SimSun'" transform="translate(61.559287 61.165512)">风格分布与低维结构</text>
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'SimSun'" transform="translate(67.559287 77.008676)">酸类经验关系修正</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #d85b55" x="546.840713" y="38.89934" transform="rotate(-0 546.840713 38.89934)">感官画像</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'SimSun'" transform="translate(510.840713 61.235824)">同谱50维预测</text>
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'SimSun'" transform="translate(498.840713 77.008676)">真实留出误差检验</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #42966b" x="115.559287" y="154.858715" transform="rotate(-0 115.559287 154.858715)">风格迁移</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'SimSun'" transform="translate(61.559287 177.148324)">目标与竞争风格中心</text>
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'SimSun'" transform="translate(61.559287 192.968051)">预算及缺陷响应约束</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #d4a72c" x="546.840713" y="154.858715" transform="rotate(-0 546.840713 154.858715)">结果检验</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'SimSun'" transform="translate(492.840713 177.148324)">支持域与跨模型响应</text>
+    <text style="font-size: 12px; font-family: 'Times New Roman', 'SimSun'" transform="translate(492.840713 192.921176)">逐源对照及物理账本</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5c50a03a84">
+   <rect x="13.248" y="4.464" width="635.904" height="212.04"/>
+  </clipPath>
+ </defs>
+</svg>

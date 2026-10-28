@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "pages": 19,
+  "body_pages": 17,
+  "abstract_and_keywords_only_page1": true,
+  "first_page_bottom_pt": 719.0209350585938,
+  "first_page_usable_height_fill": 0.9091570831277882,
+  "toc_page": 2,
+  "chapters": [
+    "一、问题重述",
+    "二、问题分析",
+    "三、模型假设",
+    "四、符号说明",
+    "五、数据预处理",
+    "六、问题一的建模与求解",
+    "七、问题二的建模与求解",
+    "八、问题三的建模与求解",
+    "九、模型的评价、改进与推广",
+    "十、参考文献"
+  ],
+  "tables": 16,
+  "table_details": [
+    {
+      "chapter": "四、符号说明",
+      "columns": 2,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "五、数据预处理",
+      "columns": 5,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "五、数据预处理",
+      "columns": 3,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "五、数据预处理",
+      "columns": 3,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "五、数据预处理",
+      "columns": 5,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "六、问题一的建模与求解",
+      "columns": 7,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "六、问题一的建模与求解",
+      "columns": 3,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "七、问题二的建模与求解",
+      "columns": 2,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "七、问题二的建模与求解",
+      "columns": 4,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "七、问题二的建模与求解",
+      "columns": 4,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "七、问题二的建模与求解",
+      "columns": 3,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "七、问题二的建模与求解",
+      "columns": 2,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "七、问题二的建模与求解",
+      "columns": 4,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "七、问题二的建模与求解",
+      "columns": 3,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "八、问题三的建模与求解",
+      "columns": 4,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "八、问题三的建模与求解",
+      "columns": 3,
+      "width_twips": 9072
+    }
+  ],
+  "native_symbol_rows": 17,
+  "captions_centered": 24,
+  "caption_font_pt": 9.5,
+  "body_font_pt": 10.5,
+  "prose_paragraphs_with_two_character_indent": 118,
+  "decorative_rules": 0,
+  "forbidden_phrases": 0,
+  "horizontal_table_rule_min_pt": 453.6659927368164,
+  "horizontal_table_rule_max_pt": 453.6760025024414,
+  "artifacts_sha256": {
+    "A2603529_排版修订稿.docx": "15dbe5a6c7133cdbe8470903292a5487c484dcec66d2b00b27349809e613424b",
+    "A2603529_排版修订稿.pdf": "c0257fa6107e8644c7c4af3787c0d7bbecababa36603a58df9843538084ae260"
+  }
+}

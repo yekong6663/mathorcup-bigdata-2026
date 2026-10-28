@@ -1,0 +1,13 @@
+{
+  "source_markdown": "文档/04_写作与图表/论文排版内容_v1.md",
+  "source_sha256": "63eb1ea6db0280291f0469f60d3dbe2bfc9b65929edd9700df79df025dc42cbb",
+  "markdown": "文档/04_写作与图表/论文排版内容_v4.md",
+  "target": "结果/A题/05_论文交付/排版修订_v4/A2603529_排版修订稿.docx",
+  "abstract_characters": 1085,
+  "tables": 16,
+  "images": 9,
+  "body_font_pt": 10.5,
+  "caption_font_pt": 9.5,
+  "table_width_twips": 9072,
+  "status": "awaiting_actual_Word_render"
+}

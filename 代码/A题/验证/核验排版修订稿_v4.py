@@ -1,0 +1,118 @@
+"""核对实际PDF分页、表格宽度、公式符号及前几章结构。"""
+from pathlib import Path
+from zipfile import ZipFile
+import json,re,hashlib
+from lxml import etree as E
+import fitz
+
+ROOT=Path(__file__).resolve().parents[3]
+OUT=ROOT/'结果/A题/05_论文交付/排版修订_v4'
+NS={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main',
+    'm':'http://schemas.openxmlformats.org/officeDocument/2006/math'}
+W='{'+NS['w']+'}'
+
+
+def text(e):return ''.join(e.xpath('.//w:t/text()',namespaces=NS))
+
+
+def main():
+    docx=OUT/'A2603529_排版修订稿.docx';pdf=OUT/'A2603529_排版修订稿.pdf'
+    with ZipFile(docx) as z:
+        root=E.fromstring(z.read('word/document.xml'))
+        styles=E.fromstring(z.read('word/styles.xml'))
+        headers=[E.fromstring(z.read(p)) for p in z.namelist() if re.match(r'word/header\d+\.xml$',p)]
+    body=root.find('w:body',NS)
+    expected=['一、问题重述','二、问题分析','三、模型假设','四、符号说明','五、数据预处理',
+        '六、问题一的建模与求解','七、问题二的建模与求解','八、问题三的建模与求解',
+        '九、模型的评价、改进与推广','十、参考文献']
+    heads=[];chapter='';table_count=0;captions=[];symbols=None;table_details=[];indented=0
+    for e in body:
+        if e.tag==W+'p':
+            t=text(e)
+            if t in expected:heads.append(t);chapter=t
+            sty=e.find('w:pPr/w:pStyle',NS)
+            heading=sty is not None and sty.get(W+'val') in ['1','2','3','Heading1','Heading2','Heading3','TOC1','TOC2']
+            # Only ordinary prose paragraphs, excluding captions, fields and displayed mathematics.
+            if t.strip() and not heading and not re.match(r'^(图\s*\d+|表\s*\d+-\d+)',t) and t not in ['摘要','目录'] and not t.startswith(('关键词','基于多输出回归')) and not e.findall('.//w:instrText',NS) and not e.findall('.//m:oMathPara',NS):
+                indent=e.find('w:pPr/w:ind',NS)
+                assert indent is not None and indent.get(W+'firstLineChars')=='200',t[:80]
+                indented+=1
+            if re.match(r'^(图\s*\d+|表\s*\d+-\d+)',t):
+                align=e.find('w:pPr/w:jc',NS);assert align is not None and align.get(W+'val')=='center',t
+                sizes=[int(s.get(W+'val')) for s in e.findall('.//w:sz',NS)]
+                assert sizes and max(sizes)<=19,t
+                captions.append(t)
+        elif e.tag==W+'tbl':
+            assert chapter not in [expected[k] for k in [0,1,2,8,9]],chapter
+            table_count+=1;pr=e.find('w:tblPr',NS);width=pr.find('w:tblW',NS)
+            assert (width.get(W+'type')=='pct' and int(width.get(W+'w'))==5000) or (width.get(W+'type')=='dxa' and abs(int(width.get(W+'w'))-9072)<5)
+            cols=e.findall('w:tblGrid/w:gridCol',NS)
+            assert abs(sum(int(c.get(W+'w')) for c in cols)-9072)<12
+            borders=pr.find('w:tblBorders',NS)
+            for edge in ['left','right','insideV','insideH']:
+                b=borders.find('w:'+edge,NS);assert b is None or b.get(W+'val') in ['nil','none']
+            for edge in ['top','bottom']:
+                assert borders.find('w:'+edge,NS).get(W+'val')=='single'
+            if chapter==expected[3]:symbols=e
+            table_details.append(dict(chapter=chapter,columns=len(cols),width_twips=sum(int(c.get(W+'w')) for c in cols)))
+    assert heads==expected,heads
+    assert symbols is not None
+    symrows=symbols.findall('w:tr',NS)
+    assert len(symrows)==18
+    for row in symrows[1:]:
+        cells=row.findall('w:tc',NS);assert len(cells)==2
+        assert len(cells[0].findall('.//m:oMath',NS))==1
+        assert not ''.join(cells[0].xpath('.//w:t/text()',namespaces=NS)).replace('\u200b','').strip()
+        # OMML variables are italic unless explicitly marked plain.
+        for sty in cells[0].findall('.//m:sty',NS):assert sty.get('{'+NS['m']+'}val')!='p'
+    assert not root.findall('.//w:pBdr',NS) and not root.findall('.//w:pgBorders',NS)
+    assert not any(h.findall('.//w:pBdr',NS) for h in headers)
+    alltext=text(body)
+    banned=['本文的处理对象限定为','本稿状态','假设的必要条件与例外处理','赛题要求','题面明文要求']
+    assert not [s for s in banned if s in alltext]
+    d=fitz.open(pdf);page0=d[0].get_text();page1=d[1].get_text()
+    assert '关键词' in page0 and '摘要' in page0
+    assert '目录' in page1 and '关键词' not in page1
+    assert '一、问题重述' in d[2].get_text()
+    assert '基于多输出回归' not in page1, '题名不应收进目录'
+    blocks=d[0].get_text('blocks');last=max(b[3] for b in blocks if b[4].strip())
+    assert 700<=last<=785,('首页内容占用',last)
+    assert len(d)-2<=30
+    # Whole PDF geometry: all quantitative table rules should span the same text width.
+    horizontal=[]
+    for page in d:
+        segments={}
+        for draw in page.get_drawings():
+            for item in draw['items']:
+                if item[0]=='l':
+                    a,b=item[1:]
+                    if abs(a.y-b.y)<.3:
+                        segments.setdefault(round(a.y,1),[]).append((min(a.x,b.x),max(a.x,b.x)))
+                elif item[0]=='re':
+                    r=item[1]
+                    if r.height<1.5 and r.width>2:
+                        segments.setdefault(round(r.y0,1),[]).append((r.x0,r.x1))
+        for pieces in segments.values():
+            pieces.sort();start,end=pieces[0]
+            for a,b in pieces[1:]:
+                if a<=end+2:end=max(end,b)
+                else:
+                    if end-start>250:horizontal.append(end-start)
+                    start,end=a,b
+            if end-start>250:horizontal.append(end-start)
+    assert horizontal and min(horizontal)>440,('窄表线',min(horizontal) if horizontal else None)
+    preview_pages={0,1,2,3,4,5,len(d)-1}
+    for i in preview_pages:d[i].get_pixmap(matrix=fitz.Matrix(1.25,1.25)).save(OUT/f'核验预览_{i+1:02}.png')
+    hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in [docx,pdf]}
+    result=dict(status='passed',pages=len(d),body_pages=len(d)-2,abstract_and_keywords_only_page1=True,
+        first_page_bottom_pt=last,first_page_usable_height_fill=(last-56.7)/(785.2-56.7),toc_page=2,
+        chapters=heads,tables=table_count,table_details=table_details,native_symbol_rows=17,
+        captions_centered=len(captions),caption_font_pt=9.5,body_font_pt=10.5,
+        prose_paragraphs_with_two_character_indent=indented,
+        decorative_rules=0,forbidden_phrases=0,horizontal_table_rule_min_pt=min(horizontal),
+        horizontal_table_rule_max_pt=max(horizontal),artifacts_sha256=hashes)
+    (OUT/'实际PDF与结构核验.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
+    print(json.dumps({k:v for k,v in result.items() if k not in ['table_details','chapters','artifacts_sha256']},ensure_ascii=False))
+
+
+if __name__=='__main__':main()

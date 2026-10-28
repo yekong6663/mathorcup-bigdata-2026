@@ -1,0 +1,449 @@
+"""按队伍本轮要求重排论文：十章、单页摘要、逐问导图、原生符号和全宽表。"""
+from pathlib import Path
+import re,json,hashlib,subprocess
+from docx import Document
+from docx.shared import Pt,Cm
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.style import WD_STYLE_TYPE
+from copy import deepcopy
+
+ROOT=Path(__file__).resolve().parents[3]
+OUT=ROOT/'结果/A题/05_论文交付/排版修订_v4'
+MD=ROOT/'文档/04_写作与图表/论文排版内容_v4.md'
+TITLE='基于多输出回归与约束优化的啤酒风味预测及迁移研究'
+
+ABSTRACT=[
+'啤酒中挥发性化合物与理化成分共同影响香气、滋味及风格特征。针对化学测量存在缺失、感官评分来源分散以及风格迁移涉及多重约束等特点，本文将250款啤酒的231个化学字段与品评记录相结合，建立感官评分预测、化合物关联分析和风格条件生成模型，并在统一的数据匹配与训练划分基础上开展验证。',
+'针对问题一，首先利用评分指纹匹配酒款身份，将2197条逐人品评记录汇总为50维0—6分制感官均分；随后在训练折内完成中位数填补、缺失指示、分位截断和标准化。通过嵌套交叉验证比较Ridge与PLS回归，并以低值遮蔽和随机遮蔽构造缺失增强样本，分别输出连续评分和整数等级。改进流程在未附加遮蔽数据上的平均绝对误差为0.459348分，低值缺失情景下的误差由0.523288分降至0.457346分，4—6级精确命中率由13.46%提高至20.88%。结果表明，训练侧缺失增强能够改善所考察缺失情景下的评分表现。',
+'针对问题二，通过名称桥接对齐化学字段，核对相关矩阵后构建含231个节点、266条边的化合物共表达网络。采用固定Ridge模型的标准化系数提取各感官维度的Top-3因素，共形成150条候选关系；进一步以1000次Bootstrap重采样计算入选频率，并结合置换重要性、化合物气味描述及阈值信息分析候选依据。Top-3集合的平均两两Jaccard系数为0.190774，同规格系数与置换排名的Jaccard中位数为0.50。由此形成参考排名、频率核心与替补候选相结合的结果，为不同感官属性的化学解释提供分层线索。',
+'针对问题三，以风格标签学习化合物的条件分布，结合低维结构生成Tripel、Kriek和Lambic三种风格的2100条化合物谱，并对酸类经验关系进行带外修正。其中1462条谱保持原样，638条谱仅修正三个酸类坐标，其余228个字段逐位保持；将修正谱输入同折原量表预测器，得到对应的50维感官画像。迁移部分以Pils/Lager为源风格，在扰动预算、九字段锁定、酸硫经验关系及六模型预测响应约束下，将目标中心距离与其他21种风格的竞争关系共同纳入两阶段优化。',
+'在11款源酒的两轮留出评价中，22个候选均通过既定模型约束，潜空间目标距离平均下降51.69%；相对原六模型方案，20个评价单位的竞争判别余量提高，Tripel平均判别分数由0.0541升至0.0709。进一步计算局部预算下的判别余量上界，并设置均方改动预算增加50%的对照，量化风格接近与谱改动之间的取舍。本文由此形成从感官预测、关联解释到受约束风格候选生成的完整计算过程，给出可追溯的评分、因素排名、生成谱与迁移画像。'
+]
+
+FRONT=r'''
+# 一、问题重述
+
+## 1.1 问题背景
+
+啤酒的风味来源于原料组成及发酵过程中形成的多种物质。酒花萜类带来草本与柑橘香，酵母产生的酯类和高级醇构成果香与醇香，麦芽成分则影响谷物、焦糖等气息。不同成分的浓度、相互作用及啤酒基质共同决定感官表现，因而单一化合物往往难以解释完整的风味特征[1]。
+
+化学测量与人工品评为分析上述关系提供了互补信息。前者能够描述化合物组成，后者直接反映香气、滋味与口感强度。将两类数据结合，既可预测缺失条件下的感官评分，也可分析不同风格的化学特征，并考察化合物谱在约束条件下的调整方向。
+
+## 1.2 问题提出
+
+围绕商用啤酒的化学测量与品评数据，本文研究三个相互联系的问题。
+
+问题一：整理化学字段与感官评分的对应关系，处理输入缺失，建立从化合物谱到感官属性的预测模型，给出0—6分制连续评分及相应等级。
+
+问题二：依据化合物相关数据构建共表达网络，结合啤酒化学特征，为各感官属性提取Top-3候选因素，并从重采样稳定性与化学信息两方面分析其依据。
+
+问题三：学习风格标签下的化合物分布，生成Tripel、Kriek和Lambic等风格的化合物谱及感官画像；以Pils/Lager向Tripel的迁移为例，在控制改动量及缺陷响应的条件下求解风格接近方案。
+
+# 二、问题分析
+
+## 2.1 问题一的分析
+
+感官预测首先需要将化学测量与原始评分准确对应。逐人评分具有离散性，同款啤酒的多次评价又包含个体差异，因此先按酒款汇总原量表均分，再建立多输出回归模型。化合物之间存在相关性，Ridge的系数收缩与PLS的潜变量提取可分别缓解高维共线性带来的影响。
+
+输入缺失会改变模型实际接收的信息。为使训练过程接近预测时的缺失条件，在训练折内补充遮蔽样本，并将缺失位置作为辅助特征。评价同时考察连续误差、分级命中和不同遮蔽情景，以观察平均性能与各等级表现之间的差异。具体思路如图1所示。
+
+![分析一](DIAGRAM1)
+
+**图1　问题一思维导图**
+
+## 2.2 问题二的分析
+
+化合物与感官属性的联系可从网络和回归两个层面展开。相关网络反映化合物之间的共同变化，回归系数则描述给定其他输入后的条件关联。先对齐两种名称体系，再根据秩相关构图，有助于将统计结果与具体化合物对应。
+
+对于各维度的Top-3，除给出一次拟合的排序外，还通过重采样观察成员替换及入选频率，利用置换重要性作同规格对照。最后结合气味描述、来源及阈值信息，讨论候选关系的化学含义，形成“网络结构—因素提取—稳定性—化学解释”的分析思路，如图2所示。
+
+![分析二](DIAGRAM2)
+
+**图2　问题二思维导图**
+
+## 2.3 问题三的分析
+
+风格条件生成需要同时描述单个字段的分布与多个字段的共同变化。利用经验分位映射和低维结构学习风格特征，再对酸类经验关系作局部修正，可兼顾边缘范围与组分联系。生成谱的感官画像由原量表预测器计算，谱与画像按同一索引保存。
+
+跨风格迁移则从真实源谱出发，控制化学坐标的改动，使候选接近Tripel并与其他风格形成区别。将风格接近写入目标，将改动预算、固定字段、经验关系和预测响应写入约束，再分别考察距离、竞争判别、支持域及缺陷条件。这样可以直接比较目标收益与约束代价，整体思路如图3所示。
+
+![分析三](DIAGRAM3)
+
+**图3　问题三思维导图**
+
+# 三、模型假设
+
+假设1：同款啤酒的逐人品评均值能够表征该酒款的平均感官强度。依据：原始评分采用统一的0—6量表，按酒款汇总可减小个体评价的随机波动。
+
+假设2：同款啤酒的全部品评记录属于同一个评价单元。依据：这些记录对应相同的化学输入，按酒款整体划分能够保持训练和验证样本的身份分离。
+
+假设3：训练数据中各化学字段的中位数可作为该字段缺失值的初始估计。依据：中位数对极端观测较为稳健，适合含偏态与异常值的化学测量数据。
+
+假设4：化合物与多维感官属性之间存在可由正则回归或低维潜变量近似的关系。依据：多种感官属性共享部分化学来源，高维输入中存在可利用的相关结构。
+
+假设5：同一风格的化合物分布可由共同低维结构与风格条件分布近似描述。依据：各风格样本具有相近的测量体系，低维估计能够减少小样本协方差估计中的自由参数。
+
+假设6：同一标准化空间中的风格中心距离差可反映候选相对不同风格的统计接近程度。依据：距离差在统一尺度下比较目标与竞争风格，并可转化为易于求解的仿射函数。
+
+假设7：局部阈值比较采用相同的浓度单位和共同固定阈值。依据：在相同尺度下比较源谱与候选谱，超阈程度的变化具有一致的数学含义。
+
+# 四、符号说明
+
+| 符号 | 说明 |
+|---|---|
+| $i$ | 啤酒样本的编号 |
+| $j$ | 化学字段的编号 |
+| $k$ | 感官属性的编号 |
+| $X$ | 啤酒化学测量矩阵 |
+| $Y$ | 按酒款汇总的原始感官评分矩阵 |
+| $T$ | 在训练样本上拟合的预处理映射 |
+| $u$ | 化合物谱的标准化坐标 |
+| $u_0$ | 源啤酒的标准化化合物谱 |
+| $\delta$ | 候选谱相对源谱的改变量 |
+| $\mu_s$ | 风格s在标准化空间中的中心 |
+| $D_T$ | 候选谱到Tripel中心的潜空间距离 |
+| $B_i$ | 第i款源啤酒的均方改动预算 |
+| $\varepsilon$ | 目标距离收益的允许损失比例 |
+| $\tau_j$ | 第j个化合物的感官阈值 |
+| $E_j$ | 第j个化合物的超阈程度 |
+| $\widehat y$ | 模型预测的感官均分 |
+| $\widehat g$ | 由预测均分得到的整数等级 |
+'''
+
+Q3=r'''
+# 八、问题三的建模与求解
+
+## 8.1 风格条件生成模型
+
+风格生成使用tasting_category_fine标签，将各化学字段的经验分布与共同低维结构相结合。对训练侧化学测量进行经验分位映射，提取五维主成分，在风格条件下估计收缩中心与协方差，再结合重构残差生成候选。Tripel、Kriek和Lambic分别生成化合物谱，六次训练划分及全量展示共形成2100条谱。
+
+为保持酸类总量与组分之间的经验联系，先在训练样本上拟合聚合列与组分代理的关系。对已处于经验带及字段范围内的谱保持原样，对带外点采用同风格供体线段修正，仅改变三个酸类坐标。2100条谱中1462条不变，638条经过修正，其余228个字段逐位保持。设经验合格集为C，原修正为P，新规则为
+
+\[
+R(x)=\begin{cases}x,&x\in C,\\P(x),&x\notin C.\end{cases}
+\]
+
+对于合格点，改动量为零；对于带外点，沿用原修正，因此新规则的逐点平方改动不大于原规则。供体线段位于经验带内时，修正点仍落在同一经验集合中，重复修正保持结果不变。
+
+## 8.2 生成谱检验与感官画像
+
+采用边缘Wasserstein距离、投影距离、相关结构误差和协方差距离比较生成谱与留出样本，并辅以支持域、复制率及局部方差检查。20个固定种子下，新修正相对原强制投影在投影距离、相关误差和协方差误差上的改善均为20/20；边缘距离改善次数分别为Tripel 13/20、Kriek 19/20、Lambic 7/20。
+
+同一训练划分的原量表PLS预测器将每条谱映射为50维感官画像：
+
+\[
+\widehat y(x)=\operatorname{clip}\{\widehat f(x),0,6\}.
+\]
+
+对各风格汇总预测均值及10%—90%分位区间，描述候选谱的感官分布。以真实留出风格均值为参照，六折画像均值的平均绝对差分别为0.176682、0.297917和0.244842分。该检验直接衡量生成画像与真实群体表现的接近程度。
+
+| 风格 | 条件生成谱总数 | 画像均值绝对差/分 | 边缘距离改善种子数 |
+|---|---:|---:|---:|
+| Tripel | 700 | 0.176682 | 13/20 |
+| Kriek | 700 | 0.297917 | 19/20 |
+| Lambic | 700 | 0.244842 | 7/20 |
+
+## 8.3 竞争风格目标与约束迁移
+
+对11款Pils/Lager源酒采用两轮三折划分，每款酒在每轮恰作为一次留出来源，共得到22个源酒—划分评价单位。源谱经过训练侧填补与标准化后记为u₀，候选为u=u₀+δ。以均方标准化改动衡量调整代价：
+
+\[
+C(\delta)=\frac{\|\delta\|_2^2}{231},\qquad C(\delta)\le B_i.
+\]
+
+将Tripel中心记为μ_T，其余21种风格中心记为μ_s。定义竞争距离余量
+
+\[
+g_s(u)=\frac{\|u-\mu_s\|^2-\|u-\mu_T\|^2}{231}
+=\frac{2(\mu_T-\mu_s)^Tu+\|\mu_s\|^2-\|\mu_T\|^2}{231}.
+\]
+
+第一阶段最大化所有竞争风格中的最小余量，第二阶段保持该余量，并最小化潜空间目标距离与改动成本之和。以原六模型候选u_b为参照，设置
+
+\[
+D_T(u)\le D_T(u_b)+\varepsilon D_T(u_0),\qquad\varepsilon=0.01.
+\]
+
+该条件将潜距离下降比例的损失控制在1个百分点以内。其余约束包括九字段锁定、酸硫经验关系残差非增、固定六模型的五项缺陷预测非增、连续Ridge参数族α∈[10,1000]响应非增，以及既定局部范围与统计支持域。
+
+对Ridge连续参数约束，利用训练矩阵的谱分解表示预测差，按区间端点及二阶导数上界逐段检验；若某区间不能确认，则加入切点重新求解。固定树模型采用源叶区域约束，实际叶身份及预测值在候选生成后再次核对。支持域检查按预设步长沿新解至原可行候选回溯。
+
+## 8.4 迁移结果与目标取舍
+
+比较零损失、1个百分点及3个百分点三种距离收益安排，选择满足预定判据的较小损失方案。冻结候选后，利用既有22类判别器检验Tripel分数和相对最强竞争类的判别余量。
+
+| 指标 | 原六模型方案 | 当前竞争风格方案 |
+|---|---:|---:|
+| 潜空间目标距离平均下降 | 52.69% | 51.69% |
+| Tripel平均判别分数 | 0.054144 | 0.070888 |
+| 相对原方案几何余量提高 | — | 22/22 |
+| 相对原方案判别余量提高 | — | 20/22 |
+| 既定模型约束通过 | 22/22 | 22/22 |
+| 目标经验支持范围内 | 17/22 | 18/22 |
+| 平均均方改动成本 | 0.036275 | 0.036275 |
+
+按11款酒汇总两轮评价，当前方案相对原六模型的Tripel分数平均提高0.016744，判别余量平均提高0.055506；逐酒平均增益均为正。对全部250款数据拟合的展示模型另行求解11款候选，潜空间距离平均下降52.59%，平均成本0.051221。展示谱、50维画像与索引逐款对应。
+
+![取舍](D:/数模/2026年mathorcup大数据/结果/A题/03_生成迁移/竞争风格收益预算_v1/图像/风格迁移取舍.png)
+
+**图9　风格迁移图**
+
+## 8.5 预算敏感性与判别可达性
+
+冻结判别器的Tripel对竞争类logit差可写成c_s+a_sᵀδ。对于局部盒l≤δ≤h及预算球‖δ‖²≤231B，任意λ>0均给出
+
+\[
+\sup a_s^T\delta\le\lambda(231B)+\sum_j\max_{d\in[l_j,h_j]}(a_{sj}d-\lambda d^2).
+\]
+
+各坐标最大点为clip(a_sj/(2λ),l_j,h_j)。462条上界复算显示，原预算及局部盒下16/22个单位存在负的竞争余量上界，其中8个仅预算球已足以排除。该结果揭示当前判别空间与局部约束下的风格区分限制。
+
+进一步将均方预算设为1.5B，保持潜距离及其余保护条件。平均成本升至0.054413，Tripel分数升至0.132937，22/22判别余量改善；分类胜出仍为2/22，对应同一款源酒的两次评价。因此采用原预算方案，并将放宽预算的结果作为取舍对照。
+
+## 8.6 缺陷条件核查
+
+对源浓度c₀、候选浓度c′及共同阈值τ，定义超阈程度E(c)=max(c−τ,0)，逐字段检验
+
+\[
+E(c')\le E(c_0),\qquad c'\le\max(c_0,\tau).
+\]
+
+在浓度映射、单位与共同阈值均可对应时，字段保持提供相对非恶化依据。按22个留出单位建立110项账本，其中66项具有条件性非恶化依据；全量11款展示的55项账本中，对应33项条件证据。化学超阈核查与五项感官预测约束分别记账，避免将两类指标混作同一成功率。
+
+# 九、模型的评价、改进与推广
+
+## 9.1 模型评价
+
+本文以酒款为单位对齐化学测量与原始评分，训练侧完成预处理、缺失增强和模型选择，使评分误差具有一致的量表含义。关联分析结合固定模型排序、重采样频率与化学信息，给出了不同感官属性的参考因素。风格生成采用带外局部修正，迁移则以明确的改动预算平衡目标接近与预测约束，结果能够追溯至具体源酒、训练划分和候选谱。
+
+连续均分预测在低值遮蔽情景下得到改善，高等级精确命中仍存在差异。Top-3的成员替换表明高维相关输入下精确名单较敏感，因而解释宜结合频率核心与替补候选。生成结构的改善与画像误差具有不同评价对象，Kriek画像在六折中未优于训练真实均值参照。
+
+## 9.2 改进与推广
+
+风格迁移的分数、竞争余量与类别胜出分别反映不同程度的统计接近。当前主候选的Tripel胜出仍为2/22，六模型通过属于设计面板内一致性，物理账本另有44项待核实。进一步确认应结合源样与候选的化学检测和感官复测，核对零编码、检出限、浓度单位及基质适用性。
+
+在具有相同测量体系的新增样本上，可沿用名称映射、训练侧预处理和评分接口；跨批次应用应重新检查输入范围及误差分布。随着高等级品评及阈值资料增加，可更新评分模型和缺陷核查。本文建立的预测—解释—生成—约束求解方法，为风格化合物组合研究提供了可复算的分析基础。
+'''
+
+
+def clean_middle(text):
+    text=re.sub(r'^>.*(?:\n|$)','',text,flags=re.M)
+    text=re.sub(r'^---\s*$','',text,flags=re.M)
+    text=text.replace('## 4.3 逐字段量纲判决（题面明文要求）','## 4.3 化学字段的量纲与变换')
+    text=text.replace('## 6.3 稳定性：题面要求的两种量化口径','## 6.3 排名稳定性检验')
+    start=text.index('**口径必须写明**：');end=text.index('## 4.4 ',start)
+    text=text[:start]+'''校准比较采用1.csv与校准表同时为正的配对观测。37个字段符合以10为底的对数关系，另有33个字段主要呈恒等关系。对于已确定的对数坐标，按$c=10^x$恢复浓度，零与负坐标分别对应浓度1及0至1之间的数值。对ethanol、color、bitterness、pH和CO2的校准比较也支持log10关系；还原后的pH为3.72—4.73，乙醇为0.035—11.64 %v/v，苦度为0.072—62.25 IBU，色度为4.50—299.35 EBC。
+
+'''+text[end:]
+    text=re.sub(r'\*\*结论\*\*：2.csv全体可比列对.*?(?=## 4.5)',
+        '逐项复算表明，2.csv与1.csv实算Spearman秩相关一致。5.csv中361个已匹配列对也支持同一口径。对于严格递增且保持并列关系的逐列变换，秩相关保持不变，因而可在统一名称后直接构建相关网络。回归系数与阈值计算则使用各自的训练尺度及浓度单位。\n\n',text,flags=re.S)
+    text=re.sub(r'本稿以Aroma/Taste 45维为主.*?(?=来源文件)',
+        '评分评价采用45个Aroma/Taste维度为主，全部50个有标签目标作补充，A/F前缀30维另列。每款酒的真实均分由逐人整数评分直接汇总，并保留匿名品评身份及匹配记录。\n\n',text,flags=re.S)
+    text=re.sub(r'来源文件、哈希、连接及标签独立核验见第一问真实量表交付报告。','',text)
+    text=text.replace('45是本队操作口径，不是题面“约40”的精确值。','采用同一字段映射计算各组指标。')
+    text=re.sub(r'见图(\d+)。[^\n]*用于核对本节指标与适用范围。',r'评价结果见图\1。',text)
+    text=text.replace('**反例必须保留**：','例如，').replace('本节解释对象是','本节采用').replace('本稿','本文')
+    text=text.replace('必须同时报告误报取舍','同时考察误报变化').replace('高等级短板必须随主指标报告','逐等级结果与总体误差一并列出')
+    text=text.replace('题面','数据说明').replace('不得','不宜')
+    text=text.replace('前轮保留冻结PLS及全部负结果；本轮按新增协议开展§5.6改进，仍不据验证真值逐样本切换到中位数。',
+        '以冻结PLS为对照，在相同验证划分中考察缺失增强方法，统一使用训练侧选择的预测规则。')
+    text=text.replace('本轮相关块20% MAE','相关块20% MAE')
+    text=re.sub(r'^\*\*[^\n]*(?:独立核验|同步|交付记录)[^\n]*\*\*\s*$', '',text,flags=re.M)
+    # Numeric chapter references are shifted together, leaving decimal measurements untouched.
+    text=re.sub(r'(?m)^(#{1,3}) ([456])(?=[. ])',lambda m:m[1]+' '+str(int(m[2])+1),text)
+    text=re.sub(r'表 ([456])-(\d+)',lambda m:'表 '+str(int(m[1])+1)+'-'+m[2],text)
+    text=re.sub(r'第([456])\.(\d+)节',lambda m:'第'+str(int(m[1])+1)+'.'+m[2]+'节',text)
+    text=re.sub(r'§([456])\.(\d+)',lambda m:'§'+str(int(m[1])+1)+'.'+m[2],text)
+    text=text.replace('# 5 数据处理与数据语义审计','# 五、数据预处理').replace('# 6 第一问：缺失输入下的真实0–6评分','# 六、问题一的建模与求解').replace('# 7 问题二：化合物—风味关联与关键因素','# 七、问题二的建模与求解')
+    return text
+
+
+def run_fonts(run,size=None,bold=None):
+    run.font.name='Times New Roman'
+    rf=run._r.get_or_add_rPr().get_or_add_rFonts()
+    for key in ['ascii','hAnsi','cs']:rf.set(qn('w:'+key),'Times New Roman')
+    rf.set(qn('w:eastAsia'),'宋体')
+    if size is not None:run.font.size=Pt(size)
+    if bold is not None:run.bold=bold
+
+
+def main():
+    OUT.mkdir(parents=True,exist_ok=True)
+    src=ROOT/'文档/04_写作与图表/论文排版内容_v1.md'
+    old=src.read_text(encoding='utf8')
+    middle=clean_middle(old[old.index('# 4 数据处理'):old.index('# 7 第三问')])
+    references=old[old.index('# 参考文献'):old.index('# 附录A')].replace('# 参考文献','# 十、参考文献')
+    front=FRONT
+    for i in range(1,4):front=front.replace('DIAGRAM'+str(i),(OUT/'思维导图'/f'问题{"一二三"[i-1]}思维导图.png').as_posix())
+    # Figure numbers 1—3 are the analysis diagrams; existing figures are shifted by 3.
+    middle=re.sub(r'图\s*([1-5])(?!\d)',lambda m:'图'+str(int(m[1])+3),middle)
+    text='# '+TITLE+'\n\n## 摘要\n\n'+'\n\n'.join(ABSTRACT)+'\n\n**关键词**：感官评分；缺失增强；化合物关联；风格生成；约束优化\n\n【目录插入位置】\n\n'+front+'\n\n'+middle+'\n\n'+Q3+'\n\n'+references
+    text=re.sub(r'!\[([^\]]*)\]\(([^)]+)\)',lambda m:'!['+m[1]+']('+str((src.parent/m[2]).resolve()).replace('\\','/')+')' if not re.match(r'^[A-Za-z]:/',m[2]) else m[0],text)
+    text=re.sub(r'(?<!!)\[([^\]]+)\]\(([^)]+)\)',lambda m:m[0] if m[2].startswith(('http:','https:')) else m[1],text)
+    # Assign concise captions to quantitative tables that previously had no title.
+    lines=text.splitlines();named=[];chapter=0;counts={};in_table=False
+    chapters={'五':5,'六':6,'七':7,'八':8}
+    for line in lines:
+        head=re.match(r'^# ([五六七八])、',line)
+        if head:chapter=chapters[head[1]]
+        if line.startswith('|') and not in_table and chapter>=5:
+            counts[chapter]=counts.get(chapter,0)+1
+            previous=next((s for s in reversed(named) if s.strip()),'')
+            if not re.match(r'^\*\*表\s*\d+',previous):
+                label={5:'数据核查结果',6:'评分结果',7:'关联分析结果',8:'风格分析结果'}[chapter]
+                named.extend([f'**表 {chapter}-{counts[chapter]}　{label}**',''])
+        in_table=line.startswith('|')
+        named.append(line)
+    text='\n'.join(named).rstrip()+'\n'
+    MD.write_text(text,encoding='utf8')
+    template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
+    target=OUT/'A2603529_排版修订稿.docx'
+    pandoc=ROOT/'代码/.conda/envs/mathorcup2026-docs/Library/bin/pandoc.exe'
+    subprocess.run([str(pandoc),str(MD),'-f','markdown+tex_math_single_backslash-implicit_figures','--reference-doc',str(template),'-o',str(target)],check=True)
+    doc=Document(target)
+    for s in doc.sections:
+        s.page_width=Cm(21);s.page_height=Cm(29.7)
+        s.top_margin=Cm(2);s.bottom_margin=Cm(2);s.left_margin=Cm(2.5);s.right_margin=Cm(2.5)
+        for hf in [s.header,s.first_page_header,s.even_page_header,s.footer,s.first_page_footer,s.even_page_footer]:
+            for p in hf.paragraphs:p.clear()
+    for sty in doc.styles:
+        if sty.type==1:
+            sty.font.name='Times New Roman';sty.font.size=Pt(10.5)
+            sty.element.get_or_add_rPr().get_or_add_rFonts().set(qn('w:eastAsia'),'宋体')
+            pf=sty.paragraph_format;pf.space_before=Pt(0);pf.space_after=Pt(3);pf.line_spacing=Pt(15)
+            for e in list(sty.element.xpath('.//w:pBdr')):e.getparent().remove(e)
+    for name,size,level in [('Heading 1',14,0),('Heading 2',12,1),('Heading 3',11,2)]:
+        if name not in doc.styles:doc.styles.add_style(name,WD_STYLE_TYPE.PARAGRAPH)
+        s=doc.styles[name];s.font.size=Pt(size);s.font.bold=True
+        s.element.get_or_add_rPr().get_or_add_rFonts().set(qn('w:eastAsia'),'黑体')
+        pp=s.element.get_or_add_pPr();lv=pp.find(qn('w:outlineLvl'))
+        if lv is None:lv=OxmlElement('w:outlineLvl');pp.append(lv)
+        lv.set(qn('w:val'),str(level));s.paragraph_format.space_before=Pt(9);s.paragraph_format.space_after=Pt(5)
+        s.paragraph_format.keep_with_next=True
+    for p in doc.paragraphs:
+        for r in p.runs:run_fonts(r)
+        p.paragraph_format.widow_control=True
+        for e in list(p._p.xpath('./w:pPr/w:pBdr')):e.getparent().remove(e)
+        if p.style.name not in ['Heading 1','Heading 2','Heading 3']:
+            p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
+            p.paragraph_format.first_line_indent=Pt(21)
+            ind=p._p.get_or_add_pPr().get_or_add_ind();ind.set(qn('w:firstLineChars'),'200')
+        if p._p.xpath('.//w:drawing'):
+            p.alignment=WD_ALIGN_PARAGRAPH.CENTER;p.paragraph_format.line_spacing=1
+            p.paragraph_format.first_line_indent=Pt(0)
+            p._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'0')
+            p.paragraph_format.keep_with_next=True
+        if p._p.xpath('.//m:oMathPara'):p.paragraph_format.line_spacing=1.15
+        if re.match(r'^(图\s*\d+|表\s*\d+[-－]\d+)',p.text):
+            p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+            p.paragraph_format.first_line_indent=Pt(0)
+            p._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'0')
+            p.paragraph_format.space_before=Pt(3);p.paragraph_format.space_after=Pt(4)
+            p.paragraph_format.keep_with_next=p.text.startswith('表')
+            for r in p.runs:run_fonts(r,9.5,False)
+    # Native math variables use OMML, not literal underscore notation.
+    for mr in doc._element.xpath('.//m:r'):
+        rpr=mr.find(qn('w:rPr'))
+        if rpr is None:rpr=OxmlElement('w:rPr');mr.insert(0,rpr)
+        rf=rpr.find(qn('w:rFonts'))
+        if rf is None:rf=OxmlElement('w:rFonts');rpr.insert(0,rf)
+        for k in ['ascii','hAnsi','cs']:rf.set(qn('w:'+k),'Times New Roman')
+    title=doc.paragraphs[0];title.style=doc.styles['Normal'];title.alignment=WD_ALIGN_PARAGRAPH.CENTER
+    title.paragraph_format.first_line_indent=Pt(0)
+    title._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'0')
+    title.paragraph_format.space_after=Pt(12);title.paragraph_format.line_spacing=Pt(22)
+    for r in title.runs:run_fonts(r,16,True)
+    abstract=next(p for p in doc.paragraphs if p.text=='摘要')
+    abstract.style=doc.styles['Normal'];abstract.alignment=WD_ALIGN_PARAGRAPH.CENTER
+    abstract.paragraph_format.first_line_indent=Pt(0)
+    abstract._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'0')
+    abstract.paragraph_format.space_after=Pt(9)
+    for r in abstract.runs:run_fonts(r,12,True)
+    key=next(p for p in doc.paragraphs if p.text.startswith('关键词'))
+    key.paragraph_format.first_line_indent=Pt(0)
+    key._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'0')
+    key.paragraph_format.space_before=Pt(7);key.paragraph_format.space_after=Pt(0)
+    started=False
+    for p in doc.paragraphs:
+        if p is abstract:started=True
+        if p._p is abstract._p:started=True;continue
+        if p._p is key._p:break
+        if started:
+            p.paragraph_format.first_line_indent=Pt(21)
+            p._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'200')
+            p.paragraph_format.line_spacing=Pt(21.5)
+            p.paragraph_format.space_after=Pt(6)
+            for r in p.runs:run_fonts(r,10.5,False)
+    # TOC is a single editable Word field, not cached old headings.
+    mark=next(p for p in doc.paragraphs if p.text=='【目录插入位置】')
+    mark.clear();mark.alignment=WD_ALIGN_PARAGRAPH.CENTER;mark.paragraph_format.page_break_before=True
+    mark.paragraph_format.first_line_indent=Pt(0)
+    mark._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'0')
+    run_fonts(mark.add_run('目录'),14,True)
+    toc=OxmlElement('w:p');fld=OxmlElement('w:fldSimple');fld.set(qn('w:instr'),'TOC \\o "1-2" \\h \\z \\u')
+    rr=OxmlElement('w:r');tt=OxmlElement('w:t');tt.text='更新目录';rr.append(tt);fld.append(rr);toc.append(fld);mark._p.addnext(toc)
+    sectionp=OxmlElement('w:p');pp=OxmlElement('w:pPr');sp=OxmlElement('w:sectPr')
+    typ=OxmlElement('w:type');typ.set(qn('w:val'),'nextPage');sp.append(typ)
+    for tag in ['pgSz','pgMar']:
+        e=doc._element.body.sectPr.find(qn('w:'+tag))
+        if e is not None:sp.append(deepcopy(e))
+    pp.append(sp);sectionp.append(pp);toc.addnext(sectionp)
+    s=doc.sections[-1];s.footer.is_linked_to_previous=False;s.different_first_page_header_footer=False
+    no=OxmlElement('w:pgNumType');no.set(qn('w:start'),'1');s._sectPr.append(no)
+    footer=s.footer.paragraphs[0];footer.alignment=WD_ALIGN_PARAGRAPH.CENTER
+    field=OxmlElement('w:fldSimple');field.set(qn('w:instr'),'PAGE');footer._p.append(field)
+    width=int(round(16*567))
+    for table in doc.tables:
+        table.autofit=False;table.alignment=WD_ALIGN_PARAGRAPH.CENTER
+        pr=table._tbl.tblPr
+        for e in list(pr):
+            if e.tag in [qn('w:tblBorders'),qn('w:tblStyle'),qn('w:tblLook'),qn('w:tblW'),qn('w:tblInd')]:pr.remove(e)
+        tw=OxmlElement('w:tblW');tw.set(qn('w:w'),str(width));tw.set(qn('w:type'),'dxa');pr.insert(0,tw)
+        borders=OxmlElement('w:tblBorders')
+        for edge in ['top','left','bottom','right','insideH','insideV']:
+            el=OxmlElement('w:'+edge);el.set(qn('w:val'),'single' if edge in ['top','bottom'] else 'nil');el.set(qn('w:sz'),'8');borders.append(el)
+        pr.append(borders)
+        n=len(table.columns)
+        if n==2 and table.cell(0,0).text=='符号':weights=[.18,.82]
+        else:
+            raw=[max(6,min(35,max(len(row.cells[j].text) for row in table.rows[:8]))) for j in range(n)]
+            weights=[v/sum(raw) for v in raw]
+        widths=[int(width*w) for w in weights];widths[-1]+=width-sum(widths)
+        for j,col in enumerate(table.columns):col.width=Pt(widths[j]/20)
+        for i,row in enumerate(table.rows):
+            trpr=row._tr.get_or_add_trPr();trpr.append(OxmlElement('w:cantSplit'))
+            if i==0:trpr.append(OxmlElement('w:tblHeader'))
+            for j,cell in enumerate(row.cells):
+                cell.width=Pt(widths[j]/20)
+                tc=cell._tc.get_or_add_tcPr()
+                for el in list(tc):
+                    if el.tag in [qn('w:tcBorders'),qn('w:shd')]:tc.remove(el)
+                cb=OxmlElement('w:tcBorders')
+                if i==0:
+                    el=OxmlElement('w:bottom');el.set(qn('w:val'),'single');el.set(qn('w:sz'),'4');cb.append(el)
+                tc.append(cb)
+                for p in cell.paragraphs:
+                    p.paragraph_format.line_spacing=Pt(13);p.paragraph_format.space_after=Pt(2);p.paragraph_format.first_line_indent=Pt(0)
+                    p._p.get_or_add_pPr().get_or_add_ind().set(qn('w:firstLineChars'),'0')
+                    if len(table.rows)<=6:p.paragraph_format.keep_with_next=i<len(table.rows)-1
+                    for r in p.runs:run_fonts(r,9.5,i==0)
+        # Keep the table header with its caption and the first data row.
+        for p in table.rows[0].cells[0].paragraphs:p.paragraph_format.keep_with_next=True
+    for shape in doc.inline_shapes:
+        if shape.width>Cm(15.8):
+            ratio=Cm(15.8)/shape.width;shape.width=Cm(15.8);shape.height=int(shape.height*ratio)
+    # Remove inherited page borders, including double rules from older templates.
+    for e in list(doc._element.xpath('.//w:pgBorders|.//w:pBdr')):e.getparent().remove(e)
+    cp=doc.core_properties;cp.title=TITLE;cp.author='';cp.last_modified_by='';cp.comments=''
+    doc.save(target)
+    record=dict(source_markdown=src.relative_to(ROOT).as_posix(),source_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),
+        markdown=MD.relative_to(ROOT).as_posix(),target=target.relative_to(ROOT).as_posix(),
+        abstract_characters=sum(len(p) for p in ABSTRACT),tables=len(doc.tables),images=len(doc.inline_shapes),
+        body_font_pt=10.5,caption_font_pt=9.5,table_width_twips=width,status='awaiting_actual_Word_render')
+    (OUT/'构建记录.json').write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf8')
+    print(json.dumps(record,ensure_ascii=False))
+
+
+if __name__=='__main__':main()
