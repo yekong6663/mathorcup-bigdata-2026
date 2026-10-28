@@ -3,8 +3,8 @@
   "pages": 27,
   "body_pages": 25,
   "abstract_and_keywords_only_page1": true,
-  "first_page_bottom_pt": 761.9769287109375,
-  "first_page_usable_height_fill": 0.9681220709827556,
+  "first_page_bottom_pt": 740.5009155273438,
+  "first_page_usable_height_fill": 0.9386422999689,
   "toc_page": 2,
   "chapters": [
     "一、问题重述",
@@ -155,13 +155,13 @@
   "preview_images_generated": false,
   "abstract_bold_phrases": 18,
   "abstract_bold_characters": 192,
-  "abstract_bold_fraction": 0.1650902837489252,
+  "abstract_bold_fraction": 0.16608996539792387,
   "decorative_rules": 0,
   "forbidden_phrases": 0,
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "0749e044bc036aad62968bb513acd088d6c87e5763c19ff79951170a6796fd50",
-    "A2603529_排版修订稿.pdf": "841a586ff89391874aeb4b22042ea0d098ae51b661c74d32886a98f781b91afc"
+    "A2603529_排版修订稿.docx": "f01660c09fbd95734674b755eebb9faa7b95c86fb7b0a8550f7f983e6eaa350d",
+    "A2603529_排版修订稿.pdf": "eb108bbefce70e1fedb6326c6c89ec1e1324ea55f2112a89bd909d1238866283"
   }
 }

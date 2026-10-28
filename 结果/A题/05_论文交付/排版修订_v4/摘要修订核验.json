@@ -11,12 +11,12 @@
     321,
     303,
     305,
-    146
+    139
   ],
   "first_reduction_fraction": 0.36690647482014394,
-  "last_reduction_fraction": 0.30805687203791465,
+  "last_reduction_fraction": 0.34123222748815163,
   "total_before": 1085,
-  "total_after": 1163,
+  "total_after": 1156,
   "body_after_keywords_unchanged": true,
   "preview_images_generated": false,
   "passed": true,
@@ -24,6 +24,8 @@
   "body_pages": 25,
   "pages_after_abstract_text_unchanged": true,
   "abstract_and_keywords_on_page1": true,
-  "first_page_usable_height_fill": 0.9681220709827556,
-  "abstract_bold_phrases": 18
+  "abstract_bold_phrases": 18,
+  "closing_summary_sentence": "上述模型衔接评分预测、关联解释与受约束候选生成，为啤酒风味分析提供定量方法。",
+  "closing_summary_on_page1": true,
+  "first_page_usable_height_fill": 0.9386422999689
 }
