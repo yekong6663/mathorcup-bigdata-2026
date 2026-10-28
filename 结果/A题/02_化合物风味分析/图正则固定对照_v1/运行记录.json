@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "bootstrap_draws": 200,
+    "graph_min_eigenvalue": -8.895686833774845e-16,
+    "mean_baseline_jaccard": 0.18824140703515863,
+    "mean_graph_jaccard": 0.19003457286430805,
+    "mean_jaccard_gain": 0.0017931658291494145,
+    "baseline_oob_mae": 0.3675731269013946,
+    "graph_oob_mae": 0.3680369473232236,
+    "oob_mae_ratio": 1.0012618452979383,
+    "acceptance_passed": false,
+    "promoted": false,
+    "promotion_status": "rejected_keep_original",
+    "graph_contains_all_sample_covariates": true,
+    "causal_claim": false
+  },
+  "git_head": "235807f65329afd58acaa931956734b20b7c1fdc",
+  "environment": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026",
+  "config": {
+    "version": "targeted-corrections-v1",
+    "date": "2026-10-28",
+    "seed": 2026102803,
+    "q1": {
+      "output": "结果/A题/01_感官评分/品评不确定性_v1",
+      "change_predictor": false,
+      "cluster": "beer-taster; keep all repeat trials within taster",
+      "interval": "descriptive_cluster_SE_not_prediction_interval"
+    },
+    "q2": {
+      "output": "结果/A题/02_化合物风味分析/图正则固定对照_v1",
+      "alpha": 1000.0,
+      "gamma": 250.0,
+      "bootstrap_count": 200,
+      "graph": "fixed_supplied_spearman_abs_ge_0.6_signed_normalized_laplacian",
+      "accept_min_jaccard_gain": 0.02,
+      "accept_max_oob_mae_ratio": 1.05,
+      "fallback": "keep_original_top3; no_second_gamma_search"
+    },
+    "q3": {
+      "output": "结果/A题/03_生成迁移/多风格特异性_v1",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "folds": "reuse_frozen_six_outer_folds",
+      "target_support_quantile": 0.9,
+      "role": "unused_in_optimization_but_internal_exploratory_not_blind"
+    },
+    "stop_rule": "one_fixed_comparison_per_module; preserve negative_results; no_physical_completion_claim",
+    "promotion_rule": "Q2_only_if_both_predeclared_thresholds_pass; Q1_Q3_do_not_change_candidates",
+    "historical_data_reuse": true
+  },
+  "input_sha256": {
+    "结果\\A题\\02_化合物风味分析\\关联_v1\\bootstrap记录.npz": "1ea5de60514c166dce134854e15646365ee3664f35bdb9f102af0cc800d75b81",
+    "结果\\A题\\02_化合物风味分析\\关联_v1\\共表达图边.csv": "a7a88aaf2c985831c6ea7946d0e68403a34f37d571c406b1ddd89824067def1c",
+    "结果\\A题\\02_化合物风味分析\\关联_v1\\节点身份与化学来源.csv": "9171c5ae6416af94dd0ea0de6484053305cbd930f3ab36d1026e76fe997ca8a4",
+    "赛题\\A题\\附件\\1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "赛题\\A题\\附件\\4.csv": "43a7b38682ed81ce64d97ebc1874c09dffac023ade4877f34e3c83ef7d42dc1c",
+    "结果\\A题\\01_感官评分\\稳健_v2\\感官预测模型.joblib": "eff71b280ef175aeda71bd4a64b42e8436f098809122ecc58272ee2d50d64857"
+  },
+  "code_sha256": "7e1f305abae1a5643d43c42c6ffe6fa6c1d13d72b49052d57fbfb89b340f4dde",
+  "config_sha256": "20e53c14a40a5ef7341b58c06b6c15824b7861b7a09efff6fdca3c503c0667f7",
+  "artifacts": {
+    "同索引袋外误差.csv": "d6c0a03fc47d9143fd5b319834e2bc32371b03e251b7ed79a3e98bff91ad850c",
+    "固定对照数组.npz": "7b3cbbb571ab20723759e2c89bbdf272a69ae2db0a4547ba99e0e259032c56b2",
+    "逐目标稳定性对照.csv": "1bf0e28e14d09cd12ebfaa7fcbecd128803e524605e2f7a58a0fac5cb269f623"
+  }
+}

@@ -1,0 +1,12 @@
+﻿beer,evaluations,score_increase_both,margin_increase_both,tripel_winner_both,empirical_support_both,physical_verified,status
+119,2,True,False,False,True,False,diagnostic_disagreement_not_verified_conversion
+124,2,True,False,False,False,False,diagnostic_disagreement_not_verified_conversion
+139,2,True,True,False,True,False,relative_style_approach_not_verified_conversion
+185,2,True,True,False,False,False,relative_style_approach_not_verified_conversion
+209,2,True,True,False,False,False,relative_style_approach_not_verified_conversion
+218,2,True,True,False,True,False,relative_style_approach_not_verified_conversion
+230,2,True,True,False,True,False,relative_style_approach_not_verified_conversion
+28,2,True,True,True,True,False,relative_style_approach_not_verified_conversion
+81,2,True,True,False,False,False,relative_style_approach_not_verified_conversion
+90,2,True,True,False,True,False,relative_style_approach_not_verified_conversion
+96,2,True,False,False,True,False,diagnostic_disagreement_not_verified_conversion

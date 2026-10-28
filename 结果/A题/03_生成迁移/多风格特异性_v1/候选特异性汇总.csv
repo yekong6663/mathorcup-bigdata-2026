@@ -1,0 +1,5 @@
+﻿variant,units,unique_beers,source_tripel_score,candidate_tripel_score,improved_tripel_score,improved_margin,predicted_tripel,source_target_support_pass,target_support_pass,entered_target_support,target_nn_improved,mean_target_nn_change
+acid_only_eta1,22,11,0.02674154478027184,0.06508507600433013,22,18,2,10,18,8,22,-0.06878396847055192
+dual_empirical,22,11,0.02674154478027184,0.06500111775803842,22,18,2,10,18,8,22,-0.06931260313085139
+fixed_six_panel,22,11,0.02674154478027184,0.05414416299368614,22,18,2,10,17,7,22,-0.054174517835187765
+frozen_baseline,22,11,0.02674154478027184,0.05274674068527893,22,18,2,10,18,8,22,-0.06503516161065587

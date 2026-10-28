@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "label_units": 12500,
+    "raw_records": 2197,
+    "unique_beers": 250,
+    "min_raters": 3,
+    "max_raters": 14,
+    "mean_individual_sd": 1.0278453949353796,
+    "mean_cluster_se": 0.37420984596233686,
+    "median_cluster_se": 0.3666666666666667,
+    "p90_cluster_se": 0.7142857142857143,
+    "mean_grade_differs_from_mode": 6245,
+    "mean_grade_is_not_any_mode": 5592,
+    "mode_ties": 1359,
+    "predictor_changed": false,
+    "calibrated_prediction_intervals": false,
+    "missing_acetaldehyde_targets": 2
+  },
+  "git_head": "235807f65329afd58acaa931956734b20b7c1fdc",
+  "environment": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026",
+  "config": {
+    "version": "targeted-corrections-v1",
+    "date": "2026-10-28",
+    "seed": 2026102803,
+    "q1": {
+      "output": "结果/A题/01_感官评分/品评不确定性_v1",
+      "change_predictor": false,
+      "cluster": "beer-taster; keep all repeat trials within taster",
+      "interval": "descriptive_cluster_SE_not_prediction_interval"
+    },
+    "q2": {
+      "output": "结果/A题/02_化合物风味分析/图正则固定对照_v1",
+      "alpha": 1000.0,
+      "gamma": 250.0,
+      "bootstrap_count": 200,
+      "graph": "fixed_supplied_spearman_abs_ge_0.6_signed_normalized_laplacian",
+      "accept_min_jaccard_gain": 0.02,
+      "accept_max_oob_mae_ratio": 1.05,
+      "fallback": "keep_original_top3; no_second_gamma_search"
+    },
+    "q3": {
+      "output": "结果/A题/03_生成迁移/多风格特异性_v1",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "folds": "reuse_frozen_six_outer_folds",
+      "target_support_quantile": 0.9,
+      "role": "unused_in_optimization_but_internal_exploratory_not_blind"
+    },
+    "stop_rule": "one_fixed_comparison_per_module; preserve negative_results; no_physical_completion_claim",
+    "promotion_rule": "Q2_only_if_both_predeclared_thresholds_pass; Q1_Q3_do_not_change_candidates",
+    "historical_data_reuse": true
+  },
+  "input_sha256": {
+    "学习\\A题原始数据核验\\2026_v4原始品评\\Raw sensory data anonymized.csv": "78525c8cbbbd498578c451b06641969a20ada87d0fe4c67fe1e634ad34569628",
+    "结果\\A题\\01_感官评分\\原始评分来源_v4\\匿名样本身份映射.csv": "f1ea077c3fd108d7da22c4ad67763acdf8151792378b1d153076f179023c0899",
+    "结果\\A题\\01_感官评分\\原始评分来源_v4\\真实0至6评分标签长表.csv": "edb08a1df8dca3fd34e752b0f1888de9337a992c660286c9e52d4be596964e78",
+    "结果\\A题\\01_感官评分\\缺失与尾部改进_v1\\折外索引.csv": "14678450f33e7a6eed06693f0d4463797c8f6d91c6032f4c60416a5c042c4612",
+    "结果\\A题\\01_感官评分\\缺失与尾部改进_v1\\折外预测.npz": "e61f441d00f4e0f3bb507b427bb7a9472a0211d1250c9addc0d5155b72fb6873"
+  },
+  "code_sha256": "7e1f305abae1a5643d43c42c6ffe6fa6c1d13d72b49052d57fbfb89b340f4dde",
+  "config_sha256": "20e53c14a40a5ef7341b58c06b6c15824b7861b7a09efff6fdca3c503c0667f7",
+  "artifacts": {
+    "折外误差与品评精度.csv": "f060176899d472598b270b43345a491dea9fb140fe851539b5d4482230731dc7",
+    "逐目标精度摘要.csv": "7c9c9433e457f9b9c06ff8d338e109a7fed64d91bdacbe1e96b64891b17df3a6",
+    "逐酒款目标品评精度.csv": "0f15dcac142ad8f2c4a9dbaf9329f64cf70ed5c8ba00a178c8a9d88a22add649"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "summary": {
+    "real_evaluations": 500,
+    "unique_real_beers": 250,
+    "candidate_units": 88,
+    "candidates_changed": false,
+    "independent_external_validation": false,
+    "metrics": [
+      {
+        "repeat": "r1",
+        "beers": 250,
+        "classes": 22,
+        "balanced_accuracy": 0.5314985464480894,
+        "macro_f1": 0.5461647546742769,
+        "accuracy": 0.556,
+        "balanced_chance": 0.045454545454545456
+      },
+      {
+        "repeat": "r2",
+        "beers": 250,
+        "classes": 22,
+        "balanced_accuracy": 0.4807622877572851,
+        "macro_f1": 0.4960994161639054,
+        "accuracy": 0.52,
+        "balanced_chance": 0.045454545454545456
+      }
+    ],
+    "candidates": [
+      {
+        "variant": "acid_only_eta1",
+        "units": 22,
+        "unique_beers": 11,
+        "source_tripel_score": 0.02674154478027184,
+        "candidate_tripel_score": 0.06508507600433013,
+        "improved_tripel_score": 22,
+        "improved_margin": 18,
+        "predicted_tripel": 2,
+        "source_target_support_pass": 10,
+        "target_support_pass": 18,
+        "entered_target_support": 8,
+        "target_nn_improved": 22,
+        "mean_target_nn_change": -0.06878396847055192
+      },
+      {
+        "variant": "dual_empirical",
+        "units": 22,
+        "unique_beers": 11,
+        "source_tripel_score": 0.02674154478027184,
+        "candidate_tripel_score": 0.06500111775803842,
+        "improved_tripel_score": 22,
+        "improved_margin": 18,
+        "predicted_tripel": 2,
+        "source_target_support_pass": 10,
+        "target_support_pass": 18,
+        "entered_target_support": 8,
+        "target_nn_improved": 22,
+        "mean_target_nn_change": -0.06931260313085139
+      },
+      {
+        "variant": "fixed_six_panel",
+        "units": 22,
+        "unique_beers": 11,
+        "source_tripel_score": 0.02674154478027184,
+        "candidate_tripel_score": 0.05414416299368614,
+        "improved_tripel_score": 22,
+        "improved_margin": 18,
+        "predicted_tripel": 2,
+        "source_target_support_pass": 10,
+        "target_support_pass": 17,
+        "entered_target_support": 7,
+        "target_nn_improved": 22,
+        "mean_target_nn_change": -0.054174517835187765
+      },
+      {
+        "variant": "frozen_baseline",
+        "units": 22,
+        "unique_beers": 11,
+        "source_tripel_score": 0.02674154478027184,
+        "candidate_tripel_score": 0.05274674068527893,
+        "improved_tripel_score": 22,
+        "improved_margin": 18,
+        "predicted_tripel": 2,
+        "source_target_support_pass": 10,
+        "target_support_pass": 18,
+        "entered_target_support": 8,
+        "target_nn_improved": 22,
+        "mean_target_nn_change": -0.06503516161065587
+      }
+    ]
+  },
+  "git_head": "235807f65329afd58acaa931956734b20b7c1fdc",
+  "environment": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026",
+  "config": {
+    "version": "targeted-corrections-v1",
+    "date": "2026-10-28",
+    "seed": 2026102803,
+    "q1": {
+      "output": "结果/A题/01_感官评分/品评不确定性_v1",
+      "change_predictor": false,
+      "cluster": "beer-taster; keep all repeat trials within taster",
+      "interval": "descriptive_cluster_SE_not_prediction_interval"
+    },
+    "q2": {
+      "output": "结果/A题/02_化合物风味分析/图正则固定对照_v1",
+      "alpha": 1000.0,
+      "gamma": 250.0,
+      "bootstrap_count": 200,
+      "graph": "fixed_supplied_spearman_abs_ge_0.6_signed_normalized_laplacian",
+      "accept_min_jaccard_gain": 0.02,
+      "accept_max_oob_mae_ratio": 1.05,
+      "fallback": "keep_original_top3; no_second_gamma_search"
+    },
+    "q3": {
+      "output": "结果/A题/03_生成迁移/多风格特异性_v1",
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "folds": "reuse_frozen_six_outer_folds",
+      "target_support_quantile": 0.9,
+      "role": "unused_in_optimization_but_internal_exploratory_not_blind"
+    },
+    "stop_rule": "one_fixed_comparison_per_module; preserve negative_results; no_physical_completion_claim",
+    "promotion_rule": "Q2_only_if_both_predeclared_thresholds_pass; Q1_Q3_do_not_change_candidates",
+    "historical_data_reuse": true
+  },
+  "input_sha256": {
+    "赛题\\A题\\附件\\1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果\\A题\\03_生成迁移\\双耦合与固定面板_v1\\逐源对照.csv": "4da56423acdfce2d9e6167284198459ae2f4bcbb1cf7dc8e44cc29cfb61e04e2",
+    "结果\\A题\\03_生成迁移\\双耦合与固定面板_v1\\候选与响应.npz": "26a8c26f6c7a11f5a8f3cdeaf527b8ced90f467768c99ec8bfb98c661924f7bc",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b"
+  },
+  "code_sha256": "7e1f305abae1a5643d43c42c6ffe6fa6c1d13d72b49052d57fbfb89b340f4dde",
+  "config_sha256": "20e53c14a40a5ef7341b58c06b6c15824b7861b7a09efff6fdca3c503c0667f7",
+  "artifacts": {
+    "11款主候选诊断状态.csv": "da7d778a45de7399ad8cda11f0d385a02ed21a5f09cce0702d0060a872016d5b",
+    "候选特异性汇总.csv": "880ebb854ff35a740d5f0a504521485a18723d7dd45a202e76bd5763a16c954a",
+    "判别数组.npz": "04b0efe86fdaa0bcdc6a8e7651950c2c0da9f4a59fc8477573dbca8d2492cf96",
+    "真实酒折外多风格判别.csv": "499edd9471c33077aecfd14e3c71fd011bdb4e8d18973311eca60b9899221ad3",
+    "迁移多风格与目标支持核验.csv": "c90360d67929551847cf8ebbeef176fc67b73b1c2e3ad19a99c5bd8eb61a2f59",
+    "逐折训练与判别质量.csv": "90d0b0f8ba01b5315847f773780d9ea23397c2f0c6c71c35c6a30a82b368b8ef",
+    "重复评价判别质量.csv": "5986e07943951fdff428ca878fb501c9f54d026ffb5ffddf841e93a289789343",
+    "模型/r1f1.joblib": "37434a7a98a82925ca87b1d6722defa11fec32908421173536dcbfba93a0cdb8",
+    "模型/r1f2.joblib": "cb707d6b7e226713180cd36c5e2bf835d0e35b40c206cccb07904e0c996ecf0d",
+    "模型/r1f3.joblib": "b361943d65ef44e5a07b97fbcb108ce549eadd98491ed72eedeb435c4dfd530e",
+    "模型/r2f1.joblib": "5445f8004d5aec54642a58a43544d014d04e529656e9d5ef210f931aa8cebee6",
+    "模型/r2f2.joblib": "959bffddbc6f66bc232df0a7fba502348ded9d5b5c5b2a4ff2f536822ab5cb0c",
+    "模型/r2f3.joblib": "4c5ede5228a7f0041e7e2b8bd70cef79259cec80d0242f0cdaface1977c480c3"
+  }
+}

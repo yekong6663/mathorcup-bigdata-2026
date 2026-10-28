@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "modules": [
+    {
+      "module": "q1",
+      "inputs_unchanged": true,
+      "artifacts_match": true
+    },
+    {
+      "module": "q2",
+      "inputs_unchanged": true,
+      "artifacts_match": true
+    },
+    {
+      "module": "q3",
+      "inputs_unchanged": true,
+      "artifacts_match": true
+    }
+  ],
+  "q1_units": 12500,
+  "q1_cluster_se_max_error": 2.220446049250313e-16,
+  "q2_bootstrap_draws": 200,
+  "q2_graph_solves_independently_checked": 5,
+  "q2_promotion_thresholds_rechecked": true,
+  "q3_candidate_units": 88,
+  "q3_score_max_error": 0.0,
+  "q3_real_oof_rows": 500,
+  "note": "numerical_verification_not_external_or_physical_validation"
+}
