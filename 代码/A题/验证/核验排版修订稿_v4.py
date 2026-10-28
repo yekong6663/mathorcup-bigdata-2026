@@ -78,6 +78,27 @@ def main():
     alltext=text(body)
     banned=['本文的处理对象限定为','本稿状态','假设的必要条件与例外处理','赛题要求','题面明文要求']
     assert not [s for s in banned if s in alltext]
+    phrases=json.loads((ROOT/'代码/A题/配置/摘要重点加粗.json').read_text(encoding='utf8'))['phrases']
+    active=False;highlighted=0;abstract_chars=0;actual_hits=[]
+    for p in body.findall('w:p',NS):
+        value=text(p)
+        if value=='摘要':active=True;continue
+        if value.startswith('关键词'):break
+        if not active:continue
+        expected=[False]*len(value)
+        for phrase in phrases:
+            at=value.find(phrase)
+            if at>=0:
+                actual_hits.append(phrase)
+                expected[at:at+len(phrase)]=[True]*len(phrase)
+        actual=[]
+        for run in p.findall('w:r',NS):
+            bold=run.find('w:rPr/w:b',NS)
+            is_bold=bold is not None and bold.get(W+'val','1') not in ['0','false','off']
+            actual.extend([is_bold]*len(text(run)))
+        assert actual==expected,('摘要加粗范围',value[:60])
+        highlighted+=sum(actual);abstract_chars+=len(actual)
+    assert sorted(actual_hits)==sorted(phrases)
     d=fitz.open(pdf);page0=d[0].get_text();page1=d[1].get_text()
     assert '关键词' in page0 and '摘要' in page0
     assert '目录' in page1 and '关键词' not in page1
@@ -119,6 +140,8 @@ def main():
         prose_paragraphs_with_two_character_indent=indented,
         table_text_horizontal_and_vertical_center=True,
         analysis_mindmaps=analysis_drawings,
+        abstract_bold_phrases=len(actual_hits),abstract_bold_characters=highlighted,
+        abstract_bold_fraction=highlighted/abstract_chars,
         decorative_rules=0,forbidden_phrases=0,horizontal_table_rule_min_pt=min(horizontal),
         horizontal_table_rule_max_pt=max(horizontal),artifacts_sha256=hashes)
     (OUT/'实际PDF与结构核验.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')

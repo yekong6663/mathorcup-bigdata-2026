@@ -9,6 +9,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.enum.style import WD_STYLE_TYPE
 from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
 from copy import deepcopy
+from 设置摘要重点加粗 import apply_emphasis,phrase_config
 
 ROOT=Path(__file__).resolve().parents[3]
 OUT=ROOT/'结果/A题/05_论文交付/排版修订_v4'
@@ -291,7 +292,9 @@ def main():
     front=FRONT.replace('OVERVIEW_DIAGRAM',(OUT/'思维导图/A题整体思维导图.png').as_posix())
     # Figure 1 is the unified overview; quantitative figures follow as 2—6.
     middle=re.sub(r'图\s*([1-5])(?!\d)',lambda m:'图'+str(int(m[1])+1),middle)
-    text='# '+TITLE+'\n\n## 摘要\n\n'+'\n\n'.join(ABSTRACT)+'\n\n**关键词**：感官评分；缺失增强；化合物关联；风格生成；约束优化\n\n【目录插入位置】\n\n'+front+'\n\n'+middle+'\n\n'+Q3+'\n\n'+references
+    abstract_markdown='\n\n'.join(ABSTRACT)
+    for phrase in phrase_config():abstract_markdown=abstract_markdown.replace(phrase,'**'+phrase+'**')
+    text='# '+TITLE+'\n\n## 摘要\n\n'+abstract_markdown+'\n\n**关键词**：感官评分；缺失增强；化合物关联；风格生成；约束优化\n\n【目录插入位置】\n\n'+front+'\n\n'+middle+'\n\n'+Q3+'\n\n'+references
     text=re.sub(r'!\[([^\]]*)\]\(([^)]+)\)',lambda m:'!['+m[1]+']('+str((src.parent/m[2]).resolve()).replace('\\','/')+')' if not re.match(r'^[A-Za-z]:/',m[2]) else m[0],text)
     text=re.sub(r'(?<!!)\[([^\]]+)\]\(([^)]+)\)',lambda m:m[0] if m[2].startswith(('http:','https:')) else m[1],text)
     # Assign concise captions to quantitative tables that previously had no title.
@@ -451,6 +454,7 @@ def main():
     # Remove inherited page borders, including double rules from older templates.
     for e in list(doc._element.xpath('.//w:pgBorders|.//w:pBdr')):e.getparent().remove(e)
     cp=doc.core_properties;cp.title=TITLE;cp.author='';cp.last_modified_by='';cp.comments=''
+    apply_emphasis(doc._element)
     doc.save(target)
     record=dict(source_markdown=src.relative_to(ROOT).as_posix(),source_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),
         markdown=MD.relative_to(ROOT).as_posix(),target=target.relative_to(ROOT).as_posix(),
