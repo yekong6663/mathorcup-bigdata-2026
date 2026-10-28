@@ -1,0 +1,5 @@
+﻿variant,evaluation_units,unique_beers,score_increase,margin_increase,margin_strictly_positive,candidate_tripel,unique_beers_classified_tripel,improved_margin_still_negative
+acid_only_eta1,22,11,22,18,2,2,1,16
+dual_empirical,22,11,22,18,2,2,1,16
+fixed_six_panel,22,11,22,18,2,2,1,16
+frozen_baseline,22,11,22,18,2,2,1,16

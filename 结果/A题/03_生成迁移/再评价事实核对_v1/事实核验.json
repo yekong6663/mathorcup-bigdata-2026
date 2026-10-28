@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "git_baseline": "4b4bb89462d616bee6b020670ea5aa19c5771137",
+  "input_sha256": {
+    "结果/A题/03_生成迁移/最小改动酸类对照_v1/全部种子对照.csv": "a4627015d1f25f80e419e95896ad2d24e338a6bb1ecc9cc17fa8bf361662fd48",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/全部种子分布与多样性.csv": "597b5d80ec4784ffc84a748eb65f83e5125b8b37bf654e89b3880b8fa5b6dfa9",
+    "结果/A题/03_生成迁移/多风格特异性_v1/迁移多风格与目标支持核验.csv": "c90360d67929551847cf8ebbeef176fc67b73b1c2e3ad19a99c5bd8eb61a2f59",
+    "结果/A题/03_生成迁移/双耦合与固定面板_v1/方法汇总.csv": "9dcf7116d9b97e297a96e2aa85452c4006db850af3473c497a327e3719c185c6",
+    "赛题/A题/2026年MathorCup大数据挑战赛-赛道A初赛.pdf": "494025cf76c5d47af576927fcf6cd3a073d61db5842d56aaf0ad4da5f4660a78",
+    "建议——Deepseek/18_第三问再评价_方法学提升与要求满足的分离.md": "1fe2357f8920d70856f55dcc05566bc3e61510f9b89b20f064eae1ccbd30abbe"
+  },
+  "code_sha256": "757f3997ce738b461f042c92d30cf45c58adece5cb076c919b2034501536e0a4",
+  "new_experiments": false,
+  "candidates_changed": false,
+  "percentage_arithmetic": {
+    "old": 81.25,
+    "current": 78.95,
+    "validity": "arithmetic_only_unvalidated_subjective_weights_and_ratings_not_contest_score"
+  },
+  "seed_checks": 600,
+  "artifacts": {
+    "余量提高与胜出类别区分.csv": "f7767ff78a5d624e2e2385408bc1295f84a2cd1e3621a6ea7f4c5258a2d38ab1",
+    "新旧版本多种子与重采样对照.csv": "2e5ac96bf283b193141697c36d04227a0ce56f47f1f360e7d222d63daf0c312b",
+    "逐种子六折均值复算.csv": "1c389d06e8f967aacb6465317d4a9aea0c5c5ab9a91f6bb0c5821edaa81a3366"
+  }
+}
