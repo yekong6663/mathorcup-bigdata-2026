@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "upper_bound_rows": 462,
+  "units": 22,
+  "unique_beers": 11,
+  "excluded_box_ball": 16,
+  "excluded_ball_only": 8,
+  "excluded_box_only": 0,
+  "witness_dual_max_gap": 4.298783551348606e-13,
+  "paired_metrics": 4,
+  "input_hashes_unchanged": true,
+  "candidate_changed": false,
+  "verifier_sha256": "26d34c9712943dc840ff2b098507f1e7a14a63a72491a9b9290fcfbfee1f18d3",
+  "computation_record_sha256": "f30205bce68f9a46c94dcf2f965fb0eea54834ca7aac5fb8ea6d32bf6c35ff89"
+}

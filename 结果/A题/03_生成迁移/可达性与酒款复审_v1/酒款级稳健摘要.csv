@@ -1,0 +1,5 @@
+﻿metric,beers,evaluations,beer_mean,percentile_025,percentile_975,positive_beers,negative_beers,one_sided_signflip_reference,interpretation
+tripel_score_gain,11,22,0.016744001643848497,0.005624291735714347,0.03452358569028888,11,0,0.00048828125,internal_conditional_sensitivity_not_external_confidence
+probability_margin_gain,11,22,0.05550579569657037,0.03164857153110153,0.08663695555720527,11,0,0.00048828125,internal_conditional_sensitivity_not_external_confidence
+geometric_margin_gain,11,22,0.016314809359957348,0.013991092893926464,0.019316378906484293,11,0,0.00048828125,internal_conditional_sensitivity_not_external_confidence
+latent_reduction_change,11,22,-0.00999998823761441,-0.009999989635917991,-0.00999998658697001,0,11,0.00048828125,internal_conditional_sensitivity_not_external_confidence
