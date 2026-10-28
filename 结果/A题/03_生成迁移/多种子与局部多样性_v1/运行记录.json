@@ -1,0 +1,120 @@
+{
+  "status": "completed",
+  "config": {
+    "version": "q3-generation-multiseed-diversity-v1",
+    "date": "2026-10-28",
+    "output_dir": "结果/A题/03_生成迁移/多种子与局部多样性_v1",
+    "seed_base": 2026102800,
+    "seed_replicates": 20,
+    "samples_per_style": 100,
+    "styles": [
+      "Tripel",
+      "Kriek",
+      "Lambic"
+    ],
+    "runs": [
+      "r1f1",
+      "r1f2",
+      "r1f3",
+      "r2f1",
+      "r2f2",
+      "r2f3"
+    ],
+    "seed_rule": "seed_base + replicate*10000 + run_index*100 + style_index*10 + stream; stream=0 selected-source,1 resample",
+    "selected_source": {
+      "Tripel": "bounded_quantile",
+      "Kriek": "style_empirical_copula",
+      "Lambic": "style_empirical_copula"
+    },
+    "methods": [
+      "selected_before",
+      "acid_repaired",
+      "resample"
+    ],
+    "acid_block": [
+      "acetic_acid.g.L.",
+      "lactic_acid.mg.L.",
+      "acids_sum"
+    ],
+    "training_residual_quantile": 0.95,
+    "tail_quantiles": [
+      0.1,
+      0.9
+    ],
+    "rounding_decimals_for_block_uniqueness": 12,
+    "near_copy_tolerance": 1e-08,
+    "collapse_alert_median_variance_ratio_lt": 0.5,
+    "collapse_alert_median_unique_fraction_lt": 0.5,
+    "projection_degradation_alert_median_ratio_gt": 1.05,
+    "seed_direction_consistency_fraction": 0.8,
+    "primary_distribution_metrics": [
+      "projection_wasserstein",
+      "marginal_wasserstein",
+      "common_pair_spearman_mae"
+    ],
+    "role": "fixed_fits_random_draw_sensitivity_internal_not_external_validation",
+    "method_selection": false,
+    "migration_changed": false,
+    "physical_evidence_added": false,
+    "stop_rule": "all_20_seeds_reported_no_seed_search_no_automatic_candidate_replacement"
+  },
+  "code_sha256": "12f8b98a832f933defddd1b005c7e963c133cc55637dae0ae7c924f5e5dad736",
+  "git_baseline": "05bf0b7ce4161c9b6735239ae7dc0c561906f9ae",
+  "input_sha256": {
+    "代码/A题/配置/第三问生成多种子与局部多样性.json": "889c2d552d3d7ec3c960fdbde60816cae59f716c55ad89b345962bb3c3f7a712",
+    "赛题/A题/附件/1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果/A题/03_生成迁移/酸类联合生成修正_v1/候选谱.npz": "99bf7f5171a02d52e124ea2ff27b4db300281ac45923dc2154afb7cacd63e0c7",
+    "代码/A题/配置/第三问有界生成.json": "c4e73017cf1de3c0ae8792d9bb729f4219acdfd5cb8466afc853f281137c74fa",
+    "代码/A题/配置/第三问酸类联合生成修正.json": "3c7a0efff8961335d8e2208bc7799c6caea8e1675b904acd9c2aa36d697f777b",
+    "结果/A题/03_生成迁移/双耦合与固定面板_v1/候选与响应.npz": "26a8c26f6c7a11f5a8f3cdeaf527b8ced90f467768c99ec8bfb98c661924f7bc",
+    "结果/A题/03_生成迁移/最终11款统计交付_v1/独立核验.json": "9810412d25677a796cd9260f0b52c095d193b090eb4b9d7a326e8b6556e246aa",
+    "文档/03_第三问/A题_生成多种子与局部多样性执行协议_20261028.md": "7ad51ec2ccec1f022253d6a99a396b43208bd568685535d58267b301eb2a7004",
+    "代码/A题/生成迁移/首轮生成.py": "67f79cf29e46309c6fa7532554649ef98627a6fe2b501bbd1546031f4491b924",
+    "代码/A题/生成迁移/有界生成对照.py": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34",
+    "代码/A题/生成迁移/酸类联合生成修正.py": "7c767850cffb5571775b476dce8062b6d404b7ec1fddedf43ae0d6627f8e818a",
+    "代码/A题/验证/感官变化与联合结构评价.py": "54155cd8a4c320ba0f360d346446cd3355dd54d8c1cb52cf21e68720e4b97112",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/模型/r1f1.joblib": "310fe21dca28250c8e8f2a7b7c2225494607c18b0d3b57e18d96b37486584dac",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/模型/r1f2.joblib": "4ff70eb50ac8dab7d7a5c790ae8daf2d7edc1a0b323548f6ad08c29a367db298",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/模型/r1f3.joblib": "2f6dd29022a4598c1481f6e2b9a1ebb1f05778f6a8d6eae6df344fe1a8f56b49",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/模型/r2f1.joblib": "f619dbdfdbf9e39311d9cc4122ddfc68bc1813faa6a8f96506aafd8a9f4ec0d8",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/模型/r2f2.joblib": "5d3637942db81a5396e99056014de1110bf1d376a1c10340ae900cd6c62ca923",
+    "结果/A题/03_生成迁移/原量表与迁移_v1/折内模型/r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b",
+    "结果/A题/03_生成迁移/条件边缘生成_v1/模型/r2f3.joblib": "5505a81b3f486c684cea6391644fd552dbd7570cca8722ce223b10be62e58b2d"
+  },
+  "environment": "D:\\数模\\2026年mathorcup大数据\\代码\\.conda\\envs\\mathorcup2026",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1"
+  },
+  "metric_groups": 1080,
+  "paired_groups": 360,
+  "synthetic_draw_rows": 108000,
+  "synthetic_rows_not_independent_beers": true,
+  "main_candidates_changed": false,
+  "physical_evidence_added": false,
+  "q1_q2_changed": false,
+  "artifacts": {
+    "修正配对代价与供体集中.csv": "52581d4f4f5d724c2dd37277b4a94c8dc545686ca311c6c03e146b23b0008170",
+    "全部种子分布与多样性.csv": "597b5d80ec4784ffc84a748eb65f83e5125b8b37bf654e89b3880b8fa5b6dfa9",
+    "全部酸类块.npz": "118368cc5e0abcb77b83be95792ad1593a724e270c3a92789856b93b767ac193",
+    "真实样本与训练参照.csv": "cdf16cfa6bdf87923c08342b7ca04d59fd2e960c6e7bf2141645f1f1f8d99a8f",
+    "跨种子方向一致性.csv": "cd48653e315ec81eda5aed0e21523509dd260490959b704e85399e701377d5f0",
+    "逐折20种子范围.csv": "3a0b922deddf17bea0547e5e3e076718fbbc6a87b502a8d908bba1882cadaadb",
+    "逐样本供体权重.csv": "f104823d741d897e4ecbdec837156ac1fe6534da4fd08737b69b3c85c5c6654b",
+    "酸类块索引.csv": "a83331c64b894d7509318c72423883fbc16394e843950e0148c4c4e4cc1bf7b6",
+    "预设警示线核验.csv": "f91343a1a6d9dcd4ea661fe4b7592ec124274216ef5515eba63254e97af3789c",
+    "固定生成参数/r1f1.joblib": "e0837d2c6b720f0e211ae4eba9ae4b426ed0d68f5bc884ff9f8f3b9d0b9793fd",
+    "固定生成参数/r1f2.joblib": "8e79c75a6c62c0cc1eb84faf5f9cf0030c314343b0c8a759096372a721b311ad",
+    "固定生成参数/r1f3.joblib": "2bda72c14a6063bff82d99332c01d418ad95c87aa877e0eec8c025cc7676ff30",
+    "固定生成参数/r2f1.joblib": "bfbe799fc32f0e77bbe2b1b3db1034a86999ee387d877737f9aa5cc22150ca32",
+    "固定生成参数/r2f2.joblib": "d8ba67517d00f4554d5e94ba4475d87f82267ce4e2550beeacd337a6f90206c1",
+    "固定生成参数/r2f3.joblib": "721e70b0f55369b5934e4d70a7395c1b17ead76649295d415805038ef7382dce"
+  }
+}

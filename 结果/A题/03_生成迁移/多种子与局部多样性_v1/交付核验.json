@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "all_metric_batches": 1080,
+  "all_twenty_seeds_present": true,
+  "summary_ratios_checked": true,
+  "plot_hashes_checked": true,
+  "new_document_links_checked": 10,
+  "plot_size": [
+    2193,
+    1224
+  ],
+  "image_visually_inspected": true,
+  "main_delivery_unchanged": true
+}

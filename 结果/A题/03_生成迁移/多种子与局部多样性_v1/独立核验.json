@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "replayed_spectrum_batches": 1080,
+  "independently_checked_distribution_batches": 162,
+  "stored_acid_block_max_difference": 0.0,
+  "all_seed_rules_checked": true,
+  "all_hashes_checked": true,
+  "original_delivery_unchanged": true,
+  "diversity_warning_groups": 2,
+  "projection_cost_warning_groups": 0,
+  "note": "internal_fixed_fit_sampling_diagnostic_not_physical_or_external_validation"
+}

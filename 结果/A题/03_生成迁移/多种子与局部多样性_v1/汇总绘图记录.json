@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/全部种子分布与多样性.csv": "597b5d80ec4784ffc84a748eb65f83e5125b8b37bf654e89b3880b8fa5b6dfa9",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/真实样本与训练参照.csv": "cdf16cfa6bdf87923c08342b7ca04d59fd2e960c6e7bf2141645f1f1f8d99a8f",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/修正配对代价与供体集中.csv": "52581d4f4f5d724c2dd37277b4a94c8dc545686ca311c6c03e146b23b0008170",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/跨种子方向一致性.csv": "cd48653e315ec81eda5aed0e21523509dd260490959b704e85399e701377d5f0",
+    "结果/A题/03_生成迁移/多种子与局部多样性_v1/独立核验.json": "4500113fb6bd6f197d00b9177938378e25652d6d702ac651cbab4427a458b363"
+  },
+  "code_sha256": "743172b874e585a08d73715f295a90c1741c874c5f988a54667ea1037bb4979f",
+  "all_seeds_included": true,
+  "embedded_figure_title": false,
+  "no_confidence_interval_claim": true,
+  "artifacts": {
+    "局部多样性训练参照汇总.csv": "084e00d89bf4948e1df144afd257f4191838f02875a1892bf776badf1d7cdcab",
+    "种子均值绘图数据.csv": "8868a05428a0398bd88c8803da3603cc69e77875872ffff9f0cffbbe527da251",
+    "图像/酸类多样性.png": "ce16b46168a2cf462c9a8b2f1f22c6f8d89c47e0069587152f6c60cf91649fd1",
+    "图像/酸类多样性.svg": "13f393cfe485126a0c2377e3c0b8edcbee7305a13765d095227a8f342e1601ac"
+  }
+}
