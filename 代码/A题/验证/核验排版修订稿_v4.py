@@ -143,7 +143,13 @@ def main():
             if end-start>250:horizontal.append(end-start)
     assert horizontal and min(horizontal)>440,('窄表线',min(horizontal) if horizontal else None)
     figure_captions=[t for t in captions if t.startswith('图')]
-    assert len(figure_captions)==14 and table_count==20
+    assert len(figure_captions)==14 and table_count==18
+    manuscript=(ROOT/'文档/04_写作与图表/论文排版内容_v4.md').read_text('utf8')
+    dictionary=manuscript.split('## 5.1 数据字典',1)[1].split('## 5.2 缺失与异常',1)[0]
+    records=[p for p in dictionary.split('\n\n') if p.strip()]
+    assert len(records)==12 and '|' not in dictionary and '\t' not in dictionary
+    assert all(p.startswith('文件：') for p in records[:8])
+    assert all(p.startswith('检查项：') for p in records[8:])
     positions={}
     for i in range(2,len(d)):
         for label in ['六、问题一的建模与求解','七、问题二的建模与求解',
@@ -163,7 +169,7 @@ def main():
     result=dict(status='passed',pages=len(d),body_pages=len(d)-2,abstract_and_keywords_only_page1=True,
         first_page_bottom_pt=last,first_page_usable_height_fill=(last-56.7)/(785.2-56.7),toc_page=2,
         chapters=heads,tables=table_count,table_details=table_details,native_symbol_rows=17,
-        native_symbol_explanation_variables=explanation_math,
+        native_symbol_explanation_variables=explanation_math,data_dictionary_prose_records=len(records),
         captions_centered=len(captions),caption_font_pt=9.5,body_font_pt=10.5,
         prose_paragraphs_with_two_character_indent=indented,
         table_text_horizontal_and_vertical_center=True,
@@ -180,6 +186,7 @@ def main():
         extension_sha256=hashlib.sha256((ROOT/'代码/A题/验证/补充论文图表与建模内容.py').read_bytes()).hexdigest(),
         results_extension_sha256=hashlib.sha256((ROOT/'代码/A题/验证/补充三问结果图正文.py').read_bytes()).hexdigest(),
         method_rationale_revision_sha256=hashlib.sha256((ROOT/'代码/A题/验证/润色论文方法依据.py').read_bytes()).hexdigest(),
+        data_dictionary_prose_sha256=hashlib.sha256((ROOT/'代码/A题/验证/数据字典改为文字.py').read_bytes()).hexdigest(),
         final_artifacts_sha256=hashes)
     (OUT/'构建记录.json').write_text(json.dumps(build,ensure_ascii=False,indent=2),encoding='utf8')
     print(json.dumps({k:v for k,v in result.items() if k not in ['table_details','chapters','artifacts_sha256']},ensure_ascii=False))

@@ -18,21 +18,11 @@
     "九、模型的评价、改进与推广",
     "十、参考文献"
   ],
-  "tables": 20,
+  "tables": 18,
   "table_details": [
     {
       "chapter": "四、符号说明",
       "columns": 2,
-      "width_twips": 9072
-    },
-    {
-      "chapter": "五、数据预处理",
-      "columns": 5,
-      "width_twips": 9072
-    },
-    {
-      "chapter": "五、数据预处理",
-      "columns": 3,
       "width_twips": 9072
     },
     {
@@ -128,10 +118,11 @@
     "j",
     "j"
   ],
-  "captions_centered": 33,
+  "data_dictionary_prose_records": 12,
+  "captions_centered": 31,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 168,
+  "prose_paragraphs_with_two_character_indent": 180,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
   "figures": 14,
@@ -167,7 +158,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "2ac8f2a84e340225e0887b8870823031bb3ea16f56c1292762877738b7510ef2",
-    "A2603529_排版修订稿.pdf": "5a204fde3792125d5e04ddd107f2fef9564f354936fcc42bca62d4b5f04398ea"
+    "A2603529_排版修订稿.docx": "25acb6e8dd3dfafcf36c0971e142720c7d39d8a47e692038ff2dec567e53cb11",
+    "A2603529_排版修订稿.pdf": "702492c11369922f1a4582570f169a9e71b05b0ceb6de5e80f3e05438d560504"
   }
 }

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "source_reference": "4e93906",
+  "records": 12,
+  "file_records": 8,
+  "join_rule_records": 4,
+  "fields_preserved": 52,
+  "row_order_preserved": true,
+  "no_table_or_tab_in_section": true,
+  "word_paragraphs_match": true,
+  "preview_images_generated": false
+}

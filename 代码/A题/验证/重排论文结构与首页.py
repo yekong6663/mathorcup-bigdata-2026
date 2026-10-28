@@ -13,6 +13,7 @@ from 设置摘要重点加粗 import apply_emphasis,phrase_config
 from 补充论文图表与建模内容 import enhance
 from 补充三问结果图正文 import enhance_results
 from 润色论文方法依据 import revise
+from 数据字典改为文字 import convert
 
 ROOT=Path(__file__).resolve().parents[3]
 OUT=ROOT/'结果/A题/05_论文交付/排版修订_v4'
@@ -303,6 +304,7 @@ def main():
     text=enhance(text)
     text=enhance_results(text)
     text=revise(text)
+    text=convert(text)
     # Assign concise captions to quantitative tables that previously had no title.
     lines=text.splitlines();named=[];chapter=0;counts={};in_table=False
     chapters={'五':5,'六':6,'七':7,'八':8}

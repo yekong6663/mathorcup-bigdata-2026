@@ -65,18 +65,18 @@ def main():
         tail=md.split('**图'+number+'　'+name+'**',1)[1].lstrip()
         paragraph=tail.split('\n\n',1)[0]
         assert 2<=paragraph.count('。')<=3,(name,paragraph)
-    assert len(re.findall(r'^\*\*表\s*\d+-\d+',md,re.M))==19 # symbols have no caption
+    assert len(re.findall(r'^\*\*表\s*\d+-\d+',md,re.M))==17 # symbols have no caption
     evidence=pd.read_csv(ROOT/'结果/A题/02_化合物风味分析/当前同规格证据视图_v1/当前固定Ridge证据_唯一口径.csv')
     counts=evidence.fixed_ridge_evidence.value_counts().to_dict()
     assert counts=={'探索性/低稳定':78,'有限':49,'较充分':23}
     assert '| 较充分 | 23 |' in md and '| 有限 | 49 |' in md and '| 探索性 | 78 |' in md
-    tables=20;result=dict(passed=True,original_models_retrained=False,
+    tables=18;result=dict(passed=True,original_models_retrained=False,
         frozen_Q1_Q2_artifacts_unchanged=len(manifest['artifacts']),input_hashes_unchanged=len(info['source_sha256']),
         preprocessing_shape=list(X.shape),statistic_fields_checked=len(st),variance_ddof=0,
         correlation_pairs_independently_recomputed=66,same_protocol_comparisons=len(errors),
         maximum_mae_recalculation_difference=max(errors),full_training_selection=selected,
         added_figures=3,figures_before=7,figures_after=10,figure_increase_fraction=3/7,current_paper_figures=len(figures),
-        tables_before=16,tables_after=tables,all_visuals_increase_fraction=(10+tables)/(7+16)-1,
+        tables_before=16,tables_after=tables,all_visuals_increase_fraction=(len(figures)+tables)/(7+16)-1,
         Q2_evidence_counts=counts,
         new_figure_explanations_sentences='2–3 each',
         figures={name:sha(OUT/(name+'.png')) for _,name in figures[1:4]})

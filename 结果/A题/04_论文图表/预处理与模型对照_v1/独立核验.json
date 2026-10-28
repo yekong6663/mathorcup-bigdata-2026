@@ -19,8 +19,8 @@
   "figure_increase_fraction": 0.42857142857142855,
   "current_paper_figures": 14,
   "tables_before": 16,
-  "tables_after": 20,
-  "all_visuals_increase_fraction": 0.30434782608695654,
+  "tables_after": 18,
+  "all_visuals_increase_fraction": 0.3913043478260869,
   "Q2_evidence_counts": {
     "探索性/低稳定": 78,
     "有限": 49,
