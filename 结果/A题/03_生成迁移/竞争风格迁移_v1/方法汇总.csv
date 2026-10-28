@@ -1,0 +1,3 @@
+﻿variant,units,hard_pass,meaningful_geometry,geometry_gain_mean,distance_reduction,cost_mean,tripel_score_mean,margin_mean,margin_improved_vs_baseline,tripel_class,target_support
+competitive_centroid,22,22,7,0.003714198206503826,0.5269265165963414,0.036275019801077384,0.0608601920483871,-0.5959295998622361,6,2,17
+frozen_six_panel,22,22,0,0.0,0.5269265115519718,0.03627501980113951,0.05414416299368616,-0.6117321155030475,0,2,17
