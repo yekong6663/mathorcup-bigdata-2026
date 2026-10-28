@@ -1,0 +1,32 @@
+{
+  "version": "q3-minimal-acid-repair-v1",
+  "date": "2026-10-28",
+  "reference_dir": "结果/A题/03_生成迁移/多种子与局部多样性_v1",
+  "output_dir": "结果/A题/03_生成迁移/最小改动酸类对照_v1",
+  "variants": ["gated_segment", "minimum_band_box"],
+  "preserve_feasible_points_exactly": true,
+  "feasible_tolerance": 0.0000000001,
+  "projection_iterations": 80,
+  "acceptance": {
+    "all_band_and_style_box_feasible": true,
+    "all_nonacid_unchanged": true,
+    "all_feasible_inputs_unchanged": true,
+    "all_movement_not_above_old": true,
+    "max_primary_distribution_mean_ratio": 1.01,
+    "max_covariance_mean_ratio": 1.02,
+    "max_mmd_mean_increase": 0.0005,
+    "max_support_reject_mean_increase": 0.02,
+    "max_unique_fraction_mean_decrease": 0.01,
+    "max_block_copy_mean_increase": 0.01,
+    "max_crossblock_corr_error_mean_increase": 0.01,
+    "max_mean_absolute_log_variance_calibration_increase": 0.02,
+    "scope": "each_of_three_styles_all_checks; no_posthoc_style_switch"
+  },
+  "if_both_pass_priority": "minimum_band_box",
+  "if_no_pass": "retain_current_delivery_and_all_negative_results",
+  "promotion": "only_after_independent_verification; export_all_2100_and_recompute_same_model_50d_portraits",
+  "migration_changed": false,
+  "q1_q2_changed": false,
+  "physical_evidence_added": false,
+  "stop_rule": "one_fixed_comparison_no_tolerance_or_threshold_search"
+}
