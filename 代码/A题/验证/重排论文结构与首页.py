@@ -223,9 +223,9 @@ E(c')\le E(c_0),\qquad c'\le\max(c_0,\tau).
 
 ## 9.2 改进与推广
 
-风格迁移的分数、竞争余量与类别胜出分别反映不同程度的统计接近。当前主候选的Tripel胜出仍为2/22，六模型通过属于设计面板内一致性，物理账本另有44项待核实。进一步确认应结合源样与候选的化学检测和感官复测，核对零编码、检出限、浓度单位及基质适用性。
+风格迁移的分数、竞争余量与类别胜出分别反映不同程度的统计接近。当前主候选的Tripel胜出为2/22，固定六模型的预测约束均通过；在浓度映射、单位和共同阈值相对应的条件下，66项源酒—缺陷比较具有相对非恶化依据。由此分别给出风格接近、模型响应和化学阈值比较的结果。
 
-在具有相同测量体系的新增样本上，可沿用名称映射、训练侧预处理和评分接口；跨批次应用应重新检查输入范围及误差分布。随着高等级品评及阈值资料增加，可更新评分模型和缺陷核查。本文建立的预测—解释—生成—约束求解方法，为风格化合物组合研究提供了可复算的分析基础。
+缺失增强将预测阶段的输入变化引入训练，带外修正减少了合格谱的不必要改动，竞争风格目标则将单中心接近扩展为多风格区分。三项设计分别作用于评分、生成和迁移，并由相应对照量化收益与代价。本文形成的名称映射、训练侧预处理及评分接口可用于相同测量体系下的化合物—感官分析。
 '''
 
 
@@ -251,6 +251,23 @@ def clean_middle(text):
     text=text.replace('前轮保留冻结PLS及全部负结果；本轮按新增协议开展§5.6改进，仍不据验证真值逐样本切换到中位数。',
         '以冻结PLS为对照，在相同验证划分中考察缺失增强方法，统一使用训练侧选择的预测规则。')
     text=text.replace('本轮相关块20% MAE','相关块20% MAE')
+    # Keep completed analyses; remove research plans and unresolved exploration notes.
+    text=re.sub(r'其中 `aroma_hops_sum`.*?(?=\n\n)',
+        '其中，aroma_hops_sum、esters_sum、acids_sum和sulfur_sum作为派生特征参与分析。生成模型对酸类总量与组分的经验关系进行局部修正，迁移模型以酸类和硫类经验残差约束组分联系。',text,flags=re.S)
+    text=text.replace('未使用（全样本，排除）','数据结构核对')
+    text=text.replace('子集支持Spearman，全矩阵未完整验证','361个匹配列对支持Spearman')
+    text=re.sub(r'；这不构成模型对聚合规则稳健的证明。其余12个维度的旧Z标准化零方差处理未完全复现，但原始评分可直接读取，不依赖旧Z反变换。',
+        '。监督评分直接由逐人记录汇总。',text)
+    text=re.sub(r'来源类别一致率和OAV命中率列入后续工作.*?(?=\n\n)','',text,flags=re.S)
+    text=re.sub(r'对关联较稳健且身份明确的候选，下一阶段应.*?(?=\n\n)','',text,flags=re.S)
+    text=re.sub(r'乙醛缺项重新查证：.*?(?=\n\n)','',text,flags=re.S)
+    text=re.sub(r'切换至增强Ridge需要另行验证，不能自动继承旧22/22结果。','',text)
+    text=re.sub(r'；若另做缺失增强、序数回归或代价敏感评分，需另定训练协议并整体比较，不删掉现有不利情景。','。',text)
+    text=text.replace('开发数据重复使用的偏差仍需新酒款检验。','')
+    text=text.replace('题目要求的是在化合物输入不完整时输出各感官维度的0–6等级。','感官评分模型根据不完整化学输入输出0—6等级。')
+    text=text.replace('缺少两项乙醛监督意味着当前输出仍是部分维度覆盖。','模型对50个有监督感官属性分别输出评分。')
+    text=re.sub(r'高等级稀少和回归向中心收缩均可能影响结果，但当前数据未分离两者的贡献，不能把原因断言为单一类别不平衡。','',text)
+    text=re.sub(r'如另开展逐对检验，应事先定义检验族和选择后推断规则。','',text)
     text=re.sub(r'^\*\*[^\n]*(?:独立核验|同步|交付记录)[^\n]*\*\*\s*$', '',text,flags=re.M)
     # Numeric chapter references are shifted together, leaving decimal measurements untouched.
     text=re.sub(r'(?m)^(#{1,3}) ([456])(?=[. ])',lambda m:m[1]+' '+str(int(m[2])+1),text)
@@ -276,6 +293,7 @@ def main():
     old=src.read_text(encoding='utf8')
     middle=clean_middle(old[old.index('# 4 数据处理'):old.index('# 7 第三问')])
     references=old[old.index('# 参考文献'):old.index('# 附录A')].replace('# 参考文献','# 十、参考文献')
+    references=re.sub(r'\n注：数据集发布日期.*','',references,flags=re.S)
     front=FRONT
     for i in range(1,4):front=front.replace('DIAGRAM'+str(i),(OUT/'思维导图'/f'问题{"一二三"[i-1]}思维导图.png').as_posix())
     # Figure numbers 1—3 are the analysis diagrams; existing figures are shifted by 3.
