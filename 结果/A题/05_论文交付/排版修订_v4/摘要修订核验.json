@@ -1,0 +1,29 @@
+{
+  "paragraphs_before": [
+    139,
+    253,
+    254,
+    228,
+    211
+  ],
+  "paragraphs_after": [
+    88,
+    321,
+    303,
+    305,
+    146
+  ],
+  "first_reduction_fraction": 0.36690647482014394,
+  "last_reduction_fraction": 0.30805687203791465,
+  "total_before": 1085,
+  "total_after": 1163,
+  "body_after_keywords_unchanged": true,
+  "preview_images_generated": false,
+  "passed": true,
+  "pages": 27,
+  "body_pages": 25,
+  "pages_after_abstract_text_unchanged": true,
+  "abstract_and_keywords_on_page1": true,
+  "first_page_usable_height_fill": 0.9681220709827556,
+  "abstract_bold_phrases": 18
+}
