@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "candidate_rows": 44,
+  "prediction_values": 13200,
+  "prediction_max_error": 0.0,
+  "tree_leaf_checks": 88,
+  "certificate_intervals_checked": 15630,
+  "selected_epsilon": 0.01,
+  "eligible_for_full_display": true,
+  "diagnostic_used_only_after_candidate_freeze": true,
+  "diagnostic_model_sha256": {
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r1f1.joblib": "37434a7a98a82925ca87b1d6722defa11fec32908421173536dcbfba93a0cdb8",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r1f2.joblib": "cb707d6b7e226713180cd36c5e2bf835d0e35b40c206cccb07904e0c996ecf0d",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r1f3.joblib": "b361943d65ef44e5a07b97fbcb108ce549eadd98491ed72eedeb435c4dfd530e",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r2f1.joblib": "5445f8004d5aec54642a58a43544d014d04e529656e9d5ef210f931aa8cebee6",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r2f2.joblib": "959bffddbc6f66bc232df0a7fba502348ded9d5b5c5b2a4ff2f536822ab5cb0c",
+    "结果/A题/03_生成迁移/多风格特异性_v1/模型/r2f3.joblib": "4c5ede5228a7f0041e7e2b8bd70cef79259cec80d0242f0cdaface1977c480c3"
+  },
+  "input_hashes_unchanged": true,
+  "physical_unknowns_heldout": 44,
+  "physical_joint_guarantee_lower_bound": 0,
+  "verifier_sha256": "36a2823d4bbbdbc1c74df58c43fb944293e9bc34a024e7d89507455c631f5833",
+  "artifacts": {
+    "方法汇总.csv": "e98564e8f3a346f1f371a41bb55c7f0d14cd01e0b94e483dc1f41c5428d11721",
+    "冻结判别与目标支持.csv": "587220a3c467e2b3bf812819733bbcbc6b5080c8bcab8dff146d50363a3cc6c3",
+    "同谱50维画像.csv": "53940488e2f2657493f0328408d345973753f91638967576bc270dace4bb703c",
+    "固定门槛验收.csv": "2519104cf94b2dbfb90b69cd675e97b2a69f55b87a51def16d523bb2500e3f48"
+  }
+}

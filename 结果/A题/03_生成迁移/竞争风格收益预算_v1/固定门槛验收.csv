@@ -1,0 +1,11 @@
+﻿epsilon,criterion,passed
+0.01,hard_conditions_all22,True
+0.01,geometric_improved,True
+0.01,diagnostic_margin_improved,True
+0.01,diagnostic_score_mean_not_decrease,True
+0.01,diagnostic_class_count_not_decrease,True
+0.03,hard_conditions_all22,True
+0.03,geometric_improved,True
+0.03,diagnostic_margin_improved,True
+0.03,diagnostic_score_mean_not_decrease,True
+0.03,diagnostic_class_count_not_decrease,True
