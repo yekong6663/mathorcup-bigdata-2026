@@ -58,7 +58,7 @@ def enhance(text):
         f"66个非重复字段对的相关系数平均绝对变化为{info['correlation']['mean_absolute_change']:.5f}，最大为{info['correlation']['maximum_absolute_change']:.5f}，所示结构总体接近。"
         '该比较为所示字段在预处理后保留主要关联结构提供描述性依据，第二问仍采用核实后的原始相关矩阵构图。')
     preprocessing += ('\n热力图中，AA、HOP、MP、DA、MB、EI、FUR、PA、EN分别表示乙酸戊酯、酒花香聚合列、甲基吡嗪、双乙酰、3-甲基丁醛、异丁酸乙酯、糠醛、苯乙醛和烟酸乙酯，EST、ACID、SUL表示酯、酸、硫三个聚合列。\n')
-    preprocessing += '\n缺失填补及截断会改变并列秩与有效样本集合，因此回归输入的相关结构重新计算；第二问网络仍采用已核实的原始相关矩阵，保持其分析对象一致。\n\n'
+    preprocessing += '\n填补和截断可能改变部分数据的排序及可用样本，回归分析据此使用处理后的输入；化合物相关网络则直接采用核实后的原始相关矩阵。\n\n'
     text = text.replace('# 六、问题一的建模与求解', preprocessing+'# 六、问题一的建模与求解', 1)
 
     q1 = r'''
