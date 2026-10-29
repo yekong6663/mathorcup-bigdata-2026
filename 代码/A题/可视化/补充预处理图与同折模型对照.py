@@ -39,10 +39,9 @@ def draw_missing_distribution(X, fields):
     values, freq = np.unique(counts, return_counts=True)
     assert len(X) == 250 and int(totals.sum()) == 73
     assert values.tolist() == [0, 1, 2, 3] and freq.tolist() == [187, 55, 6, 2]
-    # 以论文版心实际宽度绘图，图例9.5磅与正文图题字号一致。
-    fig = plt.figure(figsize=(6.22, 4.65))
-    ax = fig.add_axes([.10, .45, .34, .51])
-    bx = fig.add_axes([.56, .45, .34, .51])
+    # 上下排列为扇区外标注留出空间，保持小扇区逐项可读。
+    fig, (ax, bx) = plt.subplots(2, 1, figsize=(6.22, 5.5))
+    fig.subplots_adjust(left=.02, right=.98, bottom=.02, top=.98, hspace=.18)
     numbers = totals[order]
     blues = ['#174A7E', '#286BA9', '#3984C2', '#519AD0', '#6CADD8',
              '#84BCE0', '#9DCCE8', '#B5DAEF', '#D0E8F5']
@@ -50,17 +49,39 @@ def draw_missing_distribution(X, fields):
                        wedgeprops={'edgecolor': 'white', 'linewidth': 1})
     labels = [f'{names[fields[j]]}  {int(n)}（{n/73:.1%}）'
               for j, n in zip(order, numbers)]
-    fig.legend(wedges, labels, loc='upper center', bbox_to_anchor=(.5, .45),
-               frameon=False, fontsize=9.5, ncol=3, handlelength=.7,
-               handletextpad=.25, columnspacing=.55, labelspacing=.35, borderaxespad=0)
     slices, _ = bx.pie(freq, colors=['#174A7E', '#3984C2', '#84BCE0', '#C4E2F2'],
                        startangle=90, counterclock=False,
                        wedgeprops={'edgecolor': 'white', 'linewidth': 1})
-    fig.legend(slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
-                        for v, n in zip(values, freq)],
-               loc='upper center', bbox_to_anchor=(.5, .26), frameon=False,
-               fontsize=9.5, ncol=3, handlelength=.7, handletextpad=.25,
-               columnspacing=.55, labelspacing=.4, borderaxespad=0)
+    def label_wedges(axis, parts, descriptions, move_right=()):
+        by_side = {-1: [], 1: []}
+        for wedge, label in zip(parts, descriptions):
+            angle = np.deg2rad((wedge.theta1 + wedge.theta2) / 2)
+            x, y = np.cos(angle), np.sin(angle)
+            side = 1 if x >= 0 or any(label.startswith(name) for name in move_right) else -1
+            by_side[side].append((y, x, label))
+        for side, items in by_side.items():
+            items.sort(key=lambda item: item[0])
+            positions = np.linspace(-1.0, 1.0, len(items)) if len(items) > 1 else [items[0][0]]
+            for (y, x, label), target_y in zip(items, positions):
+                radius = 1.10
+                start = np.arctan2(y, x)
+                end = np.arcsin(target_y / radius)
+                if side < 0:
+                    end = np.pi - end
+                    if start < 0:
+                        start += 2*np.pi
+                angles = np.linspace(start, end, 50)
+                outer_x = side*np.sqrt(radius**2-target_y**2)
+                axis.plot([x, radius*x], [y, radius*y], color='#73879A', lw=.7)
+                axis.plot(radius*np.cos(angles), radius*np.sin(angles), color='#73879A', lw=.7)
+                axis.plot([outer_x, side*1.24], [target_y, target_y], color='#73879A', lw=.7)
+                axis.text(side*1.30, target_y, label,
+                          ha='left' if side > 0 else 'right', va='center', fontsize=9.5)
+        axis.set_xlim(-2.55, 2.55)
+        axis.set_ylim(-1.25, 1.25)
+    label_wedges(ax, wedges, labels, move_right=('糠醛', '苯乙醛'))
+    label_wedges(bx, slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
+                              for v, n in zip(values, freq)])
     save_figure(fig, OUT, '缺失分布图')
 
 
