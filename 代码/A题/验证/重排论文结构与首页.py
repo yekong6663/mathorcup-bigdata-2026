@@ -347,6 +347,10 @@ def main():
         text=text.replace(original,replacement,1)
     text=revise_formula_notes(text)
     text=apply_math_typography(text)
+    old_network='化合物Spearman相关网络。231个节点按固定布局展示，$|\\rho|\\ge 0.6$保留266条边及101个孤立节点。颜色与连边反映统计结构，图中距离、方向和团簇均不能解释为化学反应路径或因果调控。'
+    new_network='图中左侧为包含99个节点的主体连通分量，中间为其余12个连通分量，右侧为101个孤立节点。全网共231个节点、266条边，边的实线与虚线分别表示正相关和负相关；孤立节点表示在所设阈值下未与其他字段连边。图中节点位置和连线只用于展示统计关联。'
+    assert old_network in text
+    text=text.replace(old_network,new_network,1)
     text=text.replace('图注：','').replace('图注:','')
     # Assign concise captions to quantitative tables that previously had no title.
     lines=text.splitlines();named=[];chapter=0;counts={};in_table=False
