@@ -41,6 +41,12 @@ def revise_audit(text):
     for old, new in replacements:
         if old in text:
             text = text.replace(old, new)
+    old = (r'PLS通过输入与响应之间的协变方向压缩相关化学信息，适合用较少潜分量联合描述多项感官评分[3]；Ridge以系数收缩缓解共线性造成的估计波动，可作为保留全部输入的正则化对照[4]。PLS在训练侧迭代提取输入与多输出响应的协变潜分量并回归，10个外折及全量内层均选PLS(10)。初始PLS参照模型的预测写为\(\hat y(x)=\operatorname{clip}(\hat f(T(x)),0,6)\)，整数化采用\(\hat g=\lfloor\hat y+0.5\rfloor\)。这是均分等级，不是逐位品评者评分。')
+    new = (r'PLS通过提取化学输入与感官评分共同变化的方向，以少量潜分量描述多项感官属性[3]；Ridge则收缩回归系数，减轻化学字段间相关性对参数估计的影响[4]。在初始选模中，10个外层折及全量训练集的内层验证均选择10个潜分量的PLS模型。对于输入$x$，模型预测均分及其对应的整数等级分别为' + '\n\n'
+           + r'\[' + '\n' + r'\widehat y(x)=\operatorname{clip}\bigl(\widehat f(T(x)),0,6\bigr),\qquad \widehat g=\left\lfloor\widehat y+0.5\right\rfloor.' + '\n' + r'\]' + '\n\n'
+           + r'其中，$\widehat f$为拟合的评分函数；$\widehat y$为限制在0—6分的预测均分；$\widehat g$为按半分向上规则得到的整数等级。该等级对应多次品评的均分。')
+    assert old in text
+    text = text.replace(old, '\n\n' + new, 1)
     start = text.index('例如，`clove` 维的 linalool')
     end = text.index('\n\n', start)
     text = text[:start] + ('clove目标中，linalool的重采样入选频率为0.757，但该目标的MAE较中位数基线增加34.55%，说明入选频率需要结合预测误差解释。bitternes（附件字段原拼写）目标中，辛酸乙酯和癸酸乙酯的入选频率分别为0.846和0.726，两者至少一项入选的频率为0.934。该并集计数描述候选集合的覆盖情况；由于并集包含各单体入选事件，仅凭这一数值尚不足以证明成分可替代或识别共同上游机制。') + text[end:]
