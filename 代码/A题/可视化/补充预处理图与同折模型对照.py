@@ -52,34 +52,23 @@ def draw_missing_distribution(X, fields):
     slices, _ = bx.pie(freq, colors=['#174A7E', '#3984C2', '#84BCE0', '#C4E2F2'],
                        startangle=90, counterclock=False,
                        wedgeprops={'edgecolor': 'white', 'linewidth': 1})
-    def label_wedges(axis, parts, descriptions, move_right=()):
+    def label_wedges(axis, parts, descriptions):
         by_side = {-1: [], 1: []}
         for wedge, label in zip(parts, descriptions):
             angle = np.deg2rad((wedge.theta1 + wedge.theta2) / 2)
             x, y = np.cos(angle), np.sin(angle)
-            side = 1 if x >= 0 or any(label.startswith(name) for name in move_right) else -1
-            by_side[side].append((y, x, label))
+            by_side[1 if x >= 0 else -1].append((y, x, label))
         for side, items in by_side.items():
             items.sort(key=lambda item: item[0])
             positions = np.linspace(-1.0, 1.0, len(items)) if len(items) > 1 else [items[0][0]]
             for (y, x, label), target_y in zip(items, positions):
-                radius = 1.10
-                start = np.arctan2(y, x)
-                end = np.arcsin(target_y / radius)
-                if side < 0:
-                    end = np.pi - end
-                    if start < 0:
-                        start += 2*np.pi
-                angles = np.linspace(start, end, 50)
-                outer_x = side*np.sqrt(radius**2-target_y**2)
-                axis.plot([x, radius*x], [y, radius*y], color='#73879A', lw=.7)
-                axis.plot(radius*np.cos(angles), radius*np.sin(angles), color='#73879A', lw=.7)
-                axis.plot([outer_x, side*1.24], [target_y, target_y], color='#73879A', lw=.7)
+                axis.plot([x, x*1.08, side*1.24], [y, y*1.08, target_y],
+                          color='#73879A', lw=.7, clip_on=False)
                 axis.text(side*1.30, target_y, label,
                           ha='left' if side > 0 else 'right', va='center', fontsize=9.5)
         axis.set_xlim(-2.55, 2.55)
         axis.set_ylim(-1.25, 1.25)
-    label_wedges(ax, wedges, labels, move_right=('糠醛', '苯乙醛'))
+    label_wedges(ax, wedges, labels)
     label_wedges(bx, slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
                               for v, n in zip(values, freq)])
     save_figure(fig, OUT, '缺失分布图')
