@@ -17,6 +17,7 @@ from 数据字典改为文字 import convert
 from 补充公式符号说明 import revise_formula_notes
 from 正文数学符号排版 import apply_math_typography
 from 完善图表分析 import enhance_figure_analysis
+from 补全图表说明与结论 import complete_notes
 from 按实际字宽分配表格列宽 import allocate
 
 ROOT=Path(__file__).resolve().parents[3]
@@ -369,6 +370,7 @@ def main():
         in_table=line.startswith('|')
         named.append(line)
     text='\n'.join(named).rstrip()+'\n'
+    text=complete_notes(text)
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_排版修订稿.docx'

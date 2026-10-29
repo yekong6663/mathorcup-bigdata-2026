@@ -10,8 +10,8 @@
   "caption_font_pt": 9.5,
   "table_width_twips": 9072,
   "status": "verified_after_actual_Word_render",
-  "pdf_pages": 27,
-  "body_pages": 25,
+  "pdf_pages": 28,
+  "body_pages": 26,
   "preview_images_generated": false,
   "extension_sha256": "09e73fd48d4cacb59e0b094a69e98e823fc59ead6577842086c44d41279faef7",
   "results_extension_sha256": "820d6a3ec7c338a2711aae644abbdb3fc14ba3c5bc04ebc10d5e1414e86614ad",
@@ -19,7 +19,7 @@
   "data_dictionary_prose_sha256": "2e3473e7b8170f34987ee8d76a85027153e46973a928139e6a47dde9be20c291",
   "table_width_allocator_sha256": "156212d7b4b7148c9be390f104e6bacee07756346e7fe65da6abc379ab028357",
   "final_artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "31597ee63cd0c95e3ab923babf5a6b1cb8eaaaa0cb2dc276435e6e2218b7ebe8",
-    "A2603529_排版修订稿.pdf": "a522e2e683bdf0866b0e9ea3cdb3b88a6e1a7407d4e16104df4871c2f448af49"
+    "A2603529_排版修订稿.docx": "af417907dee069ea75823be64b8ffbc8a4766d29e688719a8412421388daac6d",
+    "A2603529_排版修订稿.pdf": "b3ccefd420e6f792514a977080adda1b007a8eb63dac3c42c18820b4799b069f"
   }
 }
