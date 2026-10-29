@@ -19,6 +19,54 @@ BLUE, RED, GREEN, YELLOW = '#3076B5', '#C94F4F', '#38866A', '#D8AD37'
 def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
+def draw_missing_distribution(X, fields):
+    """左侧按字段统计缺失，右侧按酒款统计，分母统一为原始酒款数。"""
+    names = {
+        'amyl.acetate': '乙酸戊酯', 'aroma_hops_sum': '酒花香聚合列',
+        'methylpyrazine': '甲基吡嗪', 'X2.3.butanedione': '双乙酰',
+        'X3.methylbutanal': '3-甲基丁醛', 'ethyl.nicotinate': '烟酸乙酯',
+        'ethyl.isobutyrate': '异丁酸乙酯', 'furfural': '糠醛',
+        'phenylacetaldehyde': '苯乙醛',
+    }
+    configure()
+    plt.rcParams.update({'font.family': ['Times New Roman', 'SimSun'],
+                         'font.size': 8.5, 'axes.labelsize': 9,
+                         'xtick.labelsize': 8, 'ytick.labelsize': 8})
+    totals = np.isnan(X).sum(axis=0)
+    order = sorted(np.flatnonzero(totals), key=lambda j: (-totals[j], j))
+    assert set(fields[j] for j in order) == set(names)
+    counts = np.isnan(X).sum(axis=1)
+    values, freq = np.unique(counts, return_counts=True)
+    assert len(X) == 250 and int(totals.sum()) == 73
+    assert values.tolist() == [0, 1, 2, 3] and freq.tolist() == [187, 55, 6, 2]
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(6.5, 2.85),
+        gridspec_kw={'width_ratios': [1.45, 1], 'wspace': .30})
+    fig.subplots_adjust(left=.17, right=.985, bottom=.20, top=.97)
+    yy = np.arange(len(order))
+    numbers = totals[order]
+    ax.hlines(yy, 0, numbers, color=BLUE, linewidth=1.15, alpha=.65)
+    ax.scatter(numbers, yy, color=BLUE, s=25, zorder=3)
+    ax.set_yticks(yy, [names[fields[j]] for j in order])
+    ax.set_ylim(len(order)-.6, -.6)
+    ax.set_xlim(0, 39)
+    ax.set_xticks([0, 10, 20, 30])
+    ax.set_xlabel('缺失数量／项')
+    ax.tick_params(axis='y', length=0, pad=5)
+    ax.grid(axis='x', alpha=.35)
+    for y, n in zip(yy, numbers):
+        ax.text(n+1, y, f'{n}（{n/len(X):.1%}）', va='center', fontsize=8)
+    bx.bar(values, freq, color=['#929CA5', BLUE, BLUE, BLUE], width=.56)
+    bx.set_xticks(values, [f'{v}项' for v in values])
+    bx.set_xlabel('每款酒缺失字段数')
+    bx.set_ylabel('啤酒数量／款', labelpad=5)
+    bx.set_ylim(0, 215)
+    bx.set_yticks([0, 50, 100, 150, 200])
+    bx.grid(axis='y', alpha=.35)
+    for v, n in zip(values, freq):
+        bx.text(v, n+4, str(n), ha='center', va='bottom', fontsize=8)
+    save_figure(fig, OUT, '缺失分布图')
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     sources = [ROOT/'赛题/A题/附件/1.csv', Q1/'改进候选模型.joblib',
@@ -53,23 +101,7 @@ def main():
     configure()
     plt.rcParams.update({'font.family': ['Times New Roman', 'SimSun'],
                          'font.size': 8.5, 'axes.labelsize': 9, 'xtick.labelsize': 8, 'ytick.labelsize': 8})
-    # Missingness: original coordinate labels are retained, ordered only by missing count.
-    miss = st[st.missing_count.gt(0)].sort_values('missing_count', ascending=False)
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(6.5, 2.9),
-                               gridspec_kw={'width_ratios': [1.55, 1]}, layout='constrained')
-    yy = np.arange(len(miss))
-    ax.barh(yy, miss.missing_count, color=BLUE, height=.64)
-    ax.set_yticks(yy, miss.field, fontsize=8); ax.invert_yaxis()
-    ax.set_xlabel('缺失单元格数'); ax.set_xlim(0, 35); ax.grid(axis='x', alpha=.35)
-    for y, (_, row) in zip(yy, miss.iterrows()):
-        ax.text(row.missing_count+.5, y, f'{row.missing_count} / {row.missing_rate_before:.1%}', va='center', fontsize=8)
-    counts = np.isnan(X).sum(axis=1)
-    values, freq = np.unique(counts, return_counts=True)
-    bx.barh(values, freq, color=GREEN, height=.62)
-    bx.set_xlabel('啤酒数量'); bx.set_ylabel('单款啤酒缺失字段数'); bx.set_yticks(values)
-    bx.invert_yaxis(); bx.set_xlim(0, max(freq)*1.24); bx.grid(axis='x', alpha=.35)
-    for v, n in zip(values, freq): bx.text(n+3, v, str(n), va='center', fontsize=9)
-    save_figure(fig, OUT, '缺失分布图'); plt.close(fig)
+    draw_missing_distribution(X, fields)
 
     # The representative fields were selected by missingness/extreme-tail diagnosis, not prediction performance.
     chosen = [('amyl.acetate', '乙酸戊酯'), ('aroma_hops_sum', '酒花香聚合列'),
@@ -145,4 +177,13 @@ def main():
     print(json.dumps(info, ensure_ascii=False, indent=2))
 
 
-if __name__ == '__main__': main()
+if __name__ == '__main__':
+    if '--missing-only' in sys.argv:
+        source = ROOT/'赛题/A题/附件/1.csv'
+        raw = pd.read_csv(source)
+        fields = list(raw.columns[3:])
+        assert len(fields) == 231
+        draw_missing_distribution(raw[fields].to_numpy(float), fields)
+        print('已按原始250款酒重绘缺失分布图：73项缺失、63款受影响。')
+    else:
+        main()
