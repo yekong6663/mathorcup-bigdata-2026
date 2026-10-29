@@ -52,12 +52,12 @@
     },
     {
       "chapter": "六、问题一的建模与求解",
-      "columns": 6,
+      "columns": 7,
       "width_twips": 9072
     },
     {
       "chapter": "六、问题一的建模与求解",
-      "columns": 4,
+      "columns": 7,
       "width_twips": 9072
     },
     {
@@ -122,7 +122,7 @@
   "captions_centered": 31,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 204,
+  "prose_paragraphs_with_two_character_indent": 205,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
   "figures": 14,
@@ -132,14 +132,14 @@
         9,
         15
       ],
-      "equivalent_text_area_pages": 6.476431717725817
+      "equivalent_text_area_pages": 6.640696234441091
     },
     "七、问题二的建模与求解": {
       "physical_pages": [
         15,
         21
       ],
-      "equivalent_text_area_pages": 5.540040033607708
+      "equivalent_text_area_pages": 5.375775516892434
     },
     "八、问题三的建模与求解": {
       "physical_pages": [
@@ -152,13 +152,13 @@
   "preview_images_generated": false,
   "abstract_bold_phrases": 18,
   "abstract_bold_characters": 190,
-  "abstract_bold_fraction": 0.1958762886597938,
+  "abstract_bold_fraction": 0.19547325102880658,
   "official_cover_separator": 1,
   "forbidden_phrases": 0,
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "452b8d77a8f6ab6c0c89984dcf9a708bd40e379a5a7bc0db6a173e4111585c78",
-    "A2603529_排版修订稿.pdf": "7d791d8025e24ae795d18c66005bdbfa541856bf731e8977a490b35b32d32f99"
+    "A2603529_排版修订稿.docx": "12178afe4e5ffef3d9f25f1699dbb5a6f6998a6f7ab548cd5ecac02185f99b6f",
+    "A2603529_排版修订稿.pdf": "9ad5597b5269d654e751fe8895f472602417ca8cd43c30c18be439ef685f5813"
   }
 }

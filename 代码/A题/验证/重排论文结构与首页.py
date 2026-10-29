@@ -458,6 +458,38 @@ g(y)=\left\lfloor\operatorname{clip}(y,0,6)+0.5\right\rfloor.
     for before,after in substitutions:
         assert before in text,before
         text=text.replace(before,after,1)
+    # 两张比较表均展示参与平均的五个场景，并以保存的原始结果逐行复算。
+    import csv
+    scenario_path=ROOT/'结果/A题/01_感官评分/缺失与尾部改进_v1/场景汇总.csv'
+    with scenario_path.open(encoding='utf-8-sig',newline='') as f:
+        data={(r['model'],r['scenario']):float(r['mae']) for r in csv.DictReader(f)}
+    inner=json.loads((ROOT/'结果/A题/01_感官评分/缺失与尾部改进_v1/全量训练选择.json').read_text(encoding='utf-8-sig'))['losses']
+    keys=['clean','low10','low20','random20','block20']
+    def make_table(rows, inner_mode=False):
+        out=['| 方法 | 未遮蔽 | 低值0.10 | 低值0.20 | 随机20% | 相关块20% | 五场景均值 |','|---|---:|---:|---:|---:|---:|---:|']
+        for key,label in rows:
+            vals=[inner[key][k] if inner_mode else data[(key,k)] for k in keys]
+            assert abs(sum(vals)/5-sum(round(v,6) for v in vals)/5)<0.000001
+            out.append('| '+label+' | '+' | '.join(f'{v:.6f}' for v in vals+[sum(vals)/5])+' |')
+        return '\n'.join(out)
+    outer_rows=[('baseline','PLS参照模型(10)'),('aug_pls','增强PLS(10)'),('aug_ridge100','增强Ridge100'),('aug_ridge1000','增强Ridge1000'),('selected','增强选择流程')]
+    inner_rows=outer_rows[:4]+[('blend_pls','PLS等权融合')]
+    import re as _re
+    a=text.index('**表 6-3　模型误差对比**'); b=text.index('\n\n',text.index('|---',a))
+    text=text[:a]+ '**表 6-3　模型误差对比**\n\n'+make_table(outer_rows)+text[b:]
+    a=text.index('**表 6-4　内层选参结果**'); b=text.index('\n\n',text.index('|---',a))
+    text=text[:a]+ '**表 6-4　内层选参结果**\n\n'+make_table(inner_rows,True)+text[b:]
+    text=text.replace('| 45维 | 内层选模流程 |','| 45维 | PLS参照模型(10) |',1)
+    text=text.replace('| 30维 | 内层选模流程 |','| 30维 | PLS参照模型(10) |',1)
+    text=text.replace('| 50维 | 内层选模流程 |','| 50维 | PLS参照模型(10) |',1)
+    text=text.replace('选模流程的平均绝对误差为0.456458','PLS参照模型的平均绝对误差为0.456458',1)
+    text=text.replace('内层选择流程','增强选择流程').replace('改进流程','增强选择流程')
+    a=text.index('## 6.8 训练侧参数选择记录'); b=text.index('# 七、问题二的建模与求解',a)
+    text=text[:b]+'''### 6.8.1 第一问结果总结
+
+在45项主要感官属性上，PLS参照模型的折外MAE为0.456458分，低于中位数基线的0.516755分。引入缺失增强后，低值$q=0.20$情景的MAE由0.523288分降至0.457346分，未遮蔽情景的MAE由0.456458分增至0.459348分。真实4—6级的精确命中率由13.46%提高至20.88%，但5级和6级的识别仍较弱。全量内层选择增强Ridge100作为预测配置，两项缺少真实感官标签的乙醛属性仍需补充品评数据。上述结果体现了所考察数据及模拟缺失条件下的预测表现。
+
+'''+text[b:]
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_排版修订稿.docx'
