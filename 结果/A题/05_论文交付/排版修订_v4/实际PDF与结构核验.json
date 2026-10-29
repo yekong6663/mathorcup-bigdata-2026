@@ -130,23 +130,23 @@
     "六、问题一的建模与求解": {
       "physical_pages": [
         9,
-        16
+        15
       ],
-      "equivalent_text_area_pages": 6.794075633838785
+      "equivalent_text_area_pages": 6.6576621182075035
     },
     "七、问题二的建模与求解": {
       "physical_pages": [
-        16,
-        22
+        15,
+        21
       ],
-      "equivalent_text_area_pages": 6.0
+      "equivalent_text_area_pages": 5.358809633126022
     },
     "八、问题三的建模与求解": {
       "physical_pages": [
-        22,
+        21,
         27
       ],
-      "equivalent_text_area_pages": 5.797040635790768
+      "equivalent_text_area_pages": 5.831164548831368
     }
   },
   "preview_images_generated": false,
@@ -158,7 +158,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "ff879d2dd1fdedd7606a335e09ae0831ef5e726f5d2ec0e034e39be3afae3b44",
-    "A2603529_排版修订稿.pdf": "383d83b4072422271de58c3516b99f0fb9e95c58ca567e180d5f7457bc277d3e"
+    "A2603529_排版修订稿.docx": "93d58b1a55099c6d14ea5d0c928d769458a99aba2ac2345e231a02c3f34ab6e3",
+    "A2603529_排版修订稿.pdf": "1de4e7c246150fa67862fa82c195b5aded2a3b42646aea134a1f7ea89d2a66c3"
   }
 }
