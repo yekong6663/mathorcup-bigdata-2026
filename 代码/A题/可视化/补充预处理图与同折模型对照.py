@@ -39,8 +39,8 @@ def draw_missing_distribution(X, fields):
     values, freq = np.unique(counts, return_counts=True)
     assert len(X) == 250 and int(totals.sum()) == 73
     assert values.tolist() == [0, 1, 2, 3] and freq.tolist() == [187, 55, 6, 2]
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.8, 3.2))
-    fig.subplots_adjust(left=.02, right=.98, bottom=.33, top=.98, wspace=.72)
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.8, 4.0))
+    fig.subplots_adjust(left=.02, right=.98, bottom=.25, top=.98, wspace=.40)
     numbers = totals[order]
     blues = ['#174A7E', '#286BA9', '#3984C2', '#519AD0', '#6CADD8',
              '#84BCE0', '#9DCCE8', '#B5DAEF', '#D0E8F5']
