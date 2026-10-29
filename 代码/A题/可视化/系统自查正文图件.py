@@ -16,14 +16,14 @@ def main():
     assert len(tips)==50 and tips.mae_improved.sum()==40
     configure();fig,axes=plt.subplots(1,2,figsize=(7.4,3.2),layout='constrained')
     g=metrics[metrics.scope.eq('Aroma_Taste_45')].set_index('model')
-    bars=axes[0].bar(['中位数','PLS选模'],[g.loc['median','mae_0_6'],g.loc['selected','mae_0_6']],color=[COLORS['baseline'],COLORS['primary']],width=.55)
-    axes[0].bar_label(bars,fmt='%.4f',padding=3);axes[0].set_ylim(0,.61);axes[0].set_ylabel('45维原量表 MAE / 分');axes[0].grid(axis='y')
+    bars=axes[0].barh(['中位数','PLS选模'],[g.loc['median','mae_0_6'],g.loc['selected','mae_0_6']],color=[COLORS['baseline'],COLORS['primary']],height=.55)
+    axes[0].bar_label(bars,fmt='%.4f',padding=3);axes[0].set_xlim(0,.64);axes[0].set_xlabel('45维原量表 MAE / 分');axes[0].invert_yaxis();axes[0].grid(axis='x')
     yy=100*grades.grade_accuracy
-    bars=axes[1].bar(grades.observed_panel_grade_0_6,yy,color=[COLORS['primary'] if n<4 else COLORS['warning'] for n in grades.observed_panel_grade_0_6])
+    bars=axes[1].barh(grades.observed_panel_grade_0_6,yy,color=[COLORS['primary'] if n<4 else COLORS['warning'] for n in grades.observed_panel_grade_0_6],height=.66)
     for j,b in enumerate(bars):
         if j>=4:b.set_hatch('///')
     axes[1].bar_label(bars,labels=[f'{v:.1f}' for v in yy],padding=3,fontsize=8)
-    axes[1].set(xlabel='真实品评均分等级',ylabel='精确等级命中率 / %',ylim=(0,105),xticks=range(7));axes[1].grid(axis='y')
+    axes[1].set(ylabel='真实品评均分等级',xlabel='精确等级命中率 / %',xlim=(0,100),yticks=range(7));axes[1].invert_yaxis();axes[1].grid(axis='x')
     save_figure(fig,figdir,'原量表主误差与逐档命中')
     d=tips.copy();d['improvement']=100*(1-d.mae_0_6/d.baseline_median_mae_0_6);d=d.sort_values('improvement')
     fig,axes=plt.subplots(1,2,figsize=(7.5,6.0),layout='constrained',sharex=True)

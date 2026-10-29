@@ -1,5 +1,5 @@
 ﻿figure,section,name,image,source,scale,image_sha256,source_sha256
-1,5.2,原量表主误差与逐档命中,结果/A题/00_审查修正/系统性自查_v3/图像/原量表主误差与逐档命中.png,结果/A题/01_感官评分/原始量表_v1/模型汇总.csv,raw_0_6,21c83d2d79e33e9eb1fbda1b9f26fb591347f00a85aea133f650139d019207f5,f2ba375d068087a3a0cfe8b53c37c383ad44bcf016fa88fd5125ce686e9d5e08
+1,5.2,原量表主误差与逐档命中,结果/A题/00_审查修正/系统性自查_v3/图像/原量表主误差与逐档命中.png,结果/A题/01_感官评分/原始量表_v1/模型汇总.csv,raw_0_6,4a5546681409129a824a543209b8a1daea45029eb767a009f288ef581ef7da94,f2ba375d068087a3a0cfe8b53c37c383ad44bcf016fa88fd5125ce686e9d5e08
 2,5.2,原量表50维改善与失败,结果/A题/00_审查修正/系统性自查_v3/图像/原量表50维改善与失败.png,结果/A题/01_感官评分/原始量表_v1/原始量表逐目标使用提示.csv,raw_0_6,2557ed7ee5dd99374432fe2f5dc13d6842e56ac15042c34e2b1e53ba07d2066d,90ffc819cd7285838d75f6ccb4da5bc10be3a0dbf62d0ff2bccb41bb954d9c0b
 3,5.3,结构化缺失对照,结果/A题/00_审查修正/联合审查落实_v2/图像/第一问结构化缺失对照.png,结果/A题/00_审查修正/联合审查落实_v2/第一问/缺失汇总.csv,raw_0_6,4a5145c573c6ee0cd3a3602419167d1f9d64e5ecb5261ae4ddddcc0b17983ead,4c4b5f660df50bf2ebb5ae7eb7d3a56c365badffd280b90cef07596213b8fef2
 4,6.1,化合物相关网络,结果/A题/04_论文图表/学术配色_v2/02_第二问/化合物相关网络.png,结果/A题/02_化合物风味分析/关联_v1/相关口径核验.json,spearman_not_causal,fa17e31f8475a761a3d3908c7d1f8b1f63911aca817f7f4964f1b07113d6b509,ec53ffece0e93c69b8e762ac1ad7fa1c1844c8cc2b8eb3e2940b2ce3664954d5

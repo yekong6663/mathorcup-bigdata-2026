@@ -65,10 +65,10 @@ def main():
         ax.text(row.missing_count+.5, y, f'{row.missing_count} / {row.missing_rate_before:.1%}', va='center', fontsize=8)
     counts = np.isnan(X).sum(axis=1)
     values, freq = np.unique(counts, return_counts=True)
-    bx.bar(values, freq, color=GREEN, width=.55)
-    bx.set_xlabel('单款啤酒缺失字段数'); bx.set_ylabel('啤酒数量'); bx.set_xticks(values)
-    bx.set_ylim(0, max(freq)*1.23); bx.grid(axis='y', alpha=.35)
-    for v, n in zip(values, freq): bx.text(v, n+3, str(n), ha='center', fontsize=9)
+    bx.barh(values, freq, color=GREEN, height=.62)
+    bx.set_xlabel('啤酒数量'); bx.set_ylabel('单款啤酒缺失字段数'); bx.set_yticks(values)
+    bx.invert_yaxis(); bx.set_xlim(0, max(freq)*1.24); bx.grid(axis='x', alpha=.35)
+    for v, n in zip(values, freq): bx.text(n+3, v, str(n), va='center', fontsize=9)
     save_figure(fig, OUT, '缺失分布图'); plt.close(fig)
 
     # The representative fields were selected by missingness/extreme-tail diagnosis, not prediction performance.

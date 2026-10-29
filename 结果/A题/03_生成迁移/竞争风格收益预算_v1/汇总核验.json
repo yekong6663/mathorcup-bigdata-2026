@@ -40,7 +40,8 @@
     "目标取舍绘图数据.csv": "2b3488c8bb75872713bfaa73531787f61f02e065fa0bedbf90e69d184ad65ec7",
     "11款重复评价一致性.csv": "8066f48fa37956c173e38798f939106dd57bd063ab901c746a2ad997c215c69e",
     "采用方案其他感官变化.csv": "9e790d1373b1b7e012977ee62322413193af82cff028ab9cdc89b316a67f4d39",
-    "图像/风格迁移取舍.png": "9c34faf00f55729d19a5edeae4daeb525f38a5940bb936404bc32016b6dddcb9",
-    "图像/风格迁移取舍.svg": "189800ab5f5036beffc7cf4f92c451d3e3f363836da3809c13dadc924f629a1e"
-  }
+    "图像/风格迁移取舍.png": "36f26be438f02d4128034d0759cd3abc9f1b15e710828d30c65ecb76d12d67f3",
+    "图像/风格迁移取舍.svg": "54b2dc4260ec658e4fe739b87d90e0efe047cc8333b290ab1c616099f8d87f1b"
+  },
+  "figure_revision_script": "代码/A题/可视化/绘制风格迁移取舍点图.py"
 }

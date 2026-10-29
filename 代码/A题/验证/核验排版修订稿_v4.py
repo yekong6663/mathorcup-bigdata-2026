@@ -147,9 +147,9 @@ def main():
     manuscript=(ROOT/'文档/04_写作与图表/论文排版内容_v4.md').read_text('utf8')
     dictionary=manuscript.split('## 5.1 数据字典',1)[1].split('## 5.2 缺失与异常',1)[0]
     records=[p for p in dictionary.split('\n\n') if p.strip()]
-    assert len(records)==12 and '|' not in dictionary and '\t' not in dictionary
-    assert all(p.startswith('文件：') for p in records[:8])
-    assert all(p.startswith('检查项：') for p in records[8:])
+    assert len(records)==2 and '|' not in dictionary and '\t' not in dictionary
+    assert all(f'{i}.{ext}' in dictionary for i,ext in [(1,'csv'),(2,'csv'),(3,'xlsx'),(4,'csv'),(5,'csv'),(6,'csv'),(7,'csv'),(8,'xlsx')])
+    assert all(term in dictionary for term in ['73','750','261','101','beer_id','tasting_category_fine'])
     positions={}
     for i in range(2,len(d)):
         for label in ['六、问题一的建模与求解','七、问题二的建模与求解',
