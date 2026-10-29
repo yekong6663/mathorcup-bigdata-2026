@@ -122,7 +122,7 @@
   "captions_centered": 31,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 194,
+  "prose_paragraphs_with_two_character_indent": 193,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
   "figures": 14,
@@ -132,14 +132,14 @@
         8,
         15
       ],
-      "equivalent_text_area_pages": 6.547781776841583
+      "equivalent_text_area_pages": 6.454510551939225
     },
     "七、问题二的建模与求解": {
       "physical_pages": [
         15,
         20
       ],
-      "equivalent_text_area_pages": 5.378877760399456
+      "equivalent_text_area_pages": 5.472148985301814
     },
     "八、问题三的建模与求解": {
       "physical_pages": [
@@ -158,7 +158,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "f51e974f15d4539686387d3a915d342a771edb4e9cf63e3ecd501cca6180e2e6",
-    "A2603529_排版修订稿.pdf": "da8f9bf6586634a8d772435c8e2b5678f5585495821a74a16ceee5e3075dddc3"
+    "A2603529_排版修订稿.docx": "99197d10c94331927252bd9a1907da34d85beb7a1ab0b8b10ea13db6d34f20ef",
+    "A2603529_排版修订稿.pdf": "09d1ca3ed1955a2cfe3b2119774e787e4d5bfd3a098517e9e33070cabd0fc96b"
   }
 }
