@@ -22,7 +22,7 @@ try {
         $sty.ParagraphFormat.SpaceBefore=0
         $sty.ParagraphFormat.SpaceAfter=0
         $sty.ParagraphFormat.LineSpacingRule=4
-        $sty.ParagraphFormat.LineSpacing=11
+        $sty.ParagraphFormat.LineSpacing=13.5
         $sty.ParagraphFormat.KeepWithNext=0
     }
     $inAbstract=$false
