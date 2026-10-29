@@ -526,6 +526,24 @@ def main():
             ratio=Cm(15.8)/shape.width;shape.width=Cm(15.8);shape.height=int(shape.height*ratio)
     # Remove inherited page borders, including double rules from older templates.
     for e in list(doc._element.xpath('.//w:pgBorders|.//w:pBdr')):e.getparent().remove(e)
+    # 首页身份信息遵循官方模板的封闭网格，不属于正文数据三线表。
+    cover=doc.add_table(rows=2,cols=2)
+    cover.autofit=False;cover.alignment=WD_ALIGN_PARAGRAPH.CENTER
+    pr=cover._tbl.tblPr
+    tw=pr.find(qn('w:tblW'));tw.set(qn('w:type'),'dxa');tw.set(qn('w:w'),str(int(8.2*567)))
+    borders=OxmlElement('w:tblBorders')
+    for edge in ['top','bottom','left','right','insideH','insideV']:
+        el=OxmlElement('w:'+edge);el.set(qn('w:val'),'single');el.set(qn('w:sz'),'6');borders.append(el)
+    pr.append(borders)
+    for col in cover.columns:col.width=Cm(4.1)
+    for row,values in zip(cover.rows,[('队伍编号','2603529'),('赛道','A')]):
+        for cell,value in zip(row.cells,values):
+            cell.width=Cm(4.1);cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
+            cell.text=value
+            p=cell.paragraphs[0];p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+            p.paragraph_format.first_line_indent=Pt(0);p.paragraph_format.space_before=Pt(0);p.paragraph_format.space_after=Pt(0);p.paragraph_format.line_spacing=Pt(14)
+            for r in p.runs:run_fonts(r,10.5,False)
+    doc.paragraphs[0]._p.addprevious(cover._tbl)
     cp=doc.core_properties;cp.title=TITLE;cp.author='';cp.last_modified_by='';cp.comments=''
     apply_emphasis(doc._element)
     doc.save(target)

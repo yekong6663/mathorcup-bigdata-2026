@@ -46,6 +46,10 @@ try {
         $toc.Range.Font.Size=9
     }
     foreach($table in $doc.Tables) {
+        if ($table.Cell(1,1).Range.Text.StartsWith('队伍编号')) {
+            $table.Rows.Alignment=1
+            continue
+        }
         $table.AllowAutoFit=$false
         $table.PreferredWidthType=2
         $table.PreferredWidth=100

@@ -47,6 +47,13 @@ def main():
                 assert sizes and max(sizes)<=19,t
                 captions.append(t)
         elif e.tag==W+'tbl':
+            if not chapter:
+                rows=e.findall('w:tr',NS)
+                assert [[text(c) for c in row.findall('w:tc',NS)] for row in rows]==[['队伍编号','2603529'],['赛道','A']]
+                borders=e.find('w:tblPr/w:tblBorders',NS)
+                for edge in ['top','bottom','left','right','insideH','insideV']:
+                    assert borders.find('w:'+edge,NS).get(W+'val')=='single'
+                continue
             assert chapter not in [expected[k] for k in [0,1,2,8,9]],chapter
             table_count+=1;pr=e.find('w:tblPr',NS);width=pr.find('w:tblW',NS)
             assert (width.get(W+'type')=='pct' and int(width.get(W+'w'))==5000) or (width.get(W+'type')=='dxa' and abs(int(width.get(W+'w'))-9072)<5)
