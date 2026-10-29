@@ -1,0 +1,27 @@
+{
+  "status": "exploratory",
+  "predefined_weight": 0.5,
+  "repetitions": 5,
+  "evaluation_units": "6 folds × 3 styles; repeated draws are not independent beers",
+  "candidate": "whole-spectrum mixture without acid correction",
+  "full_model_not_retrained": true,
+  "selection_using_heldout": false,
+  "selection_bias_limit": "datasets and method choices previously developed on these folds; not an independent external test",
+  "physical_validation": false,
+  "inputs": {
+    "赛题\\A题\\附件\\1.csv": "419849227a02e0c792cd405e6865035b7f58af1a92efa362dbb68a7ca2882f69",
+    "结果\\A题\\03_生成迁移\\有界对照_v2\\候选谱.npz": "1b24267c00e5f525e5af241877500ff0d990c6ede3436bebcbc89e58541e6e85",
+    "结果\\A题\\03_生成迁移\\有界对照_v2\\候选谱索引.csv": "0f011353ccfc6d8771706ec7efcfa44905ddde43e8530512eb149ae68912a5d0",
+    "结果\\A题\\03_生成迁移\\条件边缘生成_v1\\候选谱.npz": "604347b0b67cedd57a3627b73d2254bacfb11fd249a6555d2edf91bbb61b2e7a",
+    "结果\\A题\\03_生成迁移\\条件边缘生成_v1\\候选谱索引.csv": "e7d27528d855ec5cc5a2520d5454923e05f4e6041e72e9572945c89cf3858854",
+    "结果\\A题\\03_生成迁移\\最小改动酸类对照_v1\\带外修正交付\\候选谱.npz": "c4874a3a8dbcbe094f21f1090c0d2bf47778acd611fa2cb0caf12e0b4990841f",
+    "结果\\A题\\03_生成迁移\\最小改动酸类对照_v1\\带外修正交付\\谱与画像对应索引.csv": "fe535e586269cb4d8b64598894a477c4416b70599f7d03a958582e556d02a36f",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r1f1.joblib": "a3a2b63e466a0391252fdde3eff91ab4fd0e7f9c38a5eda6f9495887cd99ea4f",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r1f2.joblib": "97007289ef8a8ddfd9140952d1a38d14e9d0c92750384ff5cecc2d564c3340c0",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r1f3.joblib": "1271b30cf01f015b4229e7ceb07402b130487112c88c9fee2175dfb514c0e6fe",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r2f1.joblib": "58cd6e83e71cbed7f0852b623ed1a2d0a7841fddd71dd189b0f99b92629925e3",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r2f2.joblib": "27d991c308f657fdc0757da81f7048ecd39a3e404eef92233546fe85bf676111",
+    "结果\\A题\\03_生成迁移\\原量表与迁移_v1\\折内模型\\r2f3.joblib": "1c7bda36c598abe4e0175cc08b546fe576415dbf88ad9e32e0698de6146dcc7b"
+  },
+  "script_sha256": "c74f15a96fb47ea0b1ee81bae2b094a5488598b66aab92e88ed661621e4add83"
+}

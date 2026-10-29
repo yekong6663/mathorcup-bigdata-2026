@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "mixtures_checked": 90,
+  "selection_per_source": 50,
+  "metrics_independently_recomputed": [
+    "projection_wasserstein",
+    "marginal_wasserstein"
+  ],
+  "six_fold_summary_checked": true,
+  "external_validation": false,
+  "physical_validation": false
+}
