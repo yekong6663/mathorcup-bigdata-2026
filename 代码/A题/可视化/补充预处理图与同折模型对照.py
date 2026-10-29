@@ -39,12 +39,8 @@ def draw_missing_distribution(X, fields):
     values, freq = np.unique(counts, return_counts=True)
     assert len(X) == 250 and int(totals.sum()) == 73
     assert values.tolist() == [0, 1, 2, 3] and freq.tolist() == [187, 55, 6, 2]
-    fig = plt.figure(figsize=(7.4, 2.55))
-    grid = fig.add_gridspec(1, 4, width_ratios=[1.05, 1.22, 1.05, 1.08],
-                            left=.015, right=.985, bottom=.04, top=.96, wspace=.05)
-    ax, alegend, bx, blegend = [fig.add_subplot(grid[0, i]) for i in range(4)]
-    alegend.axis('off')
-    blegend.axis('off')
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.8, 3.2))
+    fig.subplots_adjust(left=.02, right=.98, bottom=.33, top=.98, wspace=.72)
     numbers = totals[order]
     blues = ['#174A7E', '#286BA9', '#3984C2', '#519AD0', '#6CADD8',
              '#84BCE0', '#9DCCE8', '#B5DAEF', '#D0E8F5']
@@ -52,17 +48,17 @@ def draw_missing_distribution(X, fields):
                        wedgeprops={'edgecolor': 'white', 'linewidth': 1})
     labels = [f'{names[fields[j]]}  {int(n)}（{n/73:.1%}）'
               for j, n in zip(order, numbers)]
-    alegend.legend(wedges, labels, loc='upper left', bbox_to_anchor=(0, .97),
-                   frameon=False, fontsize=7, ncol=1, handlelength=.8,
-                   handletextpad=.35, labelspacing=.35, borderaxespad=0)
+    ax.legend(wedges, labels, loc='upper center', bbox_to_anchor=(.5, -.04),
+              frameon=False, fontsize=6.5, ncol=3, handlelength=.7,
+              handletextpad=.3, columnspacing=.5, labelspacing=.38, borderaxespad=0)
     slices, _ = bx.pie(freq, colors=['#174A7E', '#3984C2', '#84BCE0', '#C4E2F2'],
                        startangle=90, counterclock=False,
                        wedgeprops={'edgecolor': 'white', 'linewidth': 1})
-    blegend.legend(slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
-                           for v, n in zip(values, freq)],
-                   loc='upper left', bbox_to_anchor=(0, .97), frameon=False,
-                   fontsize=7.3, handlelength=.8, handletextpad=.35,
-                   labelspacing=.5, borderaxespad=0)
+    bx.legend(slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
+                       for v, n in zip(values, freq)],
+              loc='upper center', bbox_to_anchor=(.5, -.04), frameon=False,
+              fontsize=6.5, ncol=3, handlelength=.7, handletextpad=.3,
+              columnspacing=.5, labelspacing=.5, borderaxespad=0)
     save_figure(fig, OUT, '缺失分布图')
 
 

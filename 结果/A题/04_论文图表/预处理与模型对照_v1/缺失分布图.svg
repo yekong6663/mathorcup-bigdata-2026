@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="531.216pt" height="183.312pt" viewBox="0 0 531.216 183.312" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="632.80751pt" height="200.444209pt" viewBox="0 0 632.80751 200.444209" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-10-29T19:08:20.202990</dc:date>
+    <dc:date>2026-10-29T19:11:32.724151</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,9 +21,9 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 183.312 
-L 531.216 183.312 
-L 531.216 0 
+   <path d="M 0 200.444209 
+L 632.80751 200.444209 
+L 632.80751 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
@@ -32,270 +32,266 @@ z
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2"/>
    <g id="patch_2">
-    <path d="M 101.326648 124.175915 
-C 107.668394 117.410982 111.894891 108.936477 113.483232 99.800875 
-C 115.071574 90.665273 113.953438 81.261536 110.267163 72.753103 
-C 106.580887 64.244671 100.485034 56.997527 92.733789 51.908298 
-C 84.982544 46.819069 75.909321 44.106664 66.63667 44.106664 
-L 66.63667 91.656 
+    <path d="M 170.769509 123.049509 
+C 178.759021 114.526856 184.083681 103.850435 186.084719 92.341145 
+C 188.085757 80.831854 186.677098 68.984759 182.033023 58.265595 
+C 177.388949 47.546431 169.70922 38.416275 159.943982 32.00472 
+C 150.178744 25.593165 138.748042 22.176 127.066094 22.176 
+L 127.066094 82.08 
 z
 " style="fill: #174a7e; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 52.528173 137.064035 
-C 61.051017 139.712124 70.149671 139.907937 78.77855 137.628972 
-C 87.407429 135.350006 95.222835 130.687037 101.326648 124.175915 
-L 66.63667 91.656 
+    <path d="M 109.291809 139.286328 
+C 120.029129 142.622466 131.491871 142.869157 142.362778 139.998051 
+C 153.233684 137.126946 163.079753 131.252405 170.769509 123.049509 
+L 127.066094 82.08 
 z
 " style="fill: #286ba9; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 20.413095 102.80591 
-C 22.343064 110.806875 26.317732 118.171331 31.946693 124.175915 
-C 37.575654 130.180498 44.668371 134.621957 52.528173 137.064035 
-L 66.63667 91.656 
+    <path d="M 68.832325 96.126972 
+C 71.263754 106.206815 76.271153 115.484765 83.362678 123.049509 
+C 90.454203 130.614253 99.389809 136.209729 109.291809 139.286328 
+L 127.066094 82.08 
 z
 " style="fill: #3984c2; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 25.803014 67.293079 
-C 22.647804 72.581393 20.549756 78.432637 19.625707 84.520965 
-C 18.701658 90.609294 18.969085 96.819555 20.413095 102.80591 
-L 66.63667 91.656 
+    <path d="M 75.622698 51.386903 
+C 71.647674 58.04927 69.004495 65.420833 67.840351 73.091081 
+C 66.676208 80.76133 67.01312 88.585193 68.832325 96.126972 
+L 127.066094 82.08 
 z
 " style="fill: #519ad0; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
-    <path d="M 46.799391 48.442325 
-C 42.451851 50.438067 38.430272 53.078512 34.870677 56.274352 
-C 31.311082 59.470191 28.254062 63.184982 25.803014 67.293079 
-L 66.63667 91.656 
+    <path d="M 102.074528 27.638188 
+C 96.597373 30.152482 91.530874 33.478989 87.046396 37.505198 
+C 82.561918 41.531406 78.710597 46.211405 75.622698 51.386903 
+L 127.066094 82.08 
 z
 " style="fill: #6cadd8; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
-    <path d="M 54.494791 45.683028 
-C 53.175607 46.031437 51.87203 46.436464 50.58768 46.896986 
-C 49.303331 47.357508 48.039398 47.873098 46.799391 48.442325 
-L 66.63667 91.656 
+    <path d="M 111.76941 24.161949 
+C 110.107465 24.600883 108.465182 25.111149 106.847122 25.691327 
+C 105.229062 26.271506 103.636724 26.921061 102.074528 27.638188 
+L 127.066094 82.08 
 z
 " style="fill: #84bce0; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
-    <path d="M 58.491795 44.809438 
-C 57.819747 44.926282 57.150291 45.057574 56.483893 45.203223 
-C 55.817494 45.348872 55.154306 45.508844 54.494791 45.683028 
-L 66.63667 91.656 
+    <path d="M 116.804949 23.061375 
+C 115.958284 23.208578 115.114885 23.373984 114.275337 23.557477 
+C 113.435789 23.740969 112.600286 23.942507 111.76941 24.161949 
+L 127.066094 82.08 
 z
 " style="fill: #9dcce8; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
-    <path d="M 62.549101 44.282683 
-C 61.869497 44.341322 61.191233 44.414579 60.51478 44.502402 
-C 59.838327 44.590225 59.163843 44.692594 58.491795 44.809438 
-L 66.63667 91.656 
+    <path d="M 121.916458 22.397754 
+C 121.060273 22.471629 120.205777 22.56392 119.353563 22.674562 
+C 118.501349 22.785204 117.651614 22.914171 116.804949 23.061375 
+L 127.066094 82.08 
 z
 " style="fill: #b5daef; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
-    <path d="M 66.63667 44.106664 
-C 65.954541 44.106664 65.27249 44.121342 64.590992 44.150689 
-C 63.909494 44.180036 63.228706 44.224044 62.549101 44.282683 
-L 66.63667 91.656 
+    <path d="M 127.066094 22.176 
+C 126.206727 22.176 125.347461 22.194492 124.48889 22.231464 
+C 123.630319 22.268436 122.772644 22.323879 121.916458 22.397754 
+L 127.066094 82.08 
 z
 " style="fill: #d0e8f5; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
-  </g>
-  <g id="axes_2">
    <g id="legend_1">
     <g id="patch_11">
-     <path d="M 135.100039 20.809547 
-L 140.700039 20.809547 
-L 140.700039 15.909547 
-L 135.100039 15.909547 
+     <path d="M 9.8 170.882431 
+L 14.35 170.882431 
+L 14.35 166.332431 
+L 9.8 166.332431 
 z
 " style="fill: #174a7e; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_1">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="20.809547" transform="rotate(-0 143.150039 20.809547)">乙酸戊酯  27（37.0%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="16.3" y="170.882431" transform="rotate(-0 16.3 170.882431)">乙酸戊酯  27（37.0%）</text>
     </g>
     <g id="patch_12">
-     <path d="M 135.100039 30.485133 
-L 140.700039 30.485133 
-L 140.700039 25.585133 
-L 135.100039 25.585133 
+     <path d="M 9.8 180.061904 
+L 14.35 180.061904 
+L 14.35 175.511904 
+L 9.8 175.511904 
 z
 " style="fill: #286ba9; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_2">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="30.485133" transform="rotate(-0 143.150039 30.485133)">酒花香聚合列  13（17.8%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="16.3" y="180.061904" transform="rotate(-0 16.3 180.061904)">酒花香聚合列  13（17.8%）</text>
     </g>
     <g id="patch_13">
-     <path d="M 135.100039 40.160719 
-L 140.700039 40.160719 
-L 140.700039 35.260719 
-L 135.100039 35.260719 
+     <path d="M 9.8 189.241377 
+L 14.35 189.241377 
+L 14.35 184.691377 
+L 9.8 184.691377 
 z
 " style="fill: #3984c2; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_3">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="40.160719" transform="rotate(-0 143.150039 40.160719)">甲基吡嗪  12（16.4%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="16.3" y="189.241377" transform="rotate(-0 16.3 189.241377)">甲基吡嗪  12（16.4%）</text>
     </g>
     <g id="patch_14">
-     <path d="M 135.100039 49.863649 
-L 140.700039 49.863649 
-L 140.700039 44.963649 
-L 135.100039 44.963649 
+     <path d="M 98.089297 170.882431 
+L 102.639297 170.882431 
+L 102.639297 166.332431 
+L 98.089297 166.332431 
 z
 " style="fill: #519ad0; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_4">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="49.863649" transform="rotate(-0 143.150039 49.863649)">双乙酰  9（12.3%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="104.589297" y="170.882431" transform="rotate(-0 104.589297 170.882431)">双乙酰  9（12.3%）</text>
     </g>
     <g id="patch_15">
-     <path d="M 135.100039 59.539235 
-L 140.700039 59.539235 
-L 140.700039 54.639235 
-L 135.100039 54.639235 
+     <path d="M 98.089297 180.061904 
+L 102.639297 180.061904 
+L 102.639297 175.511904 
+L 98.089297 175.511904 
 z
 " style="fill: #6cadd8; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_5">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="59.539235" transform="rotate(-0 143.150039 59.539235)">3-甲基丁醛  7（9.6%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="104.589297" y="180.061904" transform="rotate(-0 104.589297 180.061904)">3-甲基丁醛  7（9.6%）</text>
     </g>
     <g id="patch_16">
-     <path d="M 135.100039 69.214821 
-L 140.700039 69.214821 
-L 140.700039 64.314821 
-L 135.100039 64.314821 
+     <path d="M 98.089297 189.241377 
+L 102.639297 189.241377 
+L 102.639297 184.691377 
+L 98.089297 184.691377 
 z
 " style="fill: #84bce0; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_6">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="69.214821" transform="rotate(-0 143.150039 69.214821)">烟酸乙酯  2（2.7%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="104.589297" y="189.241377" transform="rotate(-0 104.589297 189.241377)">烟酸乙酯  2（2.7%）</text>
     </g>
     <g id="patch_17">
-     <path d="M 135.100039 78.890407 
-L 140.700039 78.890407 
-L 140.700039 73.990407 
-L 135.100039 73.990407 
+     <path d="M 172.292891 170.882431 
+L 176.842891 170.882431 
+L 176.842891 166.332431 
+L 172.292891 166.332431 
 z
 " style="fill: #9dcce8; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_7">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="78.890407" transform="rotate(-0 143.150039 78.890407)">异丁酸乙酯  1（1.4%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="178.792891" y="170.882431" transform="rotate(-0 178.792891 170.882431)">异丁酸乙酯  1（1.4%）</text>
     </g>
     <g id="patch_18">
-     <path d="M 135.100039 88.565993 
-L 140.700039 88.565993 
-L 140.700039 83.665993 
-L 135.100039 83.665993 
+     <path d="M 172.292891 180.061904 
+L 176.842891 180.061904 
+L 176.842891 175.511904 
+L 172.292891 175.511904 
 z
 " style="fill: #b5daef; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_8">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="88.565993" transform="rotate(-0 143.150039 88.565993)">糠醛  1（1.4%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="178.792891" y="180.061904" transform="rotate(-0 178.792891 180.061904)">糠醛  1（1.4%）</text>
     </g>
     <g id="patch_19">
-     <path d="M 135.100039 98.241579 
-L 140.700039 98.241579 
-L 140.700039 93.341579 
-L 135.100039 93.341579 
+     <path d="M 172.292891 189.241377 
+L 176.842891 189.241377 
+L 176.842891 184.691377 
+L 172.292891 184.691377 
 z
 " style="fill: #d0e8f5; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_9">
-     <text style="font-size: 7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="143.150039" y="98.241579" transform="rotate(-0 143.150039 98.241579)">苯乙醛  1（1.4%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="178.792891" y="189.241377" transform="rotate(-0 178.792891 189.241377)">苯乙醛  1（1.4%）</text>
     </g>
    </g>
   </g>
-  <g id="axes_3">
+  <g id="axes_2">
    <g id="matplotlib.axis_3"/>
    <g id="matplotlib.axis_4"/>
    <g id="patch_20">
-    <path d="M 288.537327 92.253507 
-C 288.655169 101.630583 291.544479 110.766497 296.839935 118.506109 
-C 302.135391 126.245721 309.603986 132.248481 318.301397 135.755401 
-C 326.998808 139.262322 336.542338 140.119097 345.72531 138.217395 
-C 354.908282 136.315693 363.326636 131.739191 369.915958 125.06654 
-C 376.505281 118.393889 380.975636 109.918691 382.761794 100.712548 
-C 384.547953 91.506404 383.571321 81.974393 379.955385 73.321737 
-C 376.339449 64.669081 370.243313 57.276506 362.43777 52.078725 
-C 354.632226 46.880944 345.460726 44.106664 336.082909 44.106664 
-L 336.082909 91.656 
+    <path d="M 451.799294 82.832756 
+C 451.947755 94.646262 455.58779 106.155945 462.259155 115.906528 
+C 468.93052 125.65711 478.339668 133.219556 489.296912 137.637674 
+C 500.254156 142.055793 512.277366 143.135181 523.846334 140.739363 
+C 535.415303 138.343545 546.020982 132.577939 554.322398 124.171544 
+C 562.623813 115.765149 568.255693 105.087856 570.505945 93.489695 
+C 572.756198 81.891535 571.525811 69.882837 566.970352 58.981977 
+C 562.414894 48.081116 554.734809 38.76774 544.901164 32.219428 
+C 535.067519 25.671116 523.513003 22.176 511.698564 22.176 
+L 511.698564 82.08 
 z
 " style="fill: #174a7e; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_21">
-    <path d="M 326.586832 45.064543 
-C 315.747294 47.273812 306.01131 53.198039 299.067543 61.809692 
-C 292.123777 70.421346 288.398317 81.19199 288.537327 92.253507 
-L 336.082909 91.656 
+    <path d="M 499.735138 23.382763 
+C 486.07918 26.166063 473.813512 33.629572 465.065559 44.478777 
+C 456.317605 55.327982 451.624165 68.897145 451.799294 82.832756 
+L 511.698564 82.08 
 z
 " style="fill: #3984c2; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_22">
-    <path d="M 333.693825 44.166721 
-C 332.500148 44.226772 331.309159 44.331808 330.123397 44.481604 
-C 328.937635 44.631401 327.757942 44.825852 326.586832 45.064543 
-L 336.082909 91.656 
+    <path d="M 508.688729 22.251661 
+C 507.1849 22.327316 505.684459 22.459643 504.190602 22.648361 
+C 502.696745 22.837079 501.210535 23.082054 499.735138 23.382763 
+L 511.698564 82.08 
 z
 " style="fill: #84bce0; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_23">
-    <path d="M 336.082909 44.106664 
-C 335.684555 44.106664 335.286218 44.11167 334.88799 44.12168 
-C 334.489762 44.131691 334.091676 44.146706 333.693825 44.166721 
-L 336.082909 91.656 
+    <path d="M 511.698564 22.176 
+C 511.196707 22.176 510.69487 22.182307 510.193171 22.194918 
+C 509.691472 22.20753 509.189952 22.226446 508.688729 22.251661 
+L 511.698564 82.08 
 z
 " style="fill: #c4e2f2; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
-  </g>
-  <g id="axes_4">
    <g id="legend_2">
     <g id="patch_24">
-     <path d="M 404.666278 21.204157 
-L 410.506278 21.204157 
-L 410.506278 16.094157 
-L 404.666278 16.094157 
+     <path d="M 400.389619 170.907822 
+L 404.939619 170.907822 
+L 404.939619 166.357822 
+L 400.389619 166.357822 
 z
 " style="fill: #174a7e; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_10">
-     <text style="font-size: 7.3px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="413.061278" y="21.204157" transform="rotate(-0 413.061278 21.204157)">0项缺失  187款（74.8%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="406.889619" y="170.907822" transform="rotate(-0 406.889619 170.907822)">0项缺失  187款（74.8%）</text>
     </g>
     <g id="patch_25">
-     <path d="M 404.666278 32.446442 
-L 410.506278 32.446442 
-L 410.506278 27.336442 
-L 404.666278 27.336442 
+     <path d="M 400.389619 180.918076 
+L 404.939619 180.918076 
+L 404.939619 176.368076 
+L 400.389619 176.368076 
 z
 " style="fill: #3984c2; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_11">
-     <text style="font-size: 7.3px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="413.061278" y="32.446442" transform="rotate(-0 413.061278 32.446442)">1项缺失  55款（22.0%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="406.889619" y="180.918076" transform="rotate(-0 406.889619 180.918076)">1项缺失  55款（22.0%）</text>
     </g>
     <g id="patch_26">
-     <path d="M 404.666278 43.688727 
-L 410.506278 43.688727 
-L 410.506278 38.578727 
-L 404.666278 38.578727 
+     <path d="M 482.178916 170.907822 
+L 486.728916 170.907822 
+L 486.728916 166.357822 
+L 482.178916 166.357822 
 z
 " style="fill: #84bce0; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_12">
-     <text style="font-size: 7.3px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="413.061278" y="43.688727" transform="rotate(-0 413.061278 43.688727)">2项缺失  6款（2.4%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="488.678916" y="170.907822" transform="rotate(-0 488.678916 170.907822)">2项缺失  6款（2.4%）</text>
     </g>
     <g id="patch_27">
-     <path d="M 404.666278 54.931012 
-L 410.506278 54.931012 
-L 410.506278 49.821012 
-L 404.666278 49.821012 
+     <path d="M 554.218213 170.907822 
+L 558.768213 170.907822 
+L 558.768213 166.357822 
+L 554.218213 166.357822 
 z
 " style="fill: #c4e2f2; stroke: #ffffff; stroke-linejoin: miter"/>
     </g>
     <g id="text_13">
-     <text style="font-size: 7.3px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="413.061278" y="54.931012" transform="rotate(-0 413.061278 54.931012)">3项缺失  2款（0.8%）</text>
+     <text style="font-size: 6.5px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #27313d" x="560.718213" y="170.907822" transform="rotate(-0 560.718213 170.907822)">3项缺失  2款（0.8%）</text>
     </g>
    </g>
   </g>
