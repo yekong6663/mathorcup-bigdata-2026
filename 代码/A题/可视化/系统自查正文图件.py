@@ -8,26 +8,27 @@ from 数据处理.准备数据 import ROOT,sha256,dump_json,write_csv
 from 可视化.论文样式 import configure,save_figure,COLORS
 import matplotlib.pyplot as plt
 
+def 绘制等级准确率():
+    out=ROOT/'结果/A题/00_审查修正/系统性自查_v3/图像'
+    grades=pd.read_csv(ROOT/'结果/A题/01_感官评分/原始量表_v1/主范围各真实等级表现.csv')
+    configure()
+    fig,ax=plt.subplots(figsize=(6.8,3.5),layout='constrained')
+    grade=grades.observed_panel_grade_0_6.to_numpy()
+    values=100*grades.grade_accuracy.to_numpy()
+    bars=ax.barh(grade,values,height=.58,color='#3477B6',zorder=3)
+    for bar,value in zip(bars,values):
+        ax.annotate(f'{value:.1f}%',(value,bar.get_y()+bar.get_height()/2),xytext=(6,0),textcoords='offset points',va='center',fontsize=10)
+    ax.set(yticks=grade,yticklabels=[f'{x}级' for x in grade],xlabel='等级准确率 / %',ylabel='真实品评均分等级',xlim=(0,100))
+    ax.invert_yaxis();ax.grid(axis='x',alpha=.32);ax.tick_params(axis='y',length=0)
+    save_figure(fig,out,'原量表主误差与逐档命中')
+
 def main():
     out=ROOT/'结果/A题/00_审查修正/系统性自查_v3';figdir=out/'图像'
     q1=ROOT/'结果/A题/01_感官评分/原始量表_v1'
     metrics=pd.read_csv(q1/'模型汇总.csv');grades=pd.read_csv(q1/'主范围各真实等级表现.csv')
     tips=pd.read_csv(q1/'原始量表逐目标使用提示.csv')
     assert len(tips)==50 and tips.mae_improved.sum()==40
-    configure();fig,axes=plt.subplots(1,2,figsize=(7.4,3.4),layout='constrained',gridspec_kw={'width_ratios':[1,1.15]})
-    g=metrics[metrics.scope.eq('Aroma_Taste_45')].set_index('model')
-    values=[g.loc['median','mae_0_6'],g.loc['selected','mae_0_6']]
-    axes[0].hlines([1,0],0,values,color='#DCE5EB',lw=1.5)
-    axes[0].scatter(values,[1,0],s=54,c=[COLORS['baseline'],COLORS['primary']],zorder=3)
-    for y,v in zip([1,0],values):axes[0].annotate(f'{v:.4f}',(v,y),xytext=(7,0),textcoords='offset points',va='center',fontsize=9)
-    axes[0].set(yticks=[1,0],yticklabels=['中位数基线','PLS选模'],xlim=(0,.65),ylim=(-.65,1.65),xlabel='45维原量表 MAE / 分')
-    axes[0].grid(axis='x',alpha=.45);axes[0].tick_params(axis='y',length=0)
-    grade=grades.observed_panel_grade_0_6.to_numpy();yy=(100*grades.grade_accuracy).to_numpy()
-    axes[1].hlines(grade,0,yy,color='#DCE5EB',lw=1.3)
-    axes[1].scatter(yy,grade,s=38,c=[COLORS['primary'] if n<4 else COLORS['warning'] for n in grade],zorder=3)
-    for y,v in zip(grade,yy):axes[1].annotate(f'{v:.1f}',(v,y),xytext=(6,0),textcoords='offset points',va='center',fontsize=8.5)
-    axes[1].set(ylabel='真实品评均分等级',xlabel='精确等级命中率 / %',xlim=(0,100),yticks=range(7));axes[1].invert_yaxis();axes[1].grid(axis='x',alpha=.45);axes[1].tick_params(axis='y',length=0)
-    save_figure(fig,figdir,'原量表主误差与逐档命中')
+    绘制等级准确率()
     d=tips.copy();d['improvement']=100*(1-d.mae_0_6/d.baseline_median_mae_0_6);d=d.sort_values('improvement')
     fig,axes=plt.subplots(1,2,figsize=(7.5,6.0),layout='constrained',sharex=True)
     for ax,part in zip(axes,[d.iloc[:25],d.iloc[25:]]):
