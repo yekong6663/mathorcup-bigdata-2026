@@ -574,6 +574,38 @@ S_k=\operatorname{Top3}_{j\in\mathcal E}\left|B_{jk}\right|.
     for before,after in changes68:
         assert before in text,before
         text=text.replace(before,after,1)
+    old='将训练字段的不同观测值按大小排列，对出现次数为$n_v$的值$v$赋中点概率$q(v)=(N_{<v}+n_v/2)/N$。在观测值之间线性插值，通过$z_j=\\Phi^{-1}(q_j(x_j))$映射为正态坐标；生成后使用相同经验表作逆映射$x_j=q_j^{-1}(\\Phi(z_j))$。端点插值限制于训练观测范围，使生成坐标逐列有界。'
+    new=r'''将训练字段的不同观测值按大小排列，对观测值赋予中点概率：
+
+\[
+q(v)=\frac{N_{<v}+n_v/2}{N}.
+\]
+
+其中，$v$为观测值；$N_{<v}$为小于$v$的观测数；$n_v$为$v$的出现次数；$N$为训练观测总数；$q(v)$为对应的中点概率。对观测值之间的概率采用线性插值，再进行正态分位映射与逆映射：
+
+\[
+z_j=\Phi^{-1}\!\left(q_j(x_j)\right),\qquad x_j=q_j^{-1}\!\left(\Phi(z_j)\right).
+\]
+
+其中，$j$为字段索引；$x_j$为该字段的原始坐标；$q_j$及$q_j^{-1}$分别为对应经验映射及逆映射；$z_j$为正态分位坐标；$\Phi$和$\Phi^{-1}$分别为标准正态分布函数及其逆函数。端点插值限制于训练观测范围，使生成坐标逐列有界。'''
+    assert old in text
+    text=text.replace(old,new,1)
+    old='Tripel在上述坐标内先标准化并提取5个主成分。设潜变量为$z$、风格样本数为$n_s$，中心按$\\widetilde\\mu_s=(n_s\\overline z_s+15\\overline z)/(n_s+15)$向总体收缩；由风格内残差估计共同协方差，再以0.5权重向其对角阵收缩并加入$10^{-6}I$。抽取$z^*\\sim N(\\widetilde\\mu_s,\\widetilde\\Sigma)$，经主成分逆映射后叠加同风格训练供体的重构残差，再逐列逆分位映射。'
+    new=r'''Tripel在上述坐标内先标准化并提取5个主成分，再将风格中心向总体中心收缩：
+
+\[
+\widetilde\mu_s=\frac{n_s\overline z_s+15\overline z}{n_s+15}.
+\]
+
+其中，$\widetilde\mu_s$为风格$s$的收缩潜空间中心；$n_s$为该风格训练酒款数；$\overline z_s$和$\overline z$分别为风格中心和总体中心；15为收缩参数。由风格内残差估计共同协方差，以0.5的权重向其对角阵收缩并加入$10^{-6}I$，随后抽取潜变量：
+
+\[
+z^*\sim N(\widetilde\mu_s,\widetilde\Sigma).
+\]
+
+其中，$z^*$为生成的潜变量；$N(\cdot,\cdot)$表示多元正态分布；$\widetilde\Sigma$为收缩后的协方差矩阵；$I$为单位矩阵。对抽样结果进行主成分逆映射，叠加同风格训练供体的重构残差，再逐列进行逆分位映射。'''
+    assert old in text
+    text=text.replace(old,new,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'

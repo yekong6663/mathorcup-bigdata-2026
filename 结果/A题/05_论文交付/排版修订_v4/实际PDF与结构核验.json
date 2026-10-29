@@ -122,7 +122,7 @@
   "captions_centered": 31,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 210,
+  "prose_paragraphs_with_two_character_indent": 214,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
   "figures": 14,
@@ -146,7 +146,7 @@
         22,
         28
       ],
-      "equivalent_text_area_pages": 5.864080577006267
+      "equivalent_text_area_pages": 6.501962898780917
     }
   },
   "preview_images_generated": false,
@@ -158,7 +158,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "0ae0c0a7446fa5ee350334eff97762914fb7a535addb629da4c6881154afa61b",
-    "A2603529_排版修订稿.pdf": "29944f476002b0ad99b91337e37e05dba8dfd748069be046d748924455ecb7e7"
+    "A2603529_排版修订稿.docx": "7e77e0855123cc1ac1fee7c50eb89133bd7adf505f7986acf02f980bcc6ecfc5",
+    "A2603529_排版修订稿.pdf": "a8f959e7c7ccf70619d57c4a150d2e16d4b5ed68ee5eb3caf5526d78e5fd747f"
   }
 }
