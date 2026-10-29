@@ -45,31 +45,31 @@
     },
     {
       "longest_content_widths_pt": [
-        129.7,
+        95.1,
         46.4,
-        120.0,
-        129.0,
-        126.9
+        69.6,
+        78.6,
+        65.0
       ],
       "assigned_widths_pt": [
-        82.3,
-        46.4,
-        120.0,
-        129.0,
-        75.9
+        121.6,
+        59.3,
+        89.0,
+        100.5,
+        83.2
       ],
-      "all_columns_single_line_fit_possible": false,
-      "predicted_wrapped_cells": 2,
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
       "unchanged_font_pt": 9.5,
       "cell_padding_each_side_pt": 2,
       "measurement_safety_pt": 4,
       "table": 3,
       "headers": [
-        "对照",
+        "比较对象",
         "可比对数",
-        "Pearson 假设下最大绝对差",
-        "Spearman 假设下最大绝对差",
-        "判定"
+        "Pearson最大差",
+        "Spearman最大差",
+        "核验结果"
       ]
     },
     {
