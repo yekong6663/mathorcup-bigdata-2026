@@ -122,7 +122,7 @@
   "captions_centered": 31,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 195,
+  "prose_paragraphs_with_two_character_indent": 194,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
   "figures": 14,
@@ -158,7 +158,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "ed2a3b2fd33dc9b30c0f2b3d49e235192cde9180f603415cc498686dc67abd6d",
-    "A2603529_排版修订稿.pdf": "19860a1a14683b751130c078efb7e72fe0cdb80cae51a9c06f97f44f43baf3c5"
+    "A2603529_排版修订稿.docx": "f51e974f15d4539686387d3a915d342a771edb4e9cf63e3ecd501cca6180e2e6",
+    "A2603529_排版修订稿.pdf": "da8f9bf6586634a8d772435c8e2b5678f5585495821a74a16ceee5e3075dddc3"
   }
 }
