@@ -345,6 +345,7 @@ def main():
         assert original in text,original[:80]
         text=text.replace(original,replacement,1)
     text=revise_formula_notes(text)
+    text=text.replace('图注：','').replace('图注:','')
     # Assign concise captions to quantitative tables that previously had no title.
     lines=text.splitlines();named=[];chapter=0;counts={};in_table=False
     chapters={'五':5,'六':6,'七':7,'八':8}
