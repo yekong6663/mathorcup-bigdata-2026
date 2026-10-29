@@ -541,6 +541,10 @@ def main():
     first=doc.paragraphs[0]._p
     first.addprevious(deepcopy(official.element.body[0]))
     first.addprevious(cover_xml)
+    first.addprevious(deepcopy(official.element.body[2]))
+    separator=deepcopy(official.element.body[3])
+    for node in separator.xpath('.//wp:docPr'):node.set('id','9000')
+    first.addprevious(separator)
     cp=doc.core_properties;cp.title=TITLE;cp.author='';cp.last_modified_by='';cp.comments=''
     apply_emphasis(doc._element)
     doc.save(target)

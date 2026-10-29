@@ -128,7 +128,10 @@ def main():
     assert len(d)-2<=30
     # Whole PDF geometry: all quantitative table rules should span the same text width.
     horizontal=[]
-    for page in d:
+    first_page_lines=[item for draw in d[0].get_drawings() for item in draw['items']
+                      if item[0]=='l' and abs(item[1].y-item[2].y)<.3 and 410<abs(item[1].x-item[2].x)<413]
+    assert first_page_lines, '首页模板分隔线缺失'
+    for page in list(d)[1:]:
         segments={}
         for draw in page.get_drawings():
             for item in draw['items']:
@@ -184,7 +187,7 @@ def main():
         figures=len(figure_captions),modeling_chapter_page_spans=chapter_spans,preview_images_generated=False,
         abstract_bold_phrases=len(actual_hits),abstract_bold_characters=highlighted,
         abstract_bold_fraction=highlighted/abstract_chars,
-        decorative_rules=0,forbidden_phrases=0,horizontal_table_rule_min_pt=min(horizontal),
+        official_cover_separator=1,forbidden_phrases=0,horizontal_table_rule_min_pt=min(horizontal),
         horizontal_table_rule_max_pt=max(horizontal),artifacts_sha256=hashes)
     (OUT/'实际PDF与结构核验.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
     build=json.loads((OUT/'构建记录.json').read_text(encoding='utf8'))
