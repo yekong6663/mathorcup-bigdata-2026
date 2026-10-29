@@ -39,8 +39,10 @@ def draw_missing_distribution(X, fields):
     values, freq = np.unique(counts, return_counts=True)
     assert len(X) == 250 and int(totals.sum()) == 73
     assert values.tolist() == [0, 1, 2, 3] and freq.tolist() == [187, 55, 6, 2]
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(8.8, 4.0))
-    fig.subplots_adjust(left=.02, right=.98, bottom=.25, top=.98, wspace=.40)
+    # 以论文版心实际宽度绘图，图例9.5磅与正文图题字号一致。
+    fig = plt.figure(figsize=(6.22, 4.65))
+    ax = fig.add_axes([.10, .45, .34, .51])
+    bx = fig.add_axes([.56, .45, .34, .51])
     numbers = totals[order]
     blues = ['#174A7E', '#286BA9', '#3984C2', '#519AD0', '#6CADD8',
              '#84BCE0', '#9DCCE8', '#B5DAEF', '#D0E8F5']
@@ -48,17 +50,17 @@ def draw_missing_distribution(X, fields):
                        wedgeprops={'edgecolor': 'white', 'linewidth': 1})
     labels = [f'{names[fields[j]]}  {int(n)}（{n/73:.1%}）'
               for j, n in zip(order, numbers)]
-    ax.legend(wedges, labels, loc='upper center', bbox_to_anchor=(.5, -.04),
-              frameon=False, fontsize=7.5, ncol=3, handlelength=.9,
-              handletextpad=.3, columnspacing=.5, labelspacing=.38, borderaxespad=0)
+    fig.legend(wedges, labels, loc='upper center', bbox_to_anchor=(.5, .45),
+               frameon=False, fontsize=9.5, ncol=3, handlelength=.7,
+               handletextpad=.25, columnspacing=.55, labelspacing=.35, borderaxespad=0)
     slices, _ = bx.pie(freq, colors=['#174A7E', '#3984C2', '#84BCE0', '#C4E2F2'],
                        startangle=90, counterclock=False,
                        wedgeprops={'edgecolor': 'white', 'linewidth': 1})
-    bx.legend(slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
-                       for v, n in zip(values, freq)],
-              loc='upper center', bbox_to_anchor=(.5, -.04), frameon=False,
-              fontsize=7.5, ncol=3, handlelength=.9, handletextpad=.3,
-              columnspacing=.5, labelspacing=.5, borderaxespad=0)
+    fig.legend(slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
+                        for v, n in zip(values, freq)],
+               loc='upper center', bbox_to_anchor=(.5, .26), frameon=False,
+               fontsize=9.5, ncol=3, handlelength=.7, handletextpad=.25,
+               columnspacing=.55, labelspacing=.4, borderaxespad=0)
     save_figure(fig, OUT, '缺失分布图')
 
 
