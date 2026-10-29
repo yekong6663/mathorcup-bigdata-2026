@@ -505,6 +505,26 @@ g(y)=\left\lfloor\operatorname{clip}(y,0,6)+0.5\right\rfloor.
     text=text.replace('并完整保留101个孤立节点','完整网络中另有101个孤立节点',1)
     text=text.replace('固定Ridge（α=1000）','固定Ridge（$\\alpha=1000$）')
     text=text.replace('固定 Ridge（α=1000）','固定 Ridge（$\\alpha=1000$）')
+    a=text.index('### 7.1.1 相关网络的含义');b=text.index('## 7.2 关键化合物候选筛选',a)
+    text=text[:a]+r'''### 7.1.1 相关关系与网络构建
+
+化学字段的量纲和数值分布存在差异，采用Spearman秩相关系数衡量字段之间的变化关系。计算时对各字段的有效配对观测分别排序，并列观测赋予平均秩；两组秩的Pearson相关系数即为Spearman秩相关系数。
+
+设第$j$个与第$l$个字段的秩相关系数为$\rho_{jl}$，根据相关系数构造邻接矩阵和带符号的边权矩阵：
+
+\[
+A_{jl}=\mathbf{1}\{j\ne l,\ |\rho_{jl}|\ge 0.6\},\qquad W^G_{jl}=A_{jl}\rho_{jl}.
+\]
+
+其中，$A_{jl}$为邻接矩阵元素，取值为0或1；$j$、$l$为化学字段索引；$\rho_{jl}$为两字段的Spearman秩相关系数，取值为$[-1,1]$；$\mathbf{1}\{\cdot\}$为指示函数；$W^G_{jl}$为保留相关方向的边权。矩阵按对称关系只计一次无向边，并去除自环，得到231个节点和266条边。
+
+当相关系数绝对值的阈值由0.4提高到0.8时，边数从1660条降至39条，孤立节点由14个增至194个。阈值取0.6时，网络保留较强的字段关联，并产生101个孤立节点；图9展示其中最大的连通分量。网络反映样本内化学字段的共同变化，后续结合回归系数与重采样结果筛选感官属性的候选成分。
+
+'''+text[b:]
+    heading='# 七、问题二的建模与求解'
+    introduction='啤酒中的化学成分共同构成风味特征，部分成分在样本中还可能呈现同步变化。为分析化学成分与感官属性之间的关系，本文先构建化学字段关联网络，考察字段间的相关结构；再利用回归模型筛选各感官属性的候选成分，并结合重采样评价候选结果的稳定性。'
+    assert text.count(heading)==1
+    text=text.replace(heading,heading+'\n\n'+introduction,1)
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_排版修订稿.docx'
