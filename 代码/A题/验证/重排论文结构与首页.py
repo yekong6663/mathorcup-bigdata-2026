@@ -549,6 +549,10 @@ S_k=\operatorname{Top3}_{j\in\mathcal E}\left|B_{jk}\right|.
     introduction='啤酒中的化学成分共同构成风味特征，部分成分在样本中还可能呈现同步变化。为分析化学成分与感官属性之间的关系，本文先构建化学字段关联网络，考察字段间的相关结构；再利用回归模型筛选各感官属性的候选成分，并结合重采样评价候选结果的稳定性。'
     assert text.count(heading)==1
     text=text.replace(heading,heading+'\n\n'+introduction,1)
+    heading='# 八、问题三的建模与求解'
+    conclusion='综合上述分析，在绝对秩相关阈值为0.6时，化学字段网络包含231个节点和266条边，其中最大连通分量包含99个节点。基于Ridge回归，在216个合资格单体化合物中，为50项感官属性各筛选3项候选，共得到150条候选关系。1000次重采样所得Top-3集合两两平均Jaccard系数为0.190774，说明具体成员会随样本变化；同规格系数排序与置换排序的Top-3集合Jaccard中位数为0.50，反映两种重要性口径具有一定一致性。结合入选频率与化学描述，候选名单可为感官属性的成分解释提供线索，其中作用方向及单体效应仍需进一步验证。'
+    assert text.count(heading)==1
+    text=text.replace(heading,conclusion+'\n\n'+heading,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
