@@ -1,6 +1,6 @@
 ﻿param([double]$AbstractLineHeight=21.5)
 $ErrorActionPreference='Stop'
-if (-not $PSBoundParameters.ContainsKey('AbstractLineHeight')) { $AbstractLineHeight=25.5 }
+if (-not $PSBoundParameters.ContainsKey('AbstractLineHeight')) { $AbstractLineHeight=22 }
 $repoRoot=(Resolve-Path (Join-Path $PSScriptRoot '../../..')).Path
 $folder=Join-Path $repoRoot '结果/A题/05_论文交付/排版修订_v4'
 $docPath=Join-Path $folder 'A2603529_排版修订稿.docx'
