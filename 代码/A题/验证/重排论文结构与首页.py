@@ -19,6 +19,7 @@ from 正文数学符号排版 import apply_math_typography
 from 完善图表分析 import enhance_figure_analysis
 from 补全图表说明与结论 import complete_notes
 from 落实论文审阅意见 import revise_audit
+from 润色图表说明与术语 import polish
 from 按实际字宽分配表格列宽 import allocate
 
 ROOT=Path(__file__).resolve().parents[3]
@@ -373,6 +374,7 @@ def main():
     text='\n'.join(named).rstrip()+'\n'
     text=complete_notes(text)
     text=revise_audit(text)
+    text=polish(text)
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_排版修订稿.docx'
