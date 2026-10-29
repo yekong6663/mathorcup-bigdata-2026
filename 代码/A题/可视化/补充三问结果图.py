@@ -74,9 +74,8 @@ def importance(path):
     for ax,counts,categories,ylabel in [
         (axes[0],overlap_counts,['0','1','2','3'],'两种排名的共同成分数'),
         (axes[1],rho_counts,labels,'Spearman排序相关区间')]:
-        y=np.arange(len(counts));ax.hlines(y,0,counts,color='#DCE5EB',lw=1.3)
-        colors=[COLORS['warning'] if ax is axes[0] and i==0 else COLORS['primary'] for i in range(len(counts))]
-        ax.scatter(counts,y,c=colors,s=40,zorder=3)
+        y=np.arange(len(counts))
+        ax.barh(y,counts,height=.58,color=COLORS['primary'],zorder=3)
         for yi,value in zip(y,counts):ax.annotate(str(value),(value,yi),xytext=(6,0),textcoords='offset points',va='center',fontsize=8.5)
         ax.set_yticks(y,categories);ax.invert_yaxis();ax.set_xlabel('感官目标数');ax.set_ylabel(ylabel)
         ax.set_xlim(0,max(counts)*1.3+1);ax.grid(axis='x',alpha=.35);ax.tick_params(axis='y',length=0)
