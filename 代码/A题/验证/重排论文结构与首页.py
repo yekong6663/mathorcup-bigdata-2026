@@ -388,6 +388,13 @@ def main():
     new='0级的预测准确率为68.0%，4、5、6级分别为17.2%、0.6%和11.1%，模型对高等级的识别相对较弱。5级和6级的评价单元分别为158个和18个，解释结果时需考虑样本数量。'
     assert old in text
     text=text.replace(old,new,1).replace('图5　评分误差图','图5　各等级预测准确率',1)
+    old='图中逐项比较50个感官目标相对训练侧中位数基线的MAE变化，均先对两轮评价求平均。蓝色表示误差降低，红色斜纹表示误差上升，共40项改善、10项未改善。预测收益覆盖多数感官维度，同时存在明确的目标差异。逐目标结果支持保留多输出模型作为总体方案，并要求对未改善维度谨慎解释预测，避免整体均值掩盖局部误差。'
+    assert old in text
+    text=text.replace(old,'',1)
+    old='将各感官维度两轮评价的平均绝对误差与训练侧中位数基线比较，50个维度中有40个误差降低、10个误差上升。各维度的相对变化见图6，蓝色表示误差降低，红色斜纹表示误差上升。'
+    new='将各感官维度两轮评价的平均绝对误差与训练侧中位数基线比较，50个维度中有40个误差降低、10个误差上升。图6中蓝色表示误差降低，红色斜纹表示误差上升；不同维度的表现有所差异，应结合逐项结果评价模型。'
+    assert old in text
+    text=text.replace(old,new,1)
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_排版修订稿.docx'
@@ -534,7 +541,10 @@ def main():
                     for r in p.runs:run_fonts(r,9.5,i==0)
         # Keep the table header with its caption and the first data row.
         for p in table.rows[0].cells[0].paragraphs:p.paragraph_format.keep_with_next=True
-    for shape in doc.inline_shapes:
+    for index,shape in enumerate(doc.inline_shapes,1):
+        target_width={5:Cm(9.5),6:Cm(14.5)}.get(index)
+        if target_width and shape.width>target_width:
+            ratio=target_width/shape.width;shape.width=target_width;shape.height=int(shape.height*ratio)
         if shape.width>Cm(15.8):
             ratio=Cm(15.8)/shape.width;shape.width=Cm(15.8);shape.height=int(shape.height*ratio)
     # Remove inherited page borders, including double rules from older templates.
