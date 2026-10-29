@@ -549,6 +549,7 @@ S_k=\operatorname{Top3}_{j\in\mathcal E}\left|B_{jk}\right|.
     introduction='啤酒中的化学成分共同构成风味特征，部分成分在样本中还可能呈现同步变化。为分析化学成分与感官属性之间的关系，本文先构建化学字段关联网络，考察字段间的相关结构；再利用回归模型筛选各感官属性的候选成分，并结合重采样评价候选结果的稳定性。'
     assert text.count(heading)==1
     text=text.replace(heading,heading+'\n\n'+introduction,1)
+    text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_排版修订稿.docx'
