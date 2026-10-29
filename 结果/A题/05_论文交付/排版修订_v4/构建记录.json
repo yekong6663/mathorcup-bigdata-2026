@@ -1,6 +1,6 @@
 {
   "source_markdown": "文档/04_写作与图表/论文排版内容_v1.md",
-  "source_sha256": "9a58517700b4709c0a3e9e0690f415f5850e05113d7a37dbb615235d2641b4d8",
+  "source_sha256": "77eb6b50ec1d2ef88424bdc94fb4d1716e090a38601609c37460e780c31a7362",
   "markdown": "文档/04_写作与图表/论文排版内容_v4.md",
   "target": "结果/A题/05_论文交付/排版修订_v4/A2603529_排版修订稿.docx",
   "abstract_characters": 1156,
@@ -13,13 +13,13 @@
   "pdf_pages": 27,
   "body_pages": 25,
   "preview_images_generated": false,
-  "extension_sha256": "e3aba1a37532c5bed17363cec06bef6836e229899ed2a5dae14a17ec9a35e76c",
+  "extension_sha256": "09e73fd48d4cacb59e0b094a69e98e823fc59ead6577842086c44d41279faef7",
   "results_extension_sha256": "820d6a3ec7c338a2711aae644abbdb3fc14ba3c5bc04ebc10d5e1414e86614ad",
-  "method_rationale_revision_sha256": "77a10939dbe22fb154ade5d4db9c5cbdf355b9a1be5901954294a3b799633941",
+  "method_rationale_revision_sha256": "8319a4310efbdb7f1fb3a5c2809d7674afd90c87d30140f3b6968044bb2d2031",
   "data_dictionary_prose_sha256": "2e3473e7b8170f34987ee8d76a85027153e46973a928139e6a47dde9be20c291",
   "table_width_allocator_sha256": "156212d7b4b7148c9be390f104e6bacee07756346e7fe65da6abc379ab028357",
   "final_artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "6780aa26b95f6771aa746c03b6feea355ee3432955204906c78ae251b3aaeff1",
-    "A2603529_排版修订稿.pdf": "913ae7525d228e3765a3a6656208442f0d208e167204ce3191ec9c77eaf6365a"
+    "A2603529_排版修订稿.docx": "31597ee63cd0c95e3ab923babf5a6b1cb8eaaaa0cb2dc276435e6e2218b7ebe8",
+    "A2603529_排版修订稿.pdf": "a522e2e683bdf0866b0e9ea3cdb3b88a6e1a7407d4e16104df4871c2f448af49"
   }
 }

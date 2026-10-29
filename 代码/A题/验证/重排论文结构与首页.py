@@ -16,6 +16,7 @@ from 润色论文方法依据 import revise
 from 数据字典改为文字 import convert
 from 补充公式符号说明 import revise_formula_notes
 from 正文数学符号排版 import apply_math_typography
+from 完善图表分析 import enhance_figure_analysis
 from 按实际字宽分配表格列宽 import allocate
 
 ROOT=Path(__file__).resolve().parents[3]
@@ -351,6 +352,7 @@ def main():
     new_network='图中左侧为包含99个节点的主体连通分量，中间为其余12个连通分量，右侧为101个孤立节点。全网共231个节点、266条边，边的实线与虚线分别表示正相关和负相关；孤立节点表示在所设阈值下未与其他字段连边。图中节点位置和连线只用于展示统计关联。'
     assert old_network in text
     text=text.replace(old_network,new_network,1)
+    text=enhance_figure_analysis(text)
     text=text.replace('图注：','').replace('图注:','')
     # Assign concise captions to quantitative tables that previously had no title.
     lines=text.splitlines();named=[];chapter=0;counts={};in_table=False
