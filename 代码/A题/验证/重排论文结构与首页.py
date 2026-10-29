@@ -521,6 +521,30 @@ A_{jl}=\mathbf{1}\{j\ne l,\ |\rho_{jl}|\ge 0.6\},\qquad W^G_{jl}=A_{jl}\rho_{jl}
 当相关系数绝对值的阈值由0.4提高到0.8时，边数从1660条降至39条，孤立节点由14个增至194个。阈值取0.6时，网络保留较强的字段关联，并产生101个孤立节点；图9展示其中最大的连通分量。网络反映样本内化学字段的共同变化，后续结合回归系数与重采样结果筛选感官属性的候选成分。
 
 '''+text[b:]
+    a=text.index('### 7.2.1 从回归系数到参考三项');b=text.index('## 7.3 排名稳定性检验',a)
+    text=text[:a]+r'''### 7.2.1 化合物候选的筛选方法
+
+为比较化学成分与各感官属性的关联程度，本文使用Ridge回归同时纳入化学输入，并按标准化回归系数筛选候选成分。正则化能够减轻相关字段共同进入模型时的系数波动。
+
+令$Z$为标准化感官响应矩阵，$V$为训练侧预处理后的化学输入矩阵。固定正则参数为1000，回归系数矩阵$B$与截距向量$b$通过下式估计：
+
+\[
+\min_{B,b}\ \left\|Z-VB-\mathbf1b^{\mathsf T}\right\|_F^2+1000\left\|B\right\|_F^2.
+\]
+
+其中，$B$为回归系数矩阵；$b$为截距向量；$\mathbf1$为全一列向量；$\|\cdot\|_F$为矩阵Frobenius范数。
+
+在216个符合条件的单体化合物中，对每项感官属性选取系数绝对值最大的三个字段：
+
+\[
+S_k=\operatorname{Top3}_{j\in\mathcal E}\left|B_{jk}\right|.
+\]
+
+其中，$S_k$为第$k$项感官属性的候选集合；$\mathcal E$为合资格单体化合物字段集合；$B_{jk}$为第$j$个字段对应第$k$项属性的回归系数；$\operatorname{Top3}$表示选取绝对值最大的三个字段。聚合列、理化总指标和缺失指示变量不参与单体排名。
+
+由于化学输入经过标准化，系数大小可用于同一感官属性内的候选排序，系数符号用于描述关联方向。全量模型给出参考名单，重采样频率进一步反映名单对样本变化的敏感程度。例如酸度的乳酸候选入选频率为100%，第三候选为12%，两者的入选稳定程度存在差异。
+
+'''+text[b:]
     heading='# 七、问题二的建模与求解'
     introduction='啤酒中的化学成分共同构成风味特征，部分成分在样本中还可能呈现同步变化。为分析化学成分与感官属性之间的关系，本文先构建化学字段关联网络，考察字段间的相关结构；再利用回归模型筛选各感官属性的候选成分，并结合重采样评价候选结果的稳定性。'
     assert text.count(heading)==1
@@ -672,7 +696,7 @@ A_{jl}=\mathbf{1}\{j\ne l,\ |\rho_{jl}|\ge 0.6\},\qquad W^G_{jl}=A_{jl}\rho_{jl}
         # Keep the table header with its caption and the first data row.
         for p in table.rows[0].cells[0].paragraphs:p.paragraph_format.keep_with_next=True
     for index,shape in enumerate(doc.inline_shapes,1):
-        target_width={5:Cm(9.5),6:Cm(14.5)}.get(index)
+        target_width={5:Cm(9.5),6:Cm(14.5),9:Cm(11.5)}.get(index)
         if target_width and shape.width>target_width:
             ratio=target_width/shape.width;shape.width=target_width;shape.height=int(shape.height*ratio)
         if shape.width>Cm(15.8):
