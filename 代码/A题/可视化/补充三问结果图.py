@@ -63,21 +63,25 @@ def importance(path):
     assert a[['spearman','top3_jaccard']].notna().all().all()
     write(a,'重要性一致绘图数据')
     rho=float(a.spearman.median());jac=float(a.top3_jaccard.median())
-    fig,ax=plt.subplots(figsize=(6.5,2.9),layout='constrained')
-    normal=a.top3_jaccard.gt(0)
-    ax.scatter(a.loc[normal,'spearman'],a.loc[normal,'top3_jaccard'],s=26,
-        c=COLORS['primary'],alpha=.72,edgecolors='white',linewidth=.4,label='感官目标')
-    ax.scatter(a.loc[~normal,'spearman'],a.loc[~normal,'top3_jaccard'],s=40,
-        c=COLORS['warning'],marker='D',label='Top-3无共同成分')
-    ax.axvline(rho,color=COLORS['baseline'],lw=.9,ls='--')
-    ax.axhline(jac,color=COLORS['baseline'],lw=.9,ls='--')
-    for _,row in a[~normal].iterrows():
-        ax.annotate(row.target,(row.spearman,row.top3_jaccard),xytext=(6,7),textcoords='offset points',fontsize=7.5)
-    ax.set_xlabel('系数排序与置换排序的Spearman相关');ax.set_ylabel('Top-3集合Jaccard')
-    ax.set_xlim(.27,.84);ax.set_ylim(-.08,1.09);ax.set_yticks([0,.2,.5,1]);ax.grid(alpha=.3)
-    ax.legend(loc='lower left',bbox_to_anchor=(.01,.12),fontsize=7.5)
+    # For equal-sized three-element sets, J = intersection/(6-intersection).
+    overlap=np.rint(6*a.top3_jaccard/(1+a.top3_jaccard)).astype(int)
+    np.testing.assert_allclose(a.top3_jaccard,overlap/(6-overlap),atol=1e-12)
+    overlap_counts=np.bincount(overlap,minlength=4)
+    bins=np.array([.3,.4,.5,.6,.7,.8]); rho_counts,_=np.histogram(a.spearman,bins=bins)
+    assert overlap_counts.sum()==rho_counts.sum()==50
+    fig,axes=plt.subplots(1,2,figsize=(7.1,3.1),layout='constrained')
+    labels=[f'{bins[i]:.1f}—{bins[i+1]:.1f}' for i in range(len(bins)-1)]
+    for ax,counts,categories,ylabel in [
+        (axes[0],overlap_counts,['0','1','2','3'],'两种排名的共同成分数'),
+        (axes[1],rho_counts,labels,'Spearman排序相关区间')]:
+        y=np.arange(len(counts));ax.hlines(y,0,counts,color='#DCE5EB',lw=1.3)
+        colors=[COLORS['warning'] if ax is axes[0] and i==0 else COLORS['primary'] for i in range(len(counts))]
+        ax.scatter(counts,y,c=colors,s=40,zorder=3)
+        for yi,value in zip(y,counts):ax.annotate(str(value),(value,yi),xytext=(6,0),textcoords='offset points',va='center',fontsize=8.5)
+        ax.set_yticks(y,categories);ax.invert_yaxis();ax.set_xlabel('感官目标数');ax.set_ylabel(ylabel)
+        ax.set_xlim(0,max(counts)*1.3+1);ax.grid(axis='x',alpha=.35);ax.tick_params(axis='y',length=0)
     save_figure(fig,OUT,'重要性一致图')
-    return dict(targets=50,spearman_median=rho,jaccard_median=jac,no_intersection=int((~normal).sum()))
+    return dict(targets=50,spearman_median=rho,jaccard_median=jac,no_intersection=int(overlap_counts[0]))
 
 
 def generation(newpath,oldpath):

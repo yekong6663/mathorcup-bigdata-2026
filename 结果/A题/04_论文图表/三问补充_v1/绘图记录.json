@@ -155,5 +155,6 @@
   "preview_images_generated": false,
   "embedded_statistic_summary_boxes": false,
   "figure_count": 4,
-  "code_sha256": "2ebb5f690a2b1d7bb0947df7b4d6f79e3dcbab0f5f95b3224eeb6e4f2c45a000"
+  "code_sha256": "216b316b280b366bdb1eb8d262f1c713b8d889ac8746ca7e088b437c522e5569",
+  "importance_display": "top3_overlap_and_spearman_histogram"
 }

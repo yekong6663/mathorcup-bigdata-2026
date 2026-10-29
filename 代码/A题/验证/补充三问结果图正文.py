@@ -19,8 +19,8 @@ def enhance_results(text):
         '因此将连续误差降低与等级识别分别评价，并结合各等级数量理解比例变化；图中两轮记录来自同一批250款啤酒。')
     text=text.replace('## 6.7 同划分模型对比',q1+'## 6.7 同划分模型对比',1)
     q2=block(11,'重要性一致图',
-        '每个点对应一个感官目标，横轴为固定Ridge系数与同规格置换重要性的字段排序相关，纵轴为两者Top-3集合的Jaccard，虚线表示各自中位数。'
-        '50个目标的排序相关中位数为0.628，集合Jaccard中位数为0.50，其中1个目标的两组Top-3没有共同成分。'
+        '左侧按两种方法的前三项候选所含共同成分数量统计感官目标，右侧展示全部字段排序的Spearman相关区间分布。'
+        '50个目标中，1个没有共同成分，8个、28个和13个目标分别有1、2和3个共同成分；排序相关中位数为0.628，集合Jaccard中位数为0.50。'
         '该图刻画重要性解释对计算方法的敏感性，与重采样稳定性共同用于判断候选依据，不将两种一致性混为同一指标。')
     # Present the tall stability plot before its evidence grading, avoiding a sparse preceding page.
     start=text.index('**表 7-4　证据分级**');stop=text.index('评价结果见图10。',start)
