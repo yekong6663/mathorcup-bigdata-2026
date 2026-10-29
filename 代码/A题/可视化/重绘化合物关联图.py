@@ -20,8 +20,8 @@ def main():
     biggest=components[0]; others=[c for c in components[1:] if len(c)>1]; single=sorted(next(iter(c)) for c in components if len(c)==1)
     assert len(g)==231 and g.number_of_edges()==266 and len(biggest)==99 and len(others)==12 and len(single)==101
     assert sum(map(len,others))==31
-    configure();fig=plt.figure(figsize=(8.5,4.6),layout='constrained')
-    grid=fig.add_gridspec(1,3,width_ratios=[1.7,1.05,.72]);axs=[fig.add_subplot(grid[0,i]) for i in range(3)]
+    configure();fig=plt.figure(figsize=(6.0,4.8),layout='constrained')
+    axs=[fig.add_subplot(111)]
     def draw(ax,subset,pos,size=20):
         sub=g.subgraph(subset)
         for sign,color,style in [(1,COLORS['primary'],'solid'),(-1,COLORS['warning'],'dashed')]:
@@ -33,18 +33,7 @@ def main():
             edgecolors='white',linewidths=.3)
     main=g.subgraph(biggest).copy();pos=nx.spring_layout(main,seed=2603529,iterations=250,weight=None)
     draw(axs[0],biggest,pos,size=22)
-    for i,c in enumerate(others):
-        sub=g.subgraph(c).copy(); p=nx.spring_layout(sub,seed=2603529+i,iterations=100,weight=None)
-        coords=np.array(list(p.values())); span=max(np.ptp(coords[:,0]),np.ptp(coords[:,1]),1e-9)
-        center=np.array([i%3,3-i//3],dtype=float)
-        scaled={n:(np.array(v)-coords.mean(axis=0))/span*.48+center for n,v in p.items()}
-        draw(axs[1],c,scaled,size=20)
-    axs[1].set_xlim(-.48,2.48);axs[1].set_ylim(-.48,3.48)
-    for i,n in enumerate(single):
-        axs[2].scatter(i%8,12-i//8,s=12,color=COLORS['primary'] if nodes.loc[n,'eligible_compound'] else COLORS['baseline'],edgecolors='white',linewidths=.2)
-    axs[2].set_xlim(-.9,7.9);axs[2].set_ylim(-.8,12.8)
-    for ax,label in zip(axs,['主体连通分量','其他连通分量','孤立节点']):
-        ax.set_axis_off();ax.set_aspect('equal');ax.text(.5,1.02,label,transform=ax.transAxes,ha='center',va='bottom',fontsize=9)
+    axs[0].set_axis_off();axs[0].set_aspect('equal')
     handles=[Line2D([],[],marker='o',linestyle='',color=COLORS['primary'],label='候选化合物'),
              Line2D([],[],marker='o',linestyle='',color=COLORS['baseline'],label='辅助测量'),
              Line2D([],[],color=COLORS['primary'],lw=1,label='正相关'),
