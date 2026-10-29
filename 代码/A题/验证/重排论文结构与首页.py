@@ -606,6 +606,26 @@ z^*\sim N(\widetilde\mu_s,\widetilde\Sigma).
 其中，$z^*$为生成的潜变量；$N(\cdot,\cdot)$表示多元正态分布；$\widetilde\Sigma$为收缩后的协方差矩阵；$I$为单位矩阵。对抽样结果进行主成分逆映射，叠加同风格训练供体的重构残差，再逐列进行逆分位映射。'''
     assert old in text
     text=text.replace(old,new,1)
+    old='以训练侧标准化后的源谱$u_0$为中心确定局部盒。九个锁定字段的改变量置零；对酸、硫两类，采用训练经验残差函数$r_a(u),r_s(u)$，施加$|r_a(u)|\\le|r_a(u_0)|$和$|r_s(u)|\\le|r_s(u_0)|$。这些约束控制经验联系的偏离，不能转述为所有酸、酯、硫成分浓度都必须下降。'
+    new=r'''以训练侧标准化后的源谱$u_0$为中心确定局部盒，九个锁定字段的改变量置零。为控制酸类和硫类经验关系的偏离，分别施加以下约束：
+
+\[
+|r_a(u)|\leq|r_a(u_0)|,\qquad |r_s(u)|\leq|r_s(u_0)|.
+\]
+
+其中，$u$为候选谱的标准化坐标；$u_0$为源谱的标准化坐标；$r_a$和$r_s$分别为训练数据拟合的酸类和硫类经验残差函数。约束比较的是经验残差的绝对值。'''
+    assert old in text
+    text=text.replace(old,new,1)
+    old='在预处理截断区间不变的局部区域内，PLS与Ridge预测差为$L_{mk}\\delta$，故缺陷预测非增可写成$L_{mk}\\delta\\le0$。'
+    new=r'''在预处理截断区间不变的局部区域内，PLS与Ridge的缺陷预测非增条件写为
+
+\[
+L_{mk}\delta\leq 0.
+\]
+
+其中，$L_{mk}$为模型$m$对第$k$项缺陷预测在局部区域的线性响应行向量；$\delta=u-u_0$为候选谱相对源谱的改变量。'''
+    assert old in text
+    text=text.replace(old,new,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
