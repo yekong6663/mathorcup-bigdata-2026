@@ -49,7 +49,7 @@ def draw_missing_distribution(X, fields):
     labels = [f'{names[fields[j]]}  {int(n)}（{n/73:.1%}）'
               for j, n in zip(order, numbers)]
     ax.legend(wedges, labels, loc='upper center', bbox_to_anchor=(.5, -.04),
-              frameon=False, fontsize=6.5, ncol=3, handlelength=.7,
+              frameon=False, fontsize=7.5, ncol=3, handlelength=.9,
               handletextpad=.3, columnspacing=.5, labelspacing=.38, borderaxespad=0)
     slices, _ = bx.pie(freq, colors=['#174A7E', '#3984C2', '#84BCE0', '#C4E2F2'],
                        startangle=90, counterclock=False,
@@ -57,7 +57,7 @@ def draw_missing_distribution(X, fields):
     bx.legend(slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
                        for v, n in zip(values, freq)],
               loc='upper center', bbox_to_anchor=(.5, -.04), frameon=False,
-              fontsize=6.5, ncol=3, handlelength=.7, handletextpad=.3,
+              fontsize=7.5, ncol=3, handlelength=.9, handletextpad=.3,
               columnspacing=.5, labelspacing=.5, borderaxespad=0)
     save_figure(fig, OUT, '缺失分布图')
 
