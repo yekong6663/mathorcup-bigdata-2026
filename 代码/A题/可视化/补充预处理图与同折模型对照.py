@@ -20,7 +20,7 @@ def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
 def draw_missing_distribution(X, fields):
-    """左侧按字段统计缺失，右侧按酒款统计，分母统一为原始酒款数。"""
+    """两个扇形图分别展示缺失值构成和酒款构成。"""
     names = {
         'amyl.acetate': '乙酸戊酯', 'aroma_hops_sum': '酒花香聚合列',
         'methylpyrazine': '甲基吡嗪', 'X2.3.butanedione': '双乙酰',
@@ -39,31 +39,25 @@ def draw_missing_distribution(X, fields):
     values, freq = np.unique(counts, return_counts=True)
     assert len(X) == 250 and int(totals.sum()) == 73
     assert values.tolist() == [0, 1, 2, 3] and freq.tolist() == [187, 55, 6, 2]
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(6.5, 2.85),
-        gridspec_kw={'width_ratios': [1.45, 1], 'wspace': .30})
-    fig.subplots_adjust(left=.17, right=.985, bottom=.20, top=.97)
-    yy = np.arange(len(order))
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(6.5, 4.1))
+    fig.subplots_adjust(left=.03, right=.97, bottom=.30, top=.98, wspace=.25)
     numbers = totals[order]
-    ax.hlines(yy, 0, numbers, color=BLUE, linewidth=1.15, alpha=.65)
-    ax.scatter(numbers, yy, color=BLUE, s=25, zorder=3)
-    ax.set_yticks(yy, [names[fields[j]] for j in order])
-    ax.set_ylim(len(order)-.6, -.6)
-    ax.set_xlim(0, 39)
-    ax.set_xticks([0, 10, 20, 30])
-    ax.set_xlabel('缺失数量／项')
-    ax.tick_params(axis='y', length=0, pad=5)
-    ax.grid(axis='x', alpha=.35)
-    for y, n in zip(yy, numbers):
-        ax.text(n+1, y, f'{n}（{n/len(X):.1%}）', va='center', fontsize=8)
-    bx.bar(values, freq, color=['#929CA5', BLUE, BLUE, BLUE], width=.56)
-    bx.set_xticks(values, [f'{v}项' for v in values])
-    bx.set_xlabel('每款酒缺失字段数')
-    bx.set_ylabel('啤酒数量／款', labelpad=5)
-    bx.set_ylim(0, 215)
-    bx.set_yticks([0, 50, 100, 150, 200])
-    bx.grid(axis='y', alpha=.35)
-    for v, n in zip(values, freq):
-        bx.text(v, n+4, str(n), ha='center', va='bottom', fontsize=8)
+    blues = ['#174A7E', '#286BA9', '#3984C2', '#519AD0', '#6CADD8',
+             '#84BCE0', '#9DCCE8', '#B5DAEF', '#D0E8F5']
+    wedges, _ = ax.pie(numbers, colors=blues, startangle=90, counterclock=False,
+                       wedgeprops={'edgecolor': 'white', 'linewidth': 1})
+    labels = [f'{names[fields[j]]}  {int(n)}（{n/73:.1%}）'
+              for j, n in zip(order, numbers)]
+    ax.legend(wedges, labels, loc='upper center', bbox_to_anchor=(.5, -.03),
+              frameon=False, fontsize=7.4, ncol=1, handlelength=.8,
+              handletextpad=.4, labelspacing=.35)
+    slices, _ = bx.pie(freq, colors=['#174A7E', '#3984C2', '#84BCE0', '#C4E2F2'],
+                       startangle=90, counterclock=False,
+                       wedgeprops={'edgecolor': 'white', 'linewidth': 1})
+    bx.legend(slices, [f'{int(v)}项缺失  {int(n)}款（{n/250:.1%}）'
+                       for v, n in zip(values, freq)],
+              loc='upper center', bbox_to_anchor=(.5, -.03), frameon=False,
+              fontsize=8, handlelength=.8, handletextpad=.4, labelspacing=.5)
     save_figure(fig, OUT, '缺失分布图')
 
 
