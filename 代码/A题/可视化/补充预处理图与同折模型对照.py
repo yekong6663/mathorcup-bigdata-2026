@@ -74,11 +74,10 @@ def main():
     # The representative fields were selected by missingness/extreme-tail diagnosis, not prediction performance.
     chosen = [('amyl.acetate', '乙酸戊酯'), ('aroma_hops_sum', '酒花香聚合列'),
               ('X2.methyltetrahydrofuran.3.one', '重尾诊断字段')]
-    fig, axes = plt.subplots(2, 3, figsize=(6.5, 4.7), layout='constrained',
-                             gridspec_kw={'height_ratios': [2.5, 1]})
+    fig, axes = plt.subplots(1, 3, figsize=(6.5, 2.65), layout='constrained')
     for c, (name, label) in enumerate(chosen):
         j = fields.index(name); a = X[np.isfinite(X[:, j]), j]; b = clipped[:, j]
-        ax, bx = axes[:, c]
+        ax = axes[c]
         for data, color, lab in [(a, RED, '处理前（已观测）'), (b, BLUE, '填补并截断后')]:
             ordered = np.sort(data)
             ax.step(ordered, np.arange(1, len(data)+1)/len(data), where='post', color=color, lw=1.35, label=lab)
@@ -89,12 +88,7 @@ def main():
             ax.set_xticks([-100, 0, 100, 10000], ['$-10^2$', '0', '$10^2$', '$10^4$'])
             ax.set_xlabel('重尾字段（对称对数轴）', fontsize=8.5)
         ax.grid(alpha=.3)
-        boxes = bx.boxplot([a, b], orientation='horizontal', tick_labels=['处理前', '处理后'],
-                           patch_artist=True, widths=.48, showfliers=False,
-                           medianprops=dict(color='#222222', lw=1.1))
-        for patch, color in zip(boxes['boxes'], [RED, BLUE]): patch.set_facecolor(color); patch.set_alpha(.7)
-        bx.set_xlabel('附件坐标', fontsize=8); bx.grid(axis='x', alpha=.25)
-    axes[0, 0].legend(loc='lower right', fontsize=7.5, frameon=False)
+    axes[0].legend(loc='lower right', fontsize=7.5, frameon=False)
     save_figure(fig, OUT, '处理前后分布图'); plt.close(fig)
 
     selected = ['amyl.acetate','aroma_hops_sum','methylpyrazine','X2.3.butanedione',
