@@ -15,6 +15,7 @@ from 补充三问结果图正文 import enhance_results
 from 润色论文方法依据 import revise
 from 数据字典改为文字 import convert
 from 补充公式符号说明 import revise_formula_notes
+from 正文数学符号排版 import apply_math_typography
 from 按实际字宽分配表格列宽 import allocate
 
 ROOT=Path(__file__).resolve().parents[3]
@@ -345,6 +346,7 @@ def main():
         assert original in text,original[:80]
         text=text.replace(original,replacement,1)
     text=revise_formula_notes(text)
+    text=apply_math_typography(text)
     text=text.replace('图注：','').replace('图注:','')
     # Assign concise captions to quantitative tables that previously had no title.
     lines=text.splitlines();named=[];chapter=0;counts={};in_table=False
