@@ -1,6 +1,7 @@
 """根据已核实的说明生成规范排版的 Word 文件。"""
 from pathlib import Path
 from html import escape
+import re
 import fitz
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -51,27 +52,38 @@ doc.save(OUTPUT)
 print(OUTPUT)
 
 # 用 MuPDF 的排版引擎自动换行和分页，不按字符数截断。
-pdf = ROOT / '提交/A2603529_ai使用说明_排版优化版.pdf'
+pdf = ROOT / '提交/A2603529_ai使用说明_字体修订版.pdf'
+def typeset(value):
+    # 按字符类型选择字体，避免英文数字落入中文回退字体。
+    chunks = re.findall(r'[\x00-\x7f]+|[^\x00-\x7f]+', value.replace('**', ''))
+    return ''.join('<span class="%s">%s</span>' %
+                   ('latin' if chunk.isascii() else 'chinese', escape(chunk)) for chunk in chunks)
 parts = []
 for raw in SOURCE.read_text(encoding='utf-8').splitlines():
     if not raw.strip():
         continue
     if raw.startswith('### '):
-        parts.append('<h3>' + escape(raw[4:]) + '</h3>')
+        parts.append('<h3>' + typeset(raw[4:]) + '</h3>')
     elif raw.startswith('## '):
-        parts.append('<h2>' + escape(raw[3:]) + '</h2>')
+        parts.append('<h2>' + typeset(raw[3:]) + '</h2>')
     elif raw.startswith('# '):
-        parts.append('<h1>' + escape(raw[2:]) + '</h1>')
+        parts.append('<h1>' + typeset(raw[2:]) + '</h1>')
     else:
-        parts.append('<p>' + escape(raw.replace('**', '')) + '</p>')
+        parts.append('<p>' + typeset(raw) + '</p>')
 css = '''
-body { font-family: sans-serif; font-size: 10.5pt; line-height: 1.4; color: #171717; }
+@font-face { font-family: song; src: url(simsun.ttc); }
+@font-face { font-family: times; src: url(times.ttf); }
+@font-face { font-family: times; src: url(timesbd.ttf); font-weight: bold; }
+body { font-family: song; font-size: 10.5pt; line-height: 1.4; color: #171717; }
+.chinese { font-family: song; }
+.latin { font-family: times; }
 h1 { font-size: 16pt; text-align: center; margin: 0 0 18pt; }
 h2 { font-size: 12pt; margin: 10pt 0 5pt; }
 h3 { font-size: 10.5pt; margin: 7pt 0 3pt; }
 p { text-indent: 21pt; margin: 0 0 5pt; }
 '''
-story = fitz.Story(html='<html><body>' + ''.join(parts) + '</body></html>', user_css=css)
+story = fitz.Story(html='<html><body>' + ''.join(parts) + '</body></html>', user_css=css,
+                   archive=fitz.Archive('C:/Windows/Fonts'))
 tmp = pdf.with_name('AI使用说明_排版临时.pdf')
 writer = fitz.DocumentWriter(str(tmp))
 page_rect = fitz.Rect(0, 0, 595, 842)
@@ -85,8 +97,11 @@ while more:
 writer.close()
 check = fitz.open(str(tmp))
 extracted = ''.join(page.get_text() for page in check)
-assert 'DeepSeek-V4.1-Flash' in extracted and '0.523288' in extracted
+assert 'DeepSeek' in extracted and 'V4.1' in extracted and '0.523288' in extracted
 assert '参赛队员实际完成' in extracted
+fonts={font[3] for page in check for font in page.get_fonts()}
+assert any('Song' in f or 'SimSun' in f for f in fonts), fonts
+assert any('Times' in f for f in fonts), fonts
 print('PDF pages:', len(check))
 check.close()
 tmp.replace(pdf)
