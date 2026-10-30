@@ -38,7 +38,7 @@ def main():
              Line2D([],[],marker='o',linestyle='',color=COLORS['baseline'],label='辅助测量'),
              Line2D([],[],color=COLORS['primary'],lw=1,label='正相关'),
              Line2D([],[],color=COLORS['warning'],lw=1,ls='--',label='负相关')]
-    fig.legend(handles=handles,loc='outside lower center',ncol=4,fontsize=8,frameon=False)
+    fig.legend(handles=handles,loc='outside right center',ncol=1,fontsize=9,frameon=False)
     save_figure(fig,ROOT/'结果/A题/04_论文图表/学术配色_v2/02_第二问','化合物相关网络')
 
 if __name__=='__main__':main()
