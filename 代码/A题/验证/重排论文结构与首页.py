@@ -787,7 +787,7 @@ L_{mk}\delta\leq 0.
         # Keep the table header with its caption and the first data row.
         for p in table.rows[0].cells[0].paragraphs:p.paragraph_format.keep_with_next=True
     for index,shape in enumerate(doc.inline_shapes,1):
-        target_width={5:Cm(9.5),6:Cm(14.5),9:Cm(11.5),10:Cm(13.5)}.get(index)
+        target_width={5:Cm(11),6:Cm(14.5),9:Cm(11.5),10:Cm(13.5)}.get(index)
         if target_width and shape.width>target_width:
             ratio=target_width/shape.width;shape.width=target_width;shape.height=int(shape.height*ratio)
         if shape.width>Cm(15.8):
