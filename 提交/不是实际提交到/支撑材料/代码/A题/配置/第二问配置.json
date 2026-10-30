@@ -1,0 +1,41 @@
+{
+  "version": "q2-association-v1",
+  "output_dir": "结果/A题/02_化合物风味分析/关联_v1",
+  "q1_dir": "结果/A题/01_感官评分/稳健_v2",
+  "q1_config": "代码/A题/配置/第一问稳健配置.json",
+  "data_dir": "赛题/A题/附件",
+  "primary_graph_threshold": 0.6,
+  "graph_thresholds": [
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "redundancy_threshold": 0.85,
+  "bootstrap_samples": 200,
+  "bootstrap_seed": 2026102402,
+  "permutation_repeats": 5,
+  "permutation_seed": 2026102403,
+  "layout_seed": 2026102404,
+  "exclude_from_compound_top3": {
+    "color.EBC.": "色度指标",
+    "betaglucan.mg.L.": "聚合物类别指标，非单一小分子",
+    "iron": "元素指标，非化合物身份",
+    "pH": "酸碱指标",
+    "protein.g.L.": "蛋白质总量",
+    "bitterness": "IBU及异α酸混合指标",
+    "GFS": "多种糖汇总",
+    "unfermentables": "不可发酵物总量",
+    "kcalperc": "热量派生指标",
+    "esters_sum": "酯类汇总",
+    "aroma_hops_sum": "酒花香气变量汇总",
+    "acids_sum": "酸类汇总",
+    "sulfur_sum": "含硫变量汇总",
+    "x.methyl.1.octanol": "未确定甲基位置的化学信号，单体身份待核实",
+    "y.methyl.1.octanol": "未确定甲基位置的化学信号，单体身份待核实"
+  },
+  "selection_rule": "top3_absolute_processed_input_coefficients_among_eligible_single_compounds",
+  "bootstrap_scope": "refit_preprocessing_and_reference_model_with_fixed_hyperparameters",
+  "notes": "全样本描述性关联；折外置换诊断不替代因果实验；缺失感官监督不生成Top3。"
+}

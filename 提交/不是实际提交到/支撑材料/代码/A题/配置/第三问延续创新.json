@@ -1,0 +1,14 @@
+{
+  "version": "q3-continuation-v2-numerical-refinement",
+  "baseline_dir": "结果/A题/03_生成迁移/原量表与迁移_v1",
+  "output_dir": "结果/A题/03_生成迁移/延续创新_v2",
+  "cost_weights": [0.25, 1.0, 4.0],
+  "primary_cost_weight": 1.0,
+  "steps": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "predicted_defects": ["dms", "X4vg", "diacetyl", "t2n", "stale_hops"],
+  "solver": {"method": "SLSQP", "ftol": 1e-13, "maxiter": 600, "feasibility_tolerance": 1e-7},
+  "seed": 20261026,
+  "primary_comparison": "22 heldout source-fold units from 11 beers; full-fit 11 display only",
+  "scope": "post-review exploratory comparison; not an independent confirmatory test",
+  "physical_feasibility_verified": false
+}

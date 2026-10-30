@@ -1,0 +1,15 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/双模型约束_v1",
+  "baseline_dir": "结果/A题/03_生成迁移/原量表与迁移_v1",
+  "old_comparison_dir": "结果/A题/03_生成迁移/延续创新_v2",
+  "ridge_constraint": {"family":"ridge","alpha":1000.0,"indicator":true,"clip_quantiles":[0.01,0.99]},
+  "ridge_diagnostic": {"family":"ridge","alpha":100.0,"indicator":true,"clip_quantiles":[0.01,0.99]},
+  "predicted_defects": ["dms","X4vg","diacetyl","t2n","stale_hops"],
+  "primary_cost_weight": 1.0,
+  "steps": [1.0,0.75,0.5,0.25,0.0],
+  "solver": {"ftol":1e-12,"maxiter":600,"tolerance":1e-7},
+  "budget": "same_source_original_locked_path_cost_at_lambda_1",
+  "selection": "training_distance_plus_cost_and_support_gate_no_diagnostic_model_selection",
+  "scope": "exploratory_reoptimization_on_existing_data_not_independent_external_validation",
+  "physical_feasibility_verified": false
+}

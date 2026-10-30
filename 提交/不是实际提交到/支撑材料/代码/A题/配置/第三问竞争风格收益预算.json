@@ -1,0 +1,10 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/竞争风格收益预算_v1",
+  "parent_config": "代码/A题/配置/第三问竞争风格约束迁移.json",
+  "epsilons": [0.01, 0.03],
+  "epsilon_semantics": "absolute_percentage_point_loss_in_latent_distance_reduction",
+  "numerical_preserve_gain": 0.000001,
+  "diagnostic_margin_tolerance": 0.000001,
+  "acceptance_policy": "all_parent_checks_with_epsilon_distance_budget; prefer_smallest_epsilon_if_pass; no_per_beer_selection",
+  "stop_rule": "two_fixed_budgets_no_additional_tuning"
+}

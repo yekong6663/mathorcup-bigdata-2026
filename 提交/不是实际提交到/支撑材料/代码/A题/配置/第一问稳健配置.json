@@ -1,0 +1,49 @@
+{
+  "protocol_version": "q1-robust-v2",
+  "data_dir": "赛题/A题/附件",
+  "output_dir": "结果/A题/01_感官评分/稳健_v2",
+  "sample_key": "beer",
+  "identifier_columns": [
+    "beer",
+    "beer_id",
+    "tasting_category_fine"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "outer_seeds": [
+    20261024,
+    20261025
+  ],
+  "final_inner_seed": 20261026,
+  "primary_scope": "A_F_prefix_30",
+  "selection_metric": "macro_MAE_in_provided_standardized_scale",
+  "ridge_alphas": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "pls_components": [
+    2,
+    5,
+    10,
+    15,
+    20
+  ],
+  "missing_indicator_variants": [
+    false,
+    true
+  ],
+  "mask_rates": [
+    0.1,
+    0.2
+  ],
+  "mask_repeats": 3,
+  "stress_seed": 20261100,
+  "tree_model": "not_in_initial_baseline",
+  "score_0_6_policy": "leave_missing_unless_raw_scale_is_verified",
+  "input_policy": "1.csv_measurements_only_no_style_no_external_scores",
+  "notes": "基线_v1发现极端输入导致外推；新增训练折内1%/99%分位截断候选，其他预算与主指标保持一致。已查看v1外层结果，因此v2为探索性内部交叉验证，不是新独立数据确认。",
+  "compare_training_quantile_clipping": true
+}

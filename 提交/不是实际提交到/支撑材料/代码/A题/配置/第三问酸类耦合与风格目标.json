@@ -1,0 +1,18 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/酸类耦合与风格目标_v1",
+  "baseline_dir": "结果/A题/03_生成迁移/连续Ridge约束_v2",
+  "proxy_fit": "结果/A题/03_生成迁移/专项意见补充诊断_v1/经验代理拟合.csv",
+  "style_reward_weights": [0.0, 1.0],
+  "primary_variant": "acid_eta0",
+  "steps": [1.0, 0.75, 0.5, 0.25, 0.0],
+  "acid_features": ["acetic_acid.g.L.", "lactic_acid.mg.L."],
+  "acid_aggregate": "acids_sum",
+  "initial_alpha_count": 9,
+  "alpha_min": 10.0,
+  "alpha_max": 1000.0,
+  "max_cut_rounds": 24,
+  "certificate_tolerance": 1e-7,
+  "certificate_max_depth": 24,
+  "solver": {"ftol": 1e-12, "maxiter": 800, "tolerance": 1e-7},
+  "scope": "internal_exploratory_no_automatic_replacement_no_physical_validation"
+}

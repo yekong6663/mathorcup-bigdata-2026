@@ -1,0 +1,18 @@
+{
+  "version": "q3-bounded-v2",
+  "output_dir": "结果/A题/03_生成迁移/有界对照_v2",
+  "reference_dir": "结果/A题/03_生成迁移/首轮生成_v1",
+  "pca_components": 5,
+  "mean_shrinkage_kappa": 15,
+  "covariance_diagonal_weight": 0.5,
+  "covariance_epsilon": 0.000001,
+  "support_nn_quantile": 0.95,
+  "support_calibration_fraction": 0.25,
+  "support_alpha": 0.10,
+  "seed": 2026102511,
+  "styles": ["Tripel", "Kriek", "Lambic"],
+  "samples_per_style": 100,
+  "selection": "single_predeclared_extension_after_v1_diagnostics_no_external_validation_claim",
+  "physical_policy": "information_insufficient",
+  "q1_fixed_spec": {"family": "ridge", "alpha": 1000, "indicator": true, "clip_quantiles": [0.01, 0.99]}
+}

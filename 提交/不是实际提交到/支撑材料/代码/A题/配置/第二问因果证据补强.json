@@ -1,0 +1,15 @@
+{
+  "version": "q2-causal-evidence-v2",
+  "output_dir": "结果/A题/02_化合物风味分析/因果证据补强_v2",
+  "candidate_path": "结果/A题/00_审查修正/逐项修订_v1/第二问Top3_附预测限制.csv",
+  "paired_bootstrap_repetitions": 10000,
+  "association_bootstrap_repetitions": 300,
+  "seed": 2026102527,
+  "primary_experimental_outcome": "Overall appreciation",
+  "secondary_outcomes": ["Malt", "Sweetness", "Hops", "Bitterness", "Esters", "Fullness (body)", "Alcohol (warming)"],
+  "experimental_testing": "two_sided_exact_sign_test_excluding_ties; Holm_over_24_tests",
+  "experimental_unit": "participant_mean_after_within_day_condition_averaging",
+  "observational_sensitivity": ["unadjusted_spearman", "style_residual_rank_correlation", "style_and_rater_composition_residual_rank_correlation"],
+  "observational_bootstrap": "within_style_resampling_of_beers; rerank_and_refit_controls_each_draw",
+  "interpretation": "原作者混合配方受控干预的再分析；150个旧Z模型候选另做原量表关联敏感性，不改旧排名、不宣称单体因果识别或新PLS重要性"
+}

@@ -1,0 +1,14 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/风格判别与改动谱_v1",
+  "primary_C": 1.0,
+  "sensitivity_C": [0.1, 1.0, 10.0],
+  "permutations": 199,
+  "seed": 2026102723,
+  "solver": "lbfgs",
+  "max_iter": 3000,
+  "tol": 1e-9,
+  "class_weight": "balanced",
+  "coordinate_change_cutoffs": [1e-8, 0.01, 0.1],
+  "selection": "diagnostics_only_no_candidate_or_model_selection",
+  "scope": "exploratory_internal_not_external_causal_or_physical_validation"
+}

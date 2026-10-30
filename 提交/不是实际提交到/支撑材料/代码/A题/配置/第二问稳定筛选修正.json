@@ -1,0 +1,15 @@
+{
+  "output_dir": "结果/A题/02_化合物风味分析/稳定筛选修正_v1",
+  "outer_replicates": 200,
+  "inner_bags": 25,
+  "final_bags": 1000,
+  "seed": 2026102703,
+  "primary_method": "bag_frequency",
+  "comparison_methods": ["single_coefficient", "bag_frequency", "bag_mean_abs"],
+  "top_k": 3,
+  "eligible_compounds": 216,
+  "oob_three_feature_ridge_alpha": 10.0,
+  "acceptance": {"pairwise_jaccard_gain_min": 0.02, "oob_mae_ratio_max": 1.05},
+  "evidence_policy": "chemical_evidence_not_used_to_force_ranking_or_count_as_causality",
+  "scope": "conditional_empirical_stability_existing_Z_fixed_Ridge_not_new_raw_q1_importance"
+}

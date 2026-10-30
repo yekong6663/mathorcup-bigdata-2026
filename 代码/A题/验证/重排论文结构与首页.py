@@ -826,6 +826,22 @@ L_{mk}\delta\leq 0.
         assert text.count(ending)==1,ending
         text=text.replace(ending,ending+'[11]',1)
     text += '''\n\n[11] Codex，6-Astra，OpenAI，2026-10-25、2026-10-27、2026-10-29、2026-10-30。\n\n[12] DeepSeek，DeepSeek-V4.1-Flash，深度求索，2026-10-25、2026-10-27、2026-10-29。\n'''
+    # 附件选取真实源码中的完整函数；片段用于阅读，完整代码见支撑材料。
+    import ast
+    appendix_specs=[
+        ('附件1　缺失情景构造','评分预测/缺失与尾部模型.py',['rules','scenarios']),
+        ('附件2　候选筛选与稳定性','图解释/关键因素.py',['top_three','jaccard']),
+        ('附件3　生成谱酸类关系修正','生成迁移/最小改动酸类修正.py',['minimally_repair']),
+        ('附件4　竞争风格约束迁移','生成迁移/竞争风格约束迁移.py',['solve']),
+    ]
+    text+='\n\n# 附件\n\n以下摘录三问建模中具有代表性的核心函数。片段依赖项目中的其他函数、配置和数据；完整代码、环境说明与结果见支撑材料。\n'
+    for label,relative,names in appendix_specs:
+        source=(ROOT/'代码/A题'/relative).read_text(encoding='utf8')
+        tree=ast.parse(source)
+        functions={node.name:ast.get_source_segment(source,node) for node in tree.body if isinstance(node,(ast.FunctionDef,ast.AsyncFunctionDef))}
+        assert all(name in functions for name in names),(relative,names)
+        code='\n\n'.join(functions[name] for name in names)
+        text+='\n## '+label+'\n\n代码来源：`代码/A题/'+relative+'`。\n\n```python\n'+code+'\n```\n'
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_引用修订稿.docx'
@@ -979,7 +995,7 @@ L_{mk}\delta\leq 0.
         if shape.width>Cm(15.8):
             ratio=Cm(15.8)/shape.width;shape.width=Cm(15.8);shape.height=int(shape.height*ratio)
     for p in doc.paragraphs:
-        if p.text.strip()=='参考文献':p.paragraph_format.page_break_before=True
+        if p.text.strip() in ('参考文献','附件'):p.paragraph_format.page_break_before=True
     # Remove inherited page borders, including double rules from older templates.
     for e in list(doc._element.xpath('.//w:pgBorders|.//w:pBdr')):e.getparent().remove(e)
     # 首页身份信息遵循官方模板的封闭网格，不属于正文数据三线表。

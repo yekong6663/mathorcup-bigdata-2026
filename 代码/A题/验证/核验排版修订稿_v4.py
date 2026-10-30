@@ -24,7 +24,7 @@ def main():
     body=root.find('w:body',NS)
     expected=['一、问题重述','二、问题分析','三、模型假设','四、符号说明','五、数据预处理',
         '六、问题一的建模与求解','七、问题二的建模与求解','八、问题三的建模与求解',
-        '九、结论与建议','十、模型的评价、改进与推广','参考文献']
+        '九、结论与建议','十、模型的评价、改进与推广','参考文献','附件']
     heads=[];chapter='';table_count=0;captions=[];symbols=None;table_details=[];indented=0;analysis_drawings=0
     for e in body:
         if e.tag==W+'p':
@@ -37,7 +37,7 @@ def main():
             heading=(style_id in ['1','2','3','Heading1','Heading2','Heading3','TOC1','TOC2'] or
                      bool(matched and int(matched[0].get(W+'val'))<=2))
             # Only ordinary prose paragraphs, excluding captions, fields and displayed mathematics.
-            if t.strip() and not heading and not re.match(r'^(图\s*\d+|表\s*\d+-\d+)',t) and t not in ['摘要','目录'] and not t.startswith(('关键词','基于多输出回归')) and not e.findall('.//w:instrText',NS) and not e.findall('.//m:oMathPara',NS):
+            if chapter!='附件' and t.strip() and not heading and not re.match(r'^(图\s*\d+|表\s*\d+-\d+)',t) and t not in ['摘要','目录'] and not t.startswith(('关键词','基于多输出回归')) and not e.findall('.//w:instrText',NS) and not e.findall('.//m:oMathPara',NS):
                 indent=e.find('w:pPr/w:ind',NS)
                 assert indent is not None and indent.get(W+'firstLineChars')=='200',t[:80]
                 indented+=1
@@ -125,7 +125,10 @@ def main():
     assert '基于多输出回归' not in page1, '题名不应收进目录'
     blocks=d[0].get_text('blocks');last=max(b[3] for b in blocks if b[4].strip())
     assert 700<=last<=785,('首页内容占用',last)
-    assert len(d)-2<=30
+    appendix_pages=[i for i,p in enumerate(d) if any(line.strip()=='附件' for line in p.get_text().splitlines()) and i>1]
+    assert len(appendix_pages)==1,('附件位置',appendix_pages)
+    body_pages=appendix_pages[0]-2
+    assert body_pages<=30
     # Whole PDF geometry: all quantitative table rules should span the same text width.
     horizontal=[]
     first_page_lines=[item for draw in d[0].get_drawings() for item in draw['items']
@@ -176,7 +179,7 @@ def main():
                             'equivalent_text_area_pages':equivalent}
     # 用户要求停止生成核验预览；保留上面的实际PDF与结构检查。
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in [docx,pdf]}
-    result=dict(status='passed',pages=len(d),body_pages=len(d)-2,abstract_and_keywords_only_page1=True,
+    result=dict(status='passed',pages=len(d),body_pages=body_pages,abstract_and_keywords_only_page1=True,
         first_page_bottom_pt=last,first_page_usable_height_fill=(last-56.7)/(785.2-56.7),toc_page=2,
         chapters=heads,tables=table_count,table_details=table_details,native_symbol_rows=17,
         native_symbol_explanation_variables=explanation_math,data_dictionary_prose_records=len(records),
@@ -191,7 +194,7 @@ def main():
         horizontal_table_rule_max_pt=max(horizontal),artifacts_sha256=hashes)
     (OUT/'实际PDF与结构核验.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
     build=json.loads((OUT/'构建记录.json').read_text(encoding='utf8'))
-    build.update(status='verified_after_actual_Word_render',pdf_pages=len(d),body_pages=len(d)-2,
+    build.update(status='verified_after_actual_Word_render',pdf_pages=len(d),body_pages=body_pages,
         preview_images_generated=False,
         extension_sha256=hashlib.sha256((ROOT/'代码/A题/验证/补充论文图表与建模内容.py').read_bytes()).hexdigest(),
         results_extension_sha256=hashlib.sha256((ROOT/'代码/A题/验证/补充三问结果图正文.py').read_bytes()).hexdigest(),

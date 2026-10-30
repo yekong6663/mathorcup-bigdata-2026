@@ -1,0 +1,16 @@
+{
+  "version": "相对等级候选_v1",
+  "reference_dir": "结果/A题/01_感官评分/稳健_v2",
+  "output_dir": "结果/A题/01_感官评分/相对等级候选_v1",
+  "schemes": {
+    "equal_sevenths": [0.14285714285714285, 0.2857142857142857, 0.42857142857142855, 0.5714285714285714, 0.7142857142857143, 0.8571428571428571],
+    "central_with_rare_extremes": [0.05, 0.2, 0.4, 0.6, 0.8, 0.95]
+  },
+  "boundary_rule": "grade=count(prediction_z > six_training_quantiles); exact ties go to lower grade; duplicate boundaries retained and empty grades disclosed",
+  "threshold_sensitivity_probability_shift": 0.025,
+  "fit_scope": "每外折只用该折训练标签确定各目标边界；复用已保存折外预测，不重训、不调参",
+  "grade_semantics": "相对训练啤酒分布的模型等级；0和6不表示原评分卡的绝对无味和极强",
+  "validation": "边界单调性、折内隔离、缺标签保持缺失、方案差异与边界敏感性；不报告原始0-6准确率",
+  "deployment": "仅供比较，不替换正式预测入口；raw_scale_verified始终为false，prediction_0_6保持缺失",
+  "missing_targets": ["A_acetaldehyde_unmapped", "F_acetaldehyde_unmapped"]
+}

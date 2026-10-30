@@ -1,0 +1,10 @@
+{
+    "Tool":  "conda-standalone",
+    "Version":  "26.7.0",
+    "Package":  "win-64/conda-standalone-26.7.0-h3cc9849_0.conda",
+    "DownloadURL":  "https://conda.anaconda.org/conda-forge/win-64/conda-standalone-26.7.0-h3cc9849_0.conda",
+    "ExpectedSHA256":  "89c7c30b8dc932d3f97f47efd09f52c34128f77eeb0f8208053b8f3be6b04281",
+    "ActualSHA256":  "89c7c30b8dc932d3f97f47efd09f52c34128f77eeb0f8208053b8f3be6b04281",
+    "Use":  "仅引导创建仓库专属Conda环境，后续使用环境内常规Conda",
+    "Source":  "https://github.com/conda/conda-standalone"
+}

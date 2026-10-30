@@ -1,0 +1,20 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/连续Ridge约束_v1",
+  "base_dir": "结果/A题/03_生成迁移/原量表与迁移_v1",
+  "comparison_dir": "结果/A题/03_生成迁移/双模型约束_v1",
+  "alpha_min": 10.0,
+  "alpha_max": 1000.0,
+  "initial_alpha_count": 9,
+  "max_cut_rounds": 8,
+  "certificate_tolerance": 1e-7,
+  "certificate_max_depth": 24,
+  "steps": [1.0, 0.75, 0.5, 0.25, 0.0],
+  "solver": {"ftol": 1e-12, "maxiter": 800, "tolerance": 1e-7},
+  "ridge_spec": {"family":"ridge","alpha":1000.0,"indicator":true,"clip_quantiles":[0.01,0.99]},
+  "heldout_pls_spec": {"family":"pls","components":8,"indicator":true,"clip_quantiles":[0.01,0.99]},
+  "heldout_tree_spec": {"n_estimators":200,"min_samples_leaf":5,"max_features":0.7,"random_state":2026102708,"n_jobs":1},
+  "predicted_defects": ["dms","X4vg","diacetyl","t2n","stale_hops"],
+  "selection": "training_target_distance_plus_same_source_budget_no_diagnostic_model_selection",
+  "physical_policy": "verified_observed_source_and_identity_concentration_preservation_only_not_imputation_or_zero_code",
+  "scope": "exploratory_internal_continuous_parameter_certificate_not_external_or_causal_validation"
+}

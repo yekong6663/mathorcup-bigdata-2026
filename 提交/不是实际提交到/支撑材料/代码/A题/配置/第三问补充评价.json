@@ -1,0 +1,11 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/感官变化与联合结构_v1",
+  "score_change_threshold": 1.0,
+  "designated_defects": ["dms", "X4vg", "diacetyl", "t2n", "stale_hops"],
+  "appreciation_target": "overall",
+  "aggregate_features": ["esters_sum", "acids_sum", "aroma_hops_sum", "sulfur_sum"],
+  "covariance_ddof": 1,
+  "rbf_bandwidth": "training_same_style_positive_squared_distance_median",
+  "mmd_estimator": "unbiased_U_statistic_not_clipped",
+  "scope": "frozen_predictions_internal_description_not_actual_quality_or_causal_validation"
+}

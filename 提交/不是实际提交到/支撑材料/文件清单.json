@@ -1,0 +1,587 @@
+[
+  {
+    "path": "代码/A题/数据处理/准备数据.py",
+    "bytes": 9088,
+    "sha256": "78bf064064a86191bafd1ac5f504d60afd645f973502bd93ee28779fe38b7d0b"
+  },
+  {
+    "path": "代码/A题/数据处理/复核乙醛标签可获得性.py",
+    "bytes": 5165,
+    "sha256": "a7657b4a902fafa9ac657bb594dab05ba6f57af9400d61c547e5a0b25ce117e6"
+  },
+  {
+    "path": "代码/A题/数据处理/审查校准来源.py",
+    "bytes": 6542,
+    "sha256": "f7de59c4708f421144a92fcf70af5af6403f074e72ffd91c0ed54b6eade22b8d"
+  },
+  {
+    "path": "代码/A题/数据处理/核查原始来源.py",
+    "bytes": 2982,
+    "sha256": "6654c4b32f1eee7116b1e3f3b8744d39df3b6af045984457a9c8e0cc63a69e0f"
+  },
+  {
+    "path": "代码/A题/数据处理/核验原始品评v4.py",
+    "bytes": 6798,
+    "sha256": "d350595f37cc8b1e00da718f2978b2224a6b2b5f699890e0212ded320753c8ff"
+  },
+  {
+    "path": "代码/A题/数据处理/获取原始品评v4.py",
+    "bytes": 1726,
+    "sha256": "1948178c0b6245e7beb2c043a7ecb3afee7c0aa3c8216cccdc9ef6160b2f0f6f"
+  },
+  {
+    "path": "代码/A题/数据处理/获取原始补充数据.py",
+    "bytes": 3504,
+    "sha256": "8262e742de9f4d2b06222886c0afa252484bcf2251f7b291c615081dd97d3345"
+  },
+  {
+    "path": "代码/A题/评分预测/保守预测对照.py",
+    "bytes": 10183,
+    "sha256": "a8abbcf4a0919dd01240edec0f663f593310065839a6eca136d9400dd368f825"
+  },
+  {
+    "path": "代码/A题/评分预测/原始量表安全预测.py",
+    "bytes": 6504,
+    "sha256": "35ee35cd5fe0c4209412340a76854b636a9509d478faca7c6680af998a318d03"
+  },
+  {
+    "path": "代码/A题/评分预测/原始量表建模.py",
+    "bytes": 13777,
+    "sha256": "d7046872cd844917a71944cbe3d60a86cb7c3188e021ca4638575dad5ed101a0"
+  },
+  {
+    "path": "代码/A题/评分预测/基线流程.py",
+    "bytes": 22299,
+    "sha256": "ae1e1c491a787b1fe891bed5bb6e923532147127eaceb4f0f66062333559c12e"
+  },
+  {
+    "path": "代码/A题/评分预测/导出原始量表交付.py",
+    "bytes": 4198,
+    "sha256": "0a8a0c38ec4c3423e340648c46c5074a811ec4b744e04638b5a7c5cdb2dc1cbd"
+  },
+  {
+    "path": "代码/A题/评分预测/尾部区分能力诊断.py",
+    "bytes": 4591,
+    "sha256": "32349147b7f76f2a9be13110fdc9bdeffbab227600cade1410fadd0cb0704d32"
+  },
+  {
+    "path": "代码/A题/评分预测/改进量表安全预测.py",
+    "bytes": 5773,
+    "sha256": "b73afe610b623a943e5720fcdd8362bbc64355db27b84ce12563778320f64fa0"
+  },
+  {
+    "path": "代码/A题/评分预测/相对等级候选.py",
+    "bytes": 8306,
+    "sha256": "6bb473512a5e2f5877a5e0fe8ee18a0a8a0bc968752a93aa0c4381236a400db9"
+  },
+  {
+    "path": "代码/A题/评分预测/稀有等级专项校准.py",
+    "bytes": 5960,
+    "sha256": "39f40d5c633b252158fa49303d497a0185069fbe6ff46333bd9aeac84e023bd6"
+  },
+  {
+    "path": "代码/A题/评分预测/缺失与尾部模型.py",
+    "bytes": 6131,
+    "sha256": "bfe9e4839d1eed786bf6a0b557909a629d6fc43b009424890b28595b739f2dc0"
+  },
+  {
+    "path": "代码/A题/评分预测/运行缺失与尾部改进.py",
+    "bytes": 8123,
+    "sha256": "942a6a5e78358700513b260121b977524d01e3cfa877db5d788178253b3b030c"
+  },
+  {
+    "path": "代码/A题/图解释/修订化学证据分层.py",
+    "bytes": 5970,
+    "sha256": "0b03c6d59d761143d9434322822f77652589d11a229783469f026e03b56380a1"
+  },
+  {
+    "path": "代码/A题/图解释/关键因素.py",
+    "bytes": 13492,
+    "sha256": "0da4e2056dc717b9da8b0f6f1e5d2d10e09f64f3eebd0b57cdf1de625ce6f874"
+  },
+  {
+    "path": "代码/A题/图解释/双建议排序与替代诊断.py",
+    "bytes": 10075,
+    "sha256": "b8ecbac6d7268ad95bb5e21785b31baca1978cb5dfc88a424ad35f72240942e6"
+  },
+  {
+    "path": "代码/A题/图解释/同规格Ridge证据卡.py",
+    "bytes": 4306,
+    "sha256": "a75651eb305f5f1aefe64599e712fbfe66245c1c288bcdbb116c93c290605ff7"
+  },
+  {
+    "path": "代码/A题/图解释/因果证据补强.py",
+    "bytes": 12854,
+    "sha256": "b9da30b65959305ec549a874baab07415b659a6f2596dceee1dfba459ca49ff6"
+  },
+  {
+    "path": "代码/A题/图解释/稳定性深化.py",
+    "bytes": 8017,
+    "sha256": "867270060119300d206d248d66e22d0f834d01639c23a28c0ab7a73d48508f57"
+  },
+  {
+    "path": "代码/A题/图解释/稳定筛选修正.py",
+    "bytes": 8266,
+    "sha256": "38eff0788ca52f318a74657978a4612cab928ed87ba6115e049a77c143dbc324"
+  },
+  {
+    "path": "代码/A题/图解释/身份与图.py",
+    "bytes": 8423,
+    "sha256": "cf51a22dc9794cf53f93b3bacf097456573a999f74f8fc2d5c624c4907a5c93b"
+  },
+  {
+    "path": "代码/A题/生成迁移/原量表画像与迁移.py",
+    "bytes": 13415,
+    "sha256": "9d456915275659448452017d9c212b594d2ab4603d1aa0ee98d55b7f2ef2fb8e"
+  },
+  {
+    "path": "代码/A题/生成迁移/双模型约束迁移.py",
+    "bytes": 11861,
+    "sha256": "d7bb2cbf6b592a9a8a24badbdee8e41e17f92ea2474a47bd0793e9cca323172a"
+  },
+  {
+    "path": "代码/A题/生成迁移/双经验耦合与固定面板.py",
+    "bytes": 14802,
+    "sha256": "935c0ea15e9b102b497c316835f24fd24f8e92e9e8e27cb34e549421db51a4c4"
+  },
+  {
+    "path": "代码/A题/生成迁移/固定预算放宽对照.py",
+    "bytes": 4656,
+    "sha256": "c966d74aa6ab1e307e74a38efa8828de56259308975cefb829ed11490c87861c"
+  },
+  {
+    "path": "代码/A题/生成迁移/最小改动酸类修正.py",
+    "bytes": 3647,
+    "sha256": "d66dbd029a49b98dd2026d6d6fd753e4bc01ceb2fe33d272ac8e6b63cfe6c3e4"
+  },
+  {
+    "path": "代码/A题/生成迁移/最终11款统计交付.py",
+    "bytes": 16840,
+    "sha256": "6b3413cca117762b620e89e7a8b15921d72144cc03e04bbbd47ef3f72265b28d"
+  },
+  {
+    "path": "代码/A题/生成迁移/有界生成对照.py",
+    "bytes": 10852,
+    "sha256": "a13b97bbbe8d5db82de5fbee5011d93e929385d48f6041e2f67112afa32feb34"
+  },
+  {
+    "path": "代码/A题/生成迁移/条件边缘生成.py",
+    "bytes": 9096,
+    "sha256": "2d306a53f649606e3501da5e9cf04f3d1e78b310f25a0b272bdc6521ca2783b4"
+  },
+  {
+    "path": "代码/A题/生成迁移/竞争风格全量交付.py",
+    "bytes": 7664,
+    "sha256": "01e70ffd12903f8ab802c8f1580d2358b5fc7d0c1ac0170413dcfb0831d3cbd8"
+  },
+  {
+    "path": "代码/A题/生成迁移/竞争风格收益预算.py",
+    "bytes": 4362,
+    "sha256": "54234225fb0f1dc62027b1eccfaab1f22da33d941b2af4cd929eb591ae4cc890"
+  },
+  {
+    "path": "代码/A题/生成迁移/竞争风格约束迁移.py",
+    "bytes": 13718,
+    "sha256": "510eb14003912ad77f5c7dac347fe77770a38f499acefaaf0c5f2d75c918bb22"
+  },
+  {
+    "path": "代码/A题/生成迁移/第三问延续创新.py",
+    "bytes": 13887,
+    "sha256": "7573687ed66f6da2c05ededa84f02bc9f5ec058c58721fa31a999705b2b2a5f4"
+  },
+  {
+    "path": "代码/A题/生成迁移/第三问等代价诊断.py",
+    "bytes": 5958,
+    "sha256": "aaf37842511946d1210067f24ec6b9167c030b7bbd8162f23e6bd01c01d1398e"
+  },
+  {
+    "path": "代码/A题/生成迁移/跨结构局部约束.py",
+    "bytes": 9745,
+    "sha256": "f8f0e1d627367742c9d3a04a31361cedff949bfef516f8c10f034f5fbb3eafb0"
+  },
+  {
+    "path": "代码/A题/生成迁移/连续Ridge数值续算.py",
+    "bytes": 284,
+    "sha256": "6cedfe59dae50ed95e0656b000e4d05edf35127d63c454c47cd9e1f060ed59f2"
+  },
+  {
+    "path": "代码/A题/生成迁移/连续Ridge约束迁移.py",
+    "bytes": 12897,
+    "sha256": "ebc1654167b01f68c3531dd0cdc06182b41dbdde7798acf0bc2a223b151445ca"
+  },
+  {
+    "path": "代码/A题/生成迁移/酸类耦合与风格目标.py",
+    "bytes": 14149,
+    "sha256": "3c2f3897fef790889be14396d78d3af9863fedb271304cf22a6c43beff64b122"
+  },
+  {
+    "path": "代码/A题/生成迁移/酸类联合生成修正.py",
+    "bytes": 8747,
+    "sha256": "7c767850cffb5571775b476dce8062b6d404b7ec1fddedf43ae0d6627f8e818a"
+  },
+  {
+    "path": "代码/A题/生成迁移/首轮生成.py",
+    "bytes": 14253,
+    "sha256": "67f79cf29e46309c6fa7532554649ef98627a6fe2b501bbd1546031f4491b924"
+  },
+  {
+    "path": "代码/A题/配置/三问不足定向修正.json",
+    "bytes": 1255,
+    "sha256": "20e53c14a40a5ef7341b58c06b6c15824b7861b7a09efff6fdca3c503c0667f7"
+  },
+  {
+    "path": "代码/A题/配置/前两问交付与第三问阶段状态.json",
+    "bytes": 15751,
+    "sha256": "ed0263536feb5495068772ca3e2eb9d9965bdbd91f6cc86a3c62e8189c85fbcb"
+  },
+  {
+    "path": "代码/A题/配置/图题目录字体修订_v2.json",
+    "bytes": 753,
+    "sha256": "57f4c80770d665418f5f7fefe03335024609c75128707bc7f9146bdbf6cfd2f1"
+  },
+  {
+    "path": "代码/A题/配置/审计配置.json",
+    "bytes": 1014,
+    "sha256": "3bbb40b0fbe30424f09989aaeb9c32a92fab96cd1c50191d5d23c7f376204e3b"
+  },
+  {
+    "path": "代码/A题/配置/摘要重点加粗.json",
+    "bytes": 429,
+    "sha256": "f4f16d7f7cbc9477d42aa048a02a30702a7f0af3b94227cdd2c9c086b5c82259"
+  },
+  {
+    "path": "代码/A题/配置/第一问保守预测对照.json",
+    "bytes": 780,
+    "sha256": "8bcfc12b781051d0eaa76e8dfd1e4fbcc996656abea4fdf366e16e0ee7fc8140"
+  },
+  {
+    "path": "代码/A题/配置/第一问原始评分.json",
+    "bytes": 1235,
+    "sha256": "1b695ac4e4f12499478d6e42df347040ce0d5a0289f872f6b7394d55de966066"
+  },
+  {
+    "path": "代码/A题/配置/第一问相对等级候选.json",
+    "bytes": 1200,
+    "sha256": "040efc2dbf0c1196b7e9110bf60a133d4d956f8d729ee6c238710bd54cb18579"
+  },
+  {
+    "path": "代码/A题/配置/第一问稳健配置.json",
+    "bytes": 1272,
+    "sha256": "8c50a73bd28ccb3ac72efd13399dbed558592c74064b4aa25665acb88d0a1da8"
+  },
+  {
+    "path": "代码/A题/配置/第一问结构化缺失审查.json",
+    "bytes": 960,
+    "sha256": "7d2e2f58b3700df12f3806181f228254f6e8fbabfcc1a8c991920e21a50120bc"
+  },
+  {
+    "path": "代码/A题/配置/第一问缺失与尾部改进.json",
+    "bytes": 1100,
+    "sha256": "00d2594de205e7d56b8f9e2ba8a2d19529ef8bb71f1ac946dde2c0dbcdb612a2"
+  },
+  {
+    "path": "代码/A题/配置/第一问配置.json",
+    "bytes": 1022,
+    "sha256": "0e5eb5aae0de3e97eb4a3d23de574add63201dac3be8768002d370cf0d310506"
+  },
+  {
+    "path": "代码/A题/配置/第三问原量表与迁移.json",
+    "bytes": 1143,
+    "sha256": "bf6d0882380372a8929f87a3bded63f9e2464d65b00237a7e7231a33fa97ee0c"
+  },
+  {
+    "path": "代码/A题/配置/第三问双模型约束.json",
+    "bytes": 904,
+    "sha256": "8ee4b80805bd61a931c0c4916e690988a7d73ea18cee244ef87e3f9c6b277e9b"
+  },
+  {
+    "path": "代码/A题/配置/第三问双耦合与固定面板.json",
+    "bytes": 641,
+    "sha256": "863fb359e83bb5a4f44f91da75fd94817a5ec7cf64f4a7326b1e9735e6e1c4dc"
+  },
+  {
+    "path": "代码/A题/配置/第三问延续创新.json",
+    "bytes": 712,
+    "sha256": "4d8fb018294e92cd1a706399f7027fff4c3d0f2d13ab8d7c499758da664989ca"
+  },
+  {
+    "path": "代码/A题/配置/第三问最小改动酸类修正.json",
+    "bytes": 1416,
+    "sha256": "82cef705c07477ec2a70e54a9530fa578ac9ec8fb9a6f96a7278d4490bd5998f"
+  },
+  {
+    "path": "代码/A题/配置/第三问最终11款统计交付.json",
+    "bytes": 514,
+    "sha256": "c4bea2cfaed1693b53e87761ea879dc7662904fc1b99aee2bea4ff57213a5b75"
+  },
+  {
+    "path": "代码/A题/配置/第三问有界生成.json",
+    "bytes": 727,
+    "sha256": "c4e73017cf1de3c0ae8792d9bb729f4219acdfd5cb8466afc853f281137c74fa"
+  },
+  {
+    "path": "代码/A题/配置/第三问条件边缘生成.json",
+    "bytes": 367,
+    "sha256": "027bb6c882f5b78444be64a83d366ca498682ed7baee9652b45614657a402e52"
+  },
+  {
+    "path": "代码/A题/配置/第三问生成多种子与局部多样性.json",
+    "bytes": 1463,
+    "sha256": "889c2d552d3d7ec3c960fdbde60816cae59f716c55ad89b345962bb3c3f7a712"
+  },
+  {
+    "path": "代码/A题/配置/第三问画像误差分解.json",
+    "bytes": 1043,
+    "sha256": "80bd0ba1c47e7568cfdb99a953c27f4d954f0fc9a3696a67ab42e4cb22195125"
+  },
+  {
+    "path": "代码/A题/配置/第三问竞争风格收益预算.json",
+    "bytes": 540,
+    "sha256": "1647de9bf9e85a31390b7313c668beb92268bdb98afe4b2a5751f8ae36192805"
+  },
+  {
+    "path": "代码/A题/配置/第三问竞争风格约束迁移.json",
+    "bytes": 1394,
+    "sha256": "d02c73ee18cbc1daea2bb31cb3e441003081f798335b77afa88afd1c04019d89"
+  },
+  {
+    "path": "代码/A题/配置/第三问补充评价.json",
+    "bytes": 557,
+    "sha256": "1d354c41d39829bbf2c9fdb5aa69831a90c7be8f52bb7f573f082455add631f2"
+  },
+  {
+    "path": "代码/A题/配置/第三问连续Ridge约束.json",
+    "bytes": 1181,
+    "sha256": "0fb5c27ea00fa176c8e947ad81afd62ee912018bc6b992a5b349e8e055ddf405"
+  },
+  {
+    "path": "代码/A题/配置/第三问连续Ridge约束_数值续算.json",
+    "bytes": 1631,
+    "sha256": "bafffa5ca21f4c9d57364106a94744d819199fe3d46b928d4455e9a2423211db"
+  },
+  {
+    "path": "代码/A题/配置/第三问酸类耦合与风格目标.json",
+    "bytes": 762,
+    "sha256": "faf4d43ad10d8351c89c7cff7e9362cceae994732a5caa9a15ac47a3513c965e"
+  },
+  {
+    "path": "代码/A题/配置/第三问酸类联合生成修正.json",
+    "bytes": 400,
+    "sha256": "3c7a0efff8961335d8e2208bc7799c6caea8e1675b904acd9c2aa36d697f777b"
+  },
+  {
+    "path": "代码/A题/配置/第三问风格与改动谱.json",
+    "bytes": 461,
+    "sha256": "5cdfc81efc706ff20f3d855ba224723439d932d71fdb67934d6cf8558d47618d"
+  },
+  {
+    "path": "代码/A题/配置/第三问首轮生成.json",
+    "bytes": 1052,
+    "sha256": "47635306c5aeaad1d5cef0f2248dda4121788b728dba99558f9576bdb760436b"
+  },
+  {
+    "path": "代码/A题/配置/第二问化学证据补充.json",
+    "bytes": 3691,
+    "sha256": "780e6db4ca9fa72ed69a2aa5fb4aa216ecee01d4772924a794d7f611aead9f50"
+  },
+  {
+    "path": "代码/A题/配置/第二问因果证据补强.json",
+    "bytes": 1114,
+    "sha256": "137928258fbbef3901fb897ae82b963002222159e91dc3c1a80335af911620f6"
+  },
+  {
+    "path": "代码/A题/配置/第二问稳定性深化.json",
+    "bytes": 797,
+    "sha256": "a357260ae0945414ecf1b41bb89cc787fd513bf32b98eaf185cb47adb4261cbc"
+  },
+  {
+    "path": "代码/A题/配置/第二问稳定筛选修正.json",
+    "bytes": 639,
+    "sha256": "df68d89887fe3fba30cdb1c2d8df90c5500d36641c93536addc471d10d6ebf57"
+  },
+  {
+    "path": "代码/A题/配置/第二问配置.json",
+    "bytes": 1650,
+    "sha256": "2d515ac2f3af68b6cbd6584557f89d428cc954dd3c3c5eed72b166b9fd4c99de"
+  },
+  {
+    "path": "代码/A题/配置/联合审查落实.json",
+    "bytes": 624,
+    "sha256": "798c87e6ec039c25bc8eaab0b461ad752451201992e1541a814506d4d416c9d5"
+  },
+  {
+    "path": "代码/A题/配置/论文图表样式_v2.json",
+    "bytes": 1256,
+    "sha256": "602412f9591902d1f3557fa552b9bcbd7053791ccbd78c4061fb84c14d852386"
+  },
+  {
+    "path": "代码/A题/配置/论文题名修订_v3.json",
+    "bytes": 1561,
+    "sha256": "49e1aef5f4074390d0fc65999d1167c1760b62f52c3fbc99134606952022e87c"
+  },
+  {
+    "path": "代码/A题/配置/历史/联合审查落实_v1.json",
+    "bytes": 610,
+    "sha256": "72373d1d6ccfb32fe91a864b74a82289ec55ff6e1175b2199881f0e4bbc79b95"
+  },
+  {
+    "path": "代码/A题/环境/environment.yml",
+    "bytes": 367,
+    "sha256": "08748de190b01e41d9a464f79af03e5e517c50c4bdc5d812451ade03854eb10f"
+  },
+  {
+    "path": "代码/A题/环境/explicit-win-64.txt",
+    "bytes": 14514,
+    "sha256": "cde9d70a04bbeb528c78045c9bf7693509c4fd187b56cef0e05d5f31bc37bddc"
+  },
+  {
+    "path": "代码/A题/环境/explicit-交付恢复-win-64.txt",
+    "bytes": 25756,
+    "sha256": "0a8431e8edceb06f40cbe36735ade569b9b75ddeb2ee2dfcdc3bdbc59834105c"
+  },
+  {
+    "path": "代码/A题/环境/README.md",
+    "bytes": 3945,
+    "sha256": "6990a21990fc8cda7ded4501b3f3e48a1c249255f7c2baef88b62285bc82315d"
+  },
+  {
+    "path": "代码/A题/环境/历史审计依赖.txt",
+    "bytes": 153,
+    "sha256": "44db74676a7fb32b36c6c12b244e375ebf06c6338fada9f4c8e425d81bceb94d"
+  },
+  {
+    "path": "代码/A题/环境/引导工具来源.json",
+    "bytes": 576,
+    "sha256": "ab7b01754278e1b11d242f787ac01141c00af56a0cb823cf2fdca6e32045f398"
+  },
+  {
+    "path": "代码/A题/环境/环境核验记录.json",
+    "bytes": 469,
+    "sha256": "55760f82f7ff0c0627d23027cb1f636874d83b3e170b749fff496e5da2a5019a"
+  },
+  {
+    "path": "代码/A题/环境/第一问环境核验.json",
+    "bytes": 589,
+    "sha256": "56901f20d18eb3ac676dc5d371cf660e9b6a26dd0807a63b0cc38451baaf125e"
+  },
+  {
+    "path": "代码/A题/环境/第二问环境核验.json",
+    "bytes": 380,
+    "sha256": "050020c34c3c417fbd5227d87c8fa1c3f71993199fac6faa1e2e53d56844d4bb"
+  },
+  {
+    "path": "代码/A题/README.md",
+    "bytes": 7885,
+    "sha256": "31e954d018745c7e9fb32b0a0bd4d07ea4aabf0252648c65ed96f5a25cbe83f5"
+  },
+  {
+    "path": "代码/A题/运行第一问.py",
+    "bytes": 2132,
+    "sha256": "518d8d6c9d02c3c1c177b14d198eb01d4bb6a79c31e67460aae6fa61029e5f98"
+  },
+  {
+    "path": "代码/A题/运行第二问.py",
+    "bytes": 2970,
+    "sha256": "4086ae12d46e9a4fc8e0f10718d27277a6ae8da5895debe6606ff15f37d0a641"
+  },
+  {
+    "path": "结果/A题/01_感官评分/缺失与尾部改进_v1/场景汇总.csv",
+    "bytes": 3702,
+    "sha256": "1b49206b938088980f344a6223ecb46deb0a95547af536a10ed1523a7373db1b"
+  },
+  {
+    "path": "结果/A题/01_感官评分/缺失与尾部改进_v1/逐等级指标.csv",
+    "bytes": 2895,
+    "sha256": "4c73e9ed66f9c6dde2336bdb554702042de6838e6d7b60d5fb9982a3e342f0e6"
+  },
+  {
+    "path": "结果/A题/01_感官评分/缺失与尾部改进_v1/逐折指标.csv",
+    "bytes": 45832,
+    "sha256": "bf208bf33f5bd5cb0f31b94451f28b008d1685650f17ff26f33fc8b29dbc5e4c"
+  },
+  {
+    "path": "结果/A题/01_感官评分/缺失与尾部改进_v1/全量训练选择.json",
+    "bytes": 12725,
+    "sha256": "c9e9ee8b392087fb7174367e41b3e786ede7ef46670f5cecf2263420756163ba"
+  },
+  {
+    "path": "结果/A题/02_化合物风味分析/关联_v1/逐维Top3统计候选.csv",
+    "bytes": 89646,
+    "sha256": "1b0ef2ecc649bcbeb0b581ea51f5ca07387712a8ffee2388f0513b8ac5384e36"
+  },
+  {
+    "path": "结果/A题/02_化合物风味分析/关联_v1/逐维Top3与化学证据卡.csv",
+    "bytes": 170990,
+    "sha256": "bcda3c32247c2c019f79ba86c66f76081de04e62177798b838f2514744c7c0af"
+  },
+  {
+    "path": "结果/A题/02_化合物风味分析/关联_v1/逐维集合稳定性.csv",
+    "bytes": 2527,
+    "sha256": "f2970e9ccaaf79ca03426715ef10b784211f225c053076b141ef30346662b8b1"
+  },
+  {
+    "path": "结果/A题/02_化合物风味分析/关联_v1/共表达图边.csv",
+    "bytes": 20443,
+    "sha256": "a7a88aaf2c985831c6ea7946d0e68403a34f37d571c406b1ddd89824067def1c"
+  },
+  {
+    "path": "结果/A题/02_化合物风味分析/当前同规格证据视图_v1/当前固定Ridge证据_唯一口径.csv",
+    "bytes": 65522,
+    "sha256": "417554dac26ba44ec4ad5a1f11eaef564000089fcf91cdda2c9c35d9b6c41556"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/竞争风格收益预算_v1/逐源结果.csv",
+    "bytes": 15920,
+    "sha256": "6e7cdaeb2a10056dab8a96ea379b2787a97599415acdf3e594b695c436f1f9e1"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/竞争风格收益预算_v1/方法汇总.csv",
+    "bytes": 672,
+    "sha256": "e98564e8f3a346f1f371a41bb55c7f0d14cd01e0b94e483dc1f41c5428d11721"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/竞争风格收益预算_v1/采用方案110项条件账本.csv",
+    "bytes": 41818,
+    "sha256": "5315e7dea4449037d947e69712f99d00a751ee6d4ca9d22ca6e0d377f1b0d817"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/竞争风格收益预算_v1/候选与画像.npz",
+    "bytes": 231244,
+    "sha256": "9d705ce5d03deb38fe1963b06573f8451dfcab98217e7831b9f5efdd378f6a4e"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/竞争风格收益预算_v1/全量11款交付/11款化合物谱.csv",
+    "bytes": 51066,
+    "sha256": "6e8b5f925e7fe7d1c18e077b423540681a575947c7e2a73de92ac1dc11efe47b"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/竞争风格收益预算_v1/全量11款交付/11款50维预测画像.csv",
+    "bytes": 10976,
+    "sha256": "6163161c36156b2ffe76d1ac3849e7d266dd99fd0e4ed0930416c55bb8861eb5"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/竞争风格收益预算_v1/全量11款交付/谱与画像对应索引.csv",
+    "bytes": 713,
+    "sha256": "f653b94e293075e6ee007a31aa452bed39148f799043b7b72a4c7fa9dd261122"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/竞争风格收益预算_v1/全量11款交付/55项缺陷条件账本.csv",
+    "bytes": 17060,
+    "sha256": "6e77aff0d7f3ae809106403a9878ef52556172dafd677944e672f6a0d3cabd6e"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/候选谱.npz",
+    "bytes": 3497944,
+    "sha256": "c4874a3a8dbcbe094f21f1090c0d2bf47778acd611fa2cb0caf12e0b4990841f"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/修正谱原量表预测.npz",
+    "bytes": 1578117,
+    "sha256": "5e2c16c0b4a6446b1c621e9abffc2bf8740b213760f34b739847b971ad3ca632"
+  },
+  {
+    "path": "结果/A题/03_生成迁移/最小改动酸类对照_v1/带外修正交付/谱与画像对应索引.csv",
+    "bytes": 215354,
+    "sha256": "fe535e586269cb4d8b64598894a477c4416b70599f7d03a958582e556d02a36f"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "output_dir": "结果/A题/03_生成迁移/最终11款统计交付_v1",
+  "cross_validation_dir": "结果/A题/03_生成迁移/双耦合与固定面板_v1",
+  "primary_variant": "fixed_six_panel",
+  "comparison_variant": "dual_empirical",
+  "scope": "full_training_display_not_heldout_not_physical_recipe",
+  "generated_spectra_dir": "结果/A题/03_生成迁移/酸类联合生成修正_v1",
+  "coupled_aggregates": ["acids_sum", "sulfur_sum"],
+  "defects": ["dms", "X4vg", "diacetyl", "t2n", "stale_hops"]
+}

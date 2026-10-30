@@ -1,0 +1,13 @@
+{
+  "version": "q2-stability-extension-v1",
+  "base_dir": "结果/A题/02_化合物风味分析/关联_v1",
+  "q1_dir": "结果/A题/01_感官评分/稳健_v2",
+  "output_dir": "结果/A题/02_化合物风味分析/稳定性深化_v1",
+  "bootstrap_samples": 1000,
+  "bootstrap_seed": 2026102402,
+  "reuse_first_samples": 200,
+  "selection_rule": "保持原参考Top3与216项合格化合物集合不变",
+  "uncertainty_scope": "Wilson区间仅描述固定经验数据/模型下入选频率的Monte Carlo误差，不是因果概率或总体置信区间",
+  "changed_evidence_rule": "沿用原规则，替换为1000次频率和符号一致率；作为敏感性列，不覆盖原版20/47/83分类",
+  "reason": "原200次结果中0.605及0.620靠近0.6阈值，需要检验有限重采样误差"
+}

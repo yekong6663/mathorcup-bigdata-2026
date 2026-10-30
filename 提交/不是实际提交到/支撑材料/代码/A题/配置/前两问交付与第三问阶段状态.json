@@ -1,0 +1,273 @@
+{
+  "updated_date_beijing": "2026-10-27",
+  "q1_q2_executable_revision_status": "completed_and_verified",
+  "verification_record": "结果/A题/00_审查修正/逐项修订_v1/独立核验.json",
+  "prediction_model": "结果/A题/01_感官评分/缺失与尾部改进_v1/改进候选模型.joblib",
+  "q1_target_usage": "结果/A题/01_感官评分/原始量表_v1/原始量表逐目标使用提示.csv",
+  "q2_current_delivery": "结果/A题/02_化合物风味分析/稳定筛选修正_v1/旧150条修订对照_不改排名.csv",
+  "q2_historical_delivery": "结果/A题/00_审查修正/逐项修订_v1/第二问Top3_附预测限制.csv",
+  "q2_causal_evidence_report": "文档/02_第二问/A题_因果证据补强与论证修正.md",
+  "q2_causal_evidence_verification": "结果/A题/02_化合物风味分析/因果证据补强_v2/独立核验.json",
+  "q2_adjustment_sensitive_candidates": 46,
+  "q2_external_experiment_scope": "three_published_mixture_interventions_reanalyzed_not_single_compound_identification",
+  "q2_individual_causal_effects_identified": false,
+  "raw_score_0_6_verified": true,
+  "raw_score_verified_target_count": 50,
+  "raw_score_source": "https://zenodo.org/records/23624915",
+  "q1_current_report": "文档/01_第一问/A题_乙醛缺项核查与缺失尾部改进结果.md",
+  "q1_current_delivery": "结果/A题/01_感官评分/缺失与尾部改进_v1/附件样本改进折外预测长表.csv",
+  "q1_current_verification": "结果/A题/01_感官评分/缺失与尾部改进_v1/独立核验.json",
+  "q1_label_semantics": "observed_panel_mean_0_6_continuous_and_inner_selected_ordinal_decision",
+  "q1_historical_z_model": "结果/A题/01_感官评分/稳健_v2/感官预测模型.joblib",
+  "q2_target_scale": "historical_provided_Z_not_new_raw_PLS_explanation",
+  "q3_existing_portrait_scale": "raw_panel_mean_0_6_fold_matched_refit_verified_historical_Z_retained",
+  "relative_grade_policy": "historical_comparison_superseded_by_verified_raw_scale_delivery",
+  "missing_sensory_targets": [
+    "A_acetaldehyde_unmapped",
+    "F_acetaldehyde_unmapped"
+  ],
+  "q3_planning_authorized": true,
+  "q3_plan": "文档/03_第三问/A题_第三问解题思路与执行路径.md",
+  "q3_model_experiments_status": "continuous_parameter_feasibility_verified_cross_family_and_physical_gaps_open",
+  "q3_experiment": "结果/A题/03_生成迁移/连续Ridge约束_v2",
+  "q3_verification": "结果/A题/03_生成迁移/连续Ridge约束_v2/独立核验.json",
+  "q3_current_report": "文档/03_第三问/A题_连续Ridge参数保证与物理不变量修正结果.md",
+  "latest_review": "文档/00_综合规划与审查/A题_连续参数修正收尾与待解决事项_20261027.md",
+  "q3_migration_status": "continuous_ridge_statistical_candidates_not_implementable_recipe",
+  "q3_physical_feasibility_verified": false,
+  "q3_validation_predictor_policy": "refit_on_matching_training_fold_only",
+  "full_data_q1_model_use": "final_candidate_display_only_not_heldout_accuracy",
+  "q2_full_data_explanation_use": "post_hoc_description_only_not_q3_feature_selection",
+  "unknown_physical_constraints_policy": "information_insufficient_never_automatic_pass",
+  "historical_interface": "结果/A题/02_化合物风味分析/分层案例_v1/跨问接口状态.json",
+  "latest_review_verification": "结果/A题/00_审查修正/连续参数收尾_v1/交付核验.json",
+  "q1_current_prediction_entry": "代码/A题/评分预测/改进量表安全预测.py",
+  "full_task_completed": false,
+  "q3_generation_experiment": "结果/A题/03_生成迁移/有界对照_v2",
+  "q3_generation_verification": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json",
+  "q3_migration_candidates": 99,
+  "q3_migration_source_beers": 11,
+  "q3_current_entry": "代码/A题/生成迁移/连续Ridge数值续算.py",
+  "historical_progress_plot_entry": "代码/A题/可视化/绘制当前进度.py",
+  "current_progress_report": "文档/00_综合规划与审查/A题_双建议批判裁决与推进结果_20261027.md",
+  "q3_supplementary_review": "文档/03_第三问/A题_第三问补充推导与分项复审.md",
+  "q3_supplementary_verification": "结果/A题/03_生成迁移/补充分项复审_v1/补充核验.json",
+  "current_paper": "文档/04_写作与图表/论文正文_三问整合稿_v0.2.md",
+  "q3_predicted_defect_nonincrease_verified": true,
+  "q3_supplementary_analysis_type": "exploratory_continuation_with_same_region_ablation_equal_cost_and_missing_source_sensitivity",
+  "q3_additional_predicted_defect_constraint_nonzero_feasible_candidates": 22,
+  "q3_additional_constraint_scope": "22_selected_heldout_equal_cost_candidates_at_lambda_1_model_predictions_only",
+  "current_review": "文档/00_综合规划与审查/A题_连续参数修正收尾与待解决事项_20261027.md",
+  "q3_threshold_main_selected": {
+    "cases": 88,
+    "applicable": 52,
+    "nonworsening": 52,
+    "unknown": 36,
+    "scope": "DMS_and_4VG_two_threshold_scenarios_only"
+  },
+  "task_coverage": "partial_physical_constraints_and_two_sensory_targets_unresolved",
+  "submission_ready": false,
+  "stage_evidence": {
+    "q1": {
+      "execution_state": "verified",
+      "verification": "结果/A题/01_感官评分/缺失与尾部改进_v1/独立核验.json",
+      "sha256": "4b976e8dad2e633bb2782dd6dc62e8696778cab276a339f47dfa598b4efd8e3d",
+      "meaning": "internal_missingness_and_tail_improvement_two_labels_unresolved"
+    },
+    "q2": {
+      "execution_state": "verified",
+      "verification": "结果/A题/02_化合物风味分析/稳定筛选修正_v1/独立核验.json",
+      "sha256": "209dac047f9801deec890f4da69ae162fed6dbf12b663c5be511b77fec064ca6",
+      "meaning": "verified_negative_selection_experiment_original_ranking_retained_chemical_gaps_open"
+    },
+    "q3_generation": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/有界对照_v2/独立核验.json",
+      "sha256": "f42063b9ccfaa87916a23eaff91b93a74b73eb0d4ae818c71839dd09406d8b26",
+      "meaning": "computational_verification_only_not_full_task_coverage"
+    },
+    "q3_migration": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json",
+      "sha256": "f47443a08577b69e921864c1b0c944f8993e73d753d9aae7e76a4a5f53355ec8",
+      "meaning": "computational_verification_only_not_full_task_coverage"
+    },
+    "q3_continuation": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/延续创新_v2/独立核验.json",
+      "sha256": "9e331d2953e315c02a226ce1bb11b250888eff950781053e0eb57bb631094493",
+      "meaning": "model_internal_computational_verification_not_physical_or_causal_validation"
+    },
+    "q3_equal_cost": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/延续创新_v2/等代价核验.json",
+      "sha256": "3df2f35e9f2e4c15f7dd1c6f1a7df59204f6732bba71eb537b48494f79628638",
+      "meaning": "model_internal_computational_verification_not_physical_or_causal_validation"
+    },
+    "joint_review_diagnostics": {
+      "execution_state": "verified",
+      "verification": "结果/A题/00_审查修正/联合审查落实_v2/独立核验.json",
+      "sha256": "3bd8e613d2f6c67a45a836450873d6e98401cd8cd12655b625b15bd5ba9dff42",
+      "meaning": "posthoc_diagnostics_reveal_missingness_and_predictor_dependence_not_external_validation"
+    },
+    "q1_frozen_baseline": {
+      "execution_state": "verified",
+      "verification": "结果/A题/01_感官评分/原始量表_v1/独立核验.json",
+      "sha256": "6a4f2fd094f04c0ec92d597770a8ae88ded8d469d64e931163c572d9df1e7918",
+      "meaning": "computational_verification_only_not_full_task_coverage"
+    },
+    "q3_dual_constraints": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/双模型约束_v1/独立核验.json",
+      "sha256": "b3731027821517b0be7a691d0d9e74bbac36be334f97c968bcf71e2e30571ef1",
+      "meaning": "two_model_constraint_feasibility_not_universal_model_or_physical_validation"
+    },
+    "q3_continuous_range": {
+      "execution_state": "verified",
+      "verification": "结果/A题/03_生成迁移/连续Ridge约束_v2/独立核验.json",
+      "sha256": "ee4af3a722aa422b368574208ce1b26530c65f01ec3755a5ec02e6964b9b47a8",
+      "meaning": "fixed_training_and_preprocessing_parameter_range_feasibility_only"
+    }
+  },
+  "requested_review_task": {
+    "status": "completed",
+    "scope": [
+      "q3_paragraph_review_and_revision",
+      "q1_q2_q3_consistency_review",
+      "execution_path_and_priorities",
+      "deepseek_advice_adoption_assessment"
+    ],
+    "acceptance_document": "文档/00_综合规划与审查/A题_第三问审查任务完成验收.md",
+    "verification": "结果/A题/03_生成迁移/审查任务最终验收_v1/最终验收.json",
+    "does_not_imply_full_modeling_task_completed": true
+  },
+  "q3_historical_migration": {
+    "experiment": "结果/A题/03_生成迁移/原量表与迁移_v1",
+    "verification": "结果/A题/03_生成迁移/原量表与迁移_v1/独立核验.json",
+    "candidates": 330,
+    "additional_prediction_constraint_scope": "original_88_positive_grid_candidates",
+    "additional_prediction_constraint_feasible_count": 0,
+    "frozen_primary_distance_reduction": 0.574384
+  },
+  "q3_continuation": {
+    "status": "executed_and_independently_verified",
+    "qp_solves": 198,
+    "qp_successes": 198,
+    "selected_heldout_equal_cost_candidates": 22,
+    "unique_source_beers": 11,
+    "equal_cost_mean_distance_reduction": 0.655318,
+    "baseline_mean_distance_reduction": 0.574384,
+    "improved_heldout_units": 19,
+    "equal_cost_five_prediction_pass": 22,
+    "source_complete_units": 18,
+    "source_complete_gain_percentage_points": 4.2905,
+    "verification": "结果/A题/03_生成迁移/延续创新_v2/等代价核验.json",
+    "physical_feasibility_verified": false,
+    "causal_effects_identified": false
+  },
+  "q1_structured_missing_diagnostic": "baseline_diagnostic_retained_new_training_augmentation_validated",
+  "q1_low_tail_q020_mae": 0.4573461167339365,
+  "q1_target_contract": "结果/A题/00_审查修正/联合审查落实_v2/第一问/当前目标字段交付合同.csv",
+  "q3_cross_predictor_robustness_verified": false,
+  "q3_extra_ridge_five_prediction_pass": 3,
+  "q3_extra_ridge_evaluation_units": 22,
+  "q3_frozen_candidate_diagnostic": "结果/A题/00_审查修正/联合审查落实_v2/第三问/候选分层验收合同.csv",
+  "systematic_review_20261026": {
+    "status": "completed_with_open_research_gaps",
+    "isolated_directory_check": true,
+    "fresh_conda_rebuild": false,
+    "q2_independent_frequency_cells": 11550,
+    "q3_independent_affine_sources": 33,
+    "paper_embedded_figures": 9,
+    "new_raw_scale_figures": 2
+  },
+  "q1_baseline_prediction_model": "结果/A题/01_感官评分/原始量表_v1/真实量表感官预测模型.joblib",
+  "q1_current_target_usage": "文档/01_第一问/A题_乙醛缺项核查与缺失尾部改进结果.md",
+  "q1_target_usage_scope": "original_frozen_model_only_current_metrics_in_new_report",
+  "q1_target_contract_scope": "target_coverage_unchanged_baseline_performance_fields_historical",
+  "q1_improvement": {
+    "report": "文档/01_第一问/A题_乙醛缺项核查与缺失尾部改进结果.md",
+    "checks_passed": 7,
+    "missing_labels_recovered": false,
+    "tail_exact_before": 0.1346153846153846,
+    "tail_exact_after": 0.2087912087912088,
+    "grade6_improved": false,
+    "third_question_predictor_replaced": false,
+    "validation_scope": "exploratory_internal"
+  },
+  "q3_predictor_version_policy": "fold_matched_PLS10_and_Ridge_alpha10_1000_constraints_PLS8_ExtraTrees_frozen_diagnostics",
+  "q2_current_report": "文档/02_第二问/A题_Top3稳定性改进与化学证据修正结果.md",
+  "q2_stability_improved": false,
+  "q2_stability_comparison": "结果/A题/02_化合物风味分析/稳定筛选修正_v1/方法汇总.csv",
+  "q2_direct_chemical_gaps_closed": false,
+  "q3_dual_constraint_revision": {
+    "report": "文档/03_第三问/A题_双模型约束迁移与物理条件核查结果.md",
+    "heldout_units": 22,
+    "unique_source_beers": 11,
+    "nonzero": 22,
+    "pls_pass": 22,
+    "ridge1000_pass": 22,
+    "unconstrained_ridge100_pass": 6,
+    "mean_distance_reduction": 0.659893,
+    "physical_known_defect_units": 26,
+    "physical_unknown_defect_units": 84,
+    "output": "结果/A题/03_生成迁移/双模型约束_v1/11款双模型约束统计候选.csv",
+    "implementable_recipe": false
+  },
+  "q3_migration_candidates_scope": "33_sources_including_full_display_times_three_comparison_methods",
+  "q3_extra_ridge_diagnostic_scope": "historical_frozen_PLS_equal_cost_only_not_current_independent_diagnostic",
+  "q3_threshold_main_selected_scope": "historical_DMS_4VG_two_threshold_scenarios_not_current_all_defect_ledger",
+  "q3_continuous_parameter_revision": {
+    "report": "文档/03_第三问/A题_连续Ridge参数保证与物理不变量修正结果.md",
+    "output": "结果/A题/03_生成迁移/连续Ridge约束_v2/11款连续参数约束统计候选.csv",
+    "heldout_units": 22,
+    "unique_source_beers": 11,
+    "nonzero": 22,
+    "continuous_range": [
+      10.0,
+      1000.0
+    ],
+    "continuous_pass": 22,
+    "mean_distance_reduction": 0.6578475323803114,
+    "pls8_diagnostic_pass": 5,
+    "extra_trees_diagnostic_pass": 1,
+    "both_diagnostics_pass": 0,
+    "physical_conditional_units": 66,
+    "physical_unknown_units": 44,
+    "user_confirmed_no_additional_measurements": true,
+    "pending_real_measurement": true,
+    "implementable_recipe": false,
+    "new_research_search_frozen": true
+  },
+  "eight_issue_revision": {
+    "report": "文档/00_综合规划与审查/A题_八项问题逐项行动与验收_20261027.md",
+    "q1_experiment": "结果/A题/01_感官评分/稀有等级校准_v1",
+    "q3_experiment": "结果/A题/03_生成迁移/跨结构局部约束_v1",
+    "q1_adopted": false,
+    "q3_adopted": false,
+    "q3_new_diagnostics_joint_pass": 0,
+    "main_results_replaced": false,
+    "physical_unknown_closed": false,
+    "defect_response_diagnostic": "结果/A题/03_生成迁移/缺陷分歧诊断_v1/核验.json",
+    "manuscript_sections_updated": ["5.7", "6.8", "7.13", "7.14"],
+    "word_pdf_contains_latest_experiments": false
+  },
+  "two_advice_revision": {
+    "report": "文档/00_综合规划与审查/A题_双建议批判裁决与推进结果_20261027.md",
+    "q1_diagnostic": "结果/A题/01_感官评分/尾部区分诊断_v1/验收.json",
+    "q2_same_spec_evidence": "结果/A题/02_化合物风味分析/双建议诊断_v1/同规格Ridge证据卡_不改排名.csv",
+    "q2_same_spec_evidence_counts": {"较充分": 23, "有限": 49, "探索性/低稳定": 78},
+    "q2_evidence_changed": 7,
+    "q2_primary_ranking_changed": false,
+    "q3_common_evaluation": "结果/A题/03_生成迁移/共同评价与识别界_v1/两版共同评价汇总.csv",
+    "q3_main_candidate_replaced": false,
+    "physical_complete": false,
+    "verification": "结果/A题/00_审查修正/双建议推进_v1/独立核验.json",
+    "manuscript_and_word_pdf_sync_pending": true
+  },
+  "fresh_environment_recovery": {
+    "verified": true,
+    "record": "结果/A题/00_审查修正/逐项收尾_v1/新环境恢复验收.json",
+    "scope": "selected_inference_and_refit_not_full_retraining"
+  }
+}

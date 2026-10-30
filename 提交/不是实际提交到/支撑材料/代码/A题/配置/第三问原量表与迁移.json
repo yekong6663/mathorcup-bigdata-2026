@@ -1,0 +1,18 @@
+{
+  "version": "q3-raw-portrait-conservative-transfer-v1",
+  "output_dir": "结果/A题/03_生成迁移/原量表与迁移_v1",
+  "generation_dir": "结果/A题/03_生成迁移/有界对照_v2",
+  "splits": "结果/A题/03_生成迁移/首轮生成_v1/样本划分.csv",
+  "source_style": "Pils/Lager",
+  "target_style": "Tripel",
+  "steps": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "cost_weights": [0.25, 1.0, 4.0],
+  "primary_cost_weight": 1.0,
+  "defect_fields": ["DMS", "X4VG", "X2.3.butanedione", "X.E..2.nonenal"],
+  "frozen_derived_fields": ["kcalperc", "esters_sum", "acids_sum", "aroma_hops_sum", "sulfur_sum"],
+  "q1_fixed_spec": {"family": "pls", "components": 10, "indicator": true, "clip_quantiles": [0.01, 0.99]},
+  "scope": "training_fold_only_fit_internal_exploratory_not_external_confirmation",
+  "constraint_policy": "freeze_four_observed_defect_coordinates_and_five_unverified_derived_coordinates_not_full_physical_feasibility",
+  "selection": "training_target_distance_plus_cost_with_support_gate_no_heldout_target_selection",
+  "source_missing_policy": "training_median_imputation_record_missingness_not_measured_source_recovery"
+}

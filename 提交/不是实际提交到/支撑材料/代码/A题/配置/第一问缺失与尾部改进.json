@@ -1,0 +1,26 @@
+{
+  "version": "q1-missing-tail-v1",
+  "output_dir": "结果/A题/01_感官评分/缺失与尾部改进_v1",
+  "seed": 2026102671,
+  "inner_folds": 3,
+  "candidates": ["baseline", "aug_pls", "aug_ridge100", "aug_ridge1000", "blend_pls"],
+  "training_augmentation": ["clean", "low10", "low20", "random20", "block20"],
+  "evaluation_scenarios": ["clean", "low10", "low20", "random20", "block20"],
+  "inner_clean_mae_tolerance": 0.01,
+  "ordinal_tail_weights": [1, 2, 4],
+  "ordinal_grid_step": 0.05,
+  "ordinal_inner_accuracy_tolerance": 0.02,
+  "ordinal_inner_precision_tolerance": 0.05,
+  "acceptance": {
+    "clean_mae_increase_at_most": 0.01,
+    "low20_mae_improvement_at_least": 0.02,
+    "low20_mae_below_median_by": 0.01,
+    "other_scenario_mae_increase_at_most": 0.02,
+    "tail_exact_accuracy_gain_at_least": 0.05,
+    "overall_grade_accuracy_loss_at_most": 0.02,
+    "high_grade_precision_loss_at_most": 0.05
+  },
+  "scope": "existing_repeated_beer_folds_exploratory_internal_validation_not_new_external_test",
+  "no_imputed_sensory_labels": true,
+  "downstream_q3_model_unchanged": true
+}
