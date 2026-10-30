@@ -822,7 +822,7 @@ L_{mk}\delta\leq 0.
     ]:
         assert text.count(ending)==1,ending
         text=text.replace(ending,ending+'（本段结论整理与文字优化使用Codex辅助[11]。）',1)
-    text += '''\n\n[11] Codex，GPT-6（当前会话；此前型号待核实），OpenAI，2026-10-25、2026-10-27、2026-10-29、2026-10-30。\n\n[12] DeepSeek，版本待核实，深度求索，2026-10-25、2026-10-27、2026-10-29。\n'''
+    text += '''\n\n[11] Codex，6-Astra（另有GPT-6会话），OpenAI，2026-10-25、2026-10-27、2026-10-29、2026-10-30。\n\n[12] DeepSeek，DeepSeek-V4.1-Flash，深度求索，2026-10-25、2026-10-27、2026-10-29。\n'''
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_排版修订稿.docx'
