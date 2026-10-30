@@ -133,7 +133,7 @@
   "captions_centered": 33,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 242,
+  "prose_paragraphs_with_two_character_indent": 254,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
   "figures": 14,
@@ -157,14 +157,14 @@
         22,
         29
       ],
-      "equivalent_text_area_pages": 6.866084665009628
+      "equivalent_text_area_pages": 6.938230932499281
     },
     "九、结论与建议": {
       "physical_pages": [
         29,
         29
       ],
-      "equivalent_text_area_pages": 0.3569703009651903
+      "equivalent_text_area_pages": 0.3815544367470858
     }
   },
   "preview_images_generated": false,
@@ -176,7 +176,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "cf6d1254fbb2134a4b05e4d478a980334c76548139cd134c06cd53eec600cb9c",
-    "A2603529_排版修订稿.pdf": "a1de42b3d63569c7b881d27f7063408f79973f2494f502b60660fbb13a5c6dac"
+    "A2603529_排版修订稿.docx": "5d7fdaeb32d49b15643a295fe413676e9d24fcef7f294dec8c34a3917e5606fa",
+    "A2603529_排版修订稿.pdf": "d96c4bf29e2313a85821e952f66ab6c6b02ba9dd5c51af05753d10ed91ceb838"
   }
 }
