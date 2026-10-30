@@ -87,6 +87,25 @@ def importance(path):
     return dict(targets=50,spearman_median=rho,jaccard_median=jac,no_intersection=int(overlap_counts[0]))
 
 
+def split_generation():
+    data=pd.read_csv(OUT/'生成质量种子绘图数据.csv')
+    configure()
+    for suffix,metrics in [('分布',['marginal_wasserstein','projection_wasserstein']),('结构',['common_pair_spearman_mae','covariance_relative_frobenius'])]:
+        fig,axes=plt.subplots(1,2,figsize=(7.2,2.8),layout='constrained')
+        for ax,metric in zip(axes,metrics):
+            for y,style in enumerate(STYLES):
+                for ref,color,offset,label in [('resample',COLORS['primary'],-.12,'相对训练重采样'),('acid_repaired',COLORS['accent'],.12,'相对强制投影')]:
+                    x=data[data['style'].eq(style)&data.metric.eq(metric)&data.reference.eq(ref)].sort_values('replicate').relative_change_percent.to_numpy()
+                    assert len(x)==20
+                    ax.scatter(x,y+offset+(np.arange(20)%5-2)*.025,s=11,c=color,alpha=.65,linewidth=0,label=label if y==0 else None)
+                    ax.scatter([x.mean()],[y+offset],s=26,marker='D',c=color,edgecolor='#222222',lw=.4,zorder=4)
+            ax.axvline(0,color=COLORS['baseline'],ls='--',lw=.8)
+            ax.set_yticks(range(3),STYLES,fontsize=8);ax.set_ylim(2.45,-.45)
+            ax.set_xlabel(METRICS[metric]+'变化 / %（负值为改善）',fontsize=8)
+            ax.grid(axis='x',alpha=.25);ax.margins(x=.13)
+        fig.legend(*axes[0].get_legend_handles_labels(),loc='outside lower center',ncol=2,fontsize=8)
+        save_figure(fig,OUT,'生成质量对比图_'+suffix)
+
 def generation(newpath,oldpath):
     new=pd.read_csv(newpath).query("method=='gated_segment'")
     old=pd.read_csv(oldpath)

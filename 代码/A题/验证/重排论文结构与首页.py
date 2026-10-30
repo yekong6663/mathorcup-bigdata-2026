@@ -706,6 +706,11 @@ L_{mk}\delta\leq 0.
     introduction='不同啤酒风格具有各自的化学组成和感官特征。为研究化学谱与风格之间的关系，本文依据现有样本生成指定风格的候选谱，并利用感官评分模型描述其预测画像；进一步以源啤酒为起点，在改动预算及缺陷相关条件下构造向目标风格接近的候选谱。'
     assert text.count(heading)==1
     text=text.replace(heading,heading+'\n\n'+introduction,1)
+    text=text.replace('图14　风格迁移图','图15　风格迁移图').replace('图13　风格画像对照图','图14　风格画像对照图')
+    old='![生成质量对比图](D:/数模/2026年mathorcup大数据/结果/A题/04_论文图表/三问补充_v1/生成质量对比图.png)\n\n**图12　生成质量对比图**'
+    new='![生成质量分布对比](D:/数模/2026年mathorcup大数据/结果/A题/04_论文图表/三问补充_v1/生成质量对比图_分布.png)\n\n**图12　生成分布对比图**\n\n边缘距离和投影距离的变化分别反映逐字段分布和投影分布的拟合情况。边缘距离的改善次数随风格变化，投影距离在三个风格的20组重复中均优于训练重采样。\n\n![生成质量结构对比](D:/数模/2026年mathorcup大数据/结果/A题/04_论文图表/三问补充_v1/生成质量对比图_结构.png)\n\n**图13　生成结构对比图**'
+    assert old in text
+    text=text.replace(old,new,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
