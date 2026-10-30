@@ -566,6 +566,10 @@ S_k=\operatorname{Top3}_{j\in\mathcal E}\left|B_{jk}\right|.
     for before,after in changes7:
         assert before in text,before
         text=text.replace(before,after,1)
+    old='一次拟合的前三项不足以反映抽样变化，特别是相关成分可能在不同样本中互相替代。Bootstrap每次从250款啤酒中有放回抽取250款，重新拟合预处理和固定Ridge，再提取各目标的三项集合$S_k^{(b)}$，以观察候选成员对酒款组成的敏感程度。成分$j$的入选频率与集合稳定性分别定义为'
+    new='一次拟合得到的前三项候选难以反映样本变化带来的影响，特别是相关成分可能在不同样本中互相替代。因此，本文采用Bootstrap重采样，每次从250款啤酒中有放回抽取250款，重新拟合预处理与固定Ridge模型，提取各感官属性的三项候选集合$S_k^{(b)}$。通过重复抽样，计算成分$j$的入选频率与候选集合的稳定性：'
+    assert old in text
+    text=text.replace(old,new,1)
     heading='## 7.2 关键化合物候选筛选'
     intro='关联网络描述了化学字段之间的共同变化。为了进一步识别与不同感官属性相关的成分，需要结合各属性的评分建立预测关系，并在统一输入尺度下比较化合物的回归系数。'
     assert text.count(heading)==1
