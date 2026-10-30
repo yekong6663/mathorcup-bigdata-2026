@@ -566,6 +566,10 @@ S_k=\operatorname{Top3}_{j\in\mathcal E}\left|B_{jk}\right|.
     for before,after in changes7:
         assert before in text,before
         text=text.replace(before,after,1)
+    heading='## 7.2 关键化合物候选筛选'
+    intro='关联网络描述了化学字段之间的共同变化。为了进一步识别与不同感官属性相关的成分，需要结合各属性的评分建立预测关系，并在统一输入尺度下比较化合物的回归系数。'
+    assert text.count(heading)==1
+    text=text.replace(heading,heading+'\n\n'+intro,1)
     changes68=[
       ('PLS参照模型的平均绝对误差为0.456458分，低于中位数基线的0.516755分，表明化学测量值为感官均分预测提供了有效信息。','PLS参照模型的平均绝对误差为0.456458分，较中位数基线的0.516755分降低0.060297分，相对降幅为11.67%；宏$R^2$为0.224115。'),
       ('该结果揭示当前判别空间与局部约束下的风格区分限制。','这表明在当前判别器、扰动预算和局部约束下，部分源酒的竞争余量存在明确上界。'),
