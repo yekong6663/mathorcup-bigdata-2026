@@ -756,6 +756,12 @@ L_{mk}\delta\leq 0.
     assert marker in text
     explanation=explanation.replace('总体来看，化学测量信息改善了多数属性的预测，但部分属性仍未优于基线，因此需要结合逐维误差使用预测结果。','其中，酒精感、乳酸感和苦味的误差相对基线分别降低38.75%、38.51%和37.94%；丁香、芫荽和橙味的误差分别上升32.22%、29.76%和20.56%。化学输入对不同感官属性的预测作用存在差异，整体误差下降主要反映多数维度的改善，具体属性仍需结合其逐项误差评价。')
     text=text.replace(marker,explanation+'\n\n'+marker,1)
+    analysis='低值遮蔽两种情景的MAE分别为0.501145分和0.523288分，比对应随机对照高0.021849分和0.022595分；相关块遮蔽的误差分别比其随机对照低0.019442分和0.039433分。不同遮蔽方式下的表现表明，预测误差不仅与缺失数量有关，也受到缺失字段及取值位置的影响。低值遮蔽参数为0.20时，PLS误差超过中位数基线的0.516755分，因此后续在训练中引入缺失增强，考察模型对这类情景的适应能力。'
+    assert analysis in text
+    text=text.replace(analysis,'',1)
+    marker='![图7]'
+    assert marker in text
+    text=text.replace(marker,analysis+'\n\n'+marker,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
