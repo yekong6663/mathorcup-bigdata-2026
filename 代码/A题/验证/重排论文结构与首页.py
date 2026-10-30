@@ -702,6 +702,10 @@ L_{mk}\delta\leq 0.
     detail='化学合理性核查按照“字段身份—资料描述—目标感官属性”的顺序开展：先核对化学名称及映射，再比较资料中的气味、滋味或来源描述与对应感官维度是否一致。26条描述相符关系提供风味描述层面的支持；来源线索只能说明成分可能出现的背景，91条无直接支持关系则保留为证据缺口。对具备可比浓度和正参考阈值的24种候选化合物，在5420个可判定的酒款—化合物配对中，34.02%的浓度达到附件中位参考阈值；该比例以可判定配对为分母，阈值通道及基质的适用性仍需核实。'
     assert marker in text
     text=text.replace(marker,detail+'\n\n'+marker,1)
+    heading='# 八、问题三的建模与求解'
+    introduction='不同啤酒风格具有各自的化学组成和感官特征。为研究化学谱与风格之间的关系，本文依据现有样本生成指定风格的候选谱，并利用感官评分模型描述其预测画像；进一步以源啤酒为起点，在改动预算及缺陷相关条件下构造向目标风格接近的候选谱。'
+    assert text.count(heading)==1
+    text=text.replace(heading,heading+'\n\n'+introduction,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
