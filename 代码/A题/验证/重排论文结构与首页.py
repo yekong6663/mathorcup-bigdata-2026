@@ -626,6 +626,17 @@ L_{mk}\delta\leq 0.
 其中，$L_{mk}$为模型$m$对第$k$项缺陷预测在局部区域的线性响应行向量；$\delta=u-u_0$为候选谱相对源谱的改变量。'''
     assert old in text
     text=text.replace(old,new,1)
+    text=text.replace('评价结果见图10。','',1)
+    marker='# 九、模型的评价、改进与推广'
+    summary='综合第三问的结果，三种风格各生成700条化合物谱，并得到对应的50维预测画像。风格迁移在22个源酒—划分评价单位上均满足固定六模型的五项预测非增约束，潜空间目标距离平均下降51.69%；多风格判别中有2个单位以Tripel为胜出类别。化学缺陷核查的110项记录中，66项具有条件性非恶化依据、44项仍待核实。由此得到的是向目标风格统计特征接近的候选谱，其实际风格与缺陷水平仍需通过实测确认。'
+    assert marker in text
+    text=text.replace(marker,summary+'\n\n'+marker,1)
+    marker='## 9.2 改进与推广'
+    addition='评分模型通过酒款级划分控制训练与评价的样本重叠，并以连续误差和逐等级准确率分别衡量预测表现。低值遮蔽下的误差改善说明缺失增强对所构造情景有效；高等级样本较少，仍需增加有代表性的品评记录。化合物候选通过重采样与置换比较得到多角度评价，但相关输入可能使候选成员随样本变化，名单适合用于后续验证。\n\n生成谱的分布检验和画像评价分别考察化学结构与预测感官特征。迁移模型以预算和多模型约束控制改动，能够比较目标接近与预测响应之间的取舍；实际生产中的阈值、检测限及基质影响仍需结合实验判断。'
+    text=text.replace(marker,addition+'\n\n'+marker,1)
+    marker='# 十、参考文献'
+    addition='后续可优先补充缺失的感官标签及高等级样本，并在不同批次和酒厂数据上检验评分模型。对迁移候选，可依次核实化合物测量单位、检测限与基质阈值，再结合小规模工艺试验和盲评检验风格及缺陷变化。上述流程也可用于具有化学测量和感官记录的其他产品，应用时需要重新建立字段映射并验证数据尺度。'
+    text=text.replace(marker,addition+'\n\n'+marker,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
@@ -774,11 +785,13 @@ L_{mk}\delta\leq 0.
         # Keep the table header with its caption and the first data row.
         for p in table.rows[0].cells[0].paragraphs:p.paragraph_format.keep_with_next=True
     for index,shape in enumerate(doc.inline_shapes,1):
-        target_width={5:Cm(9.5),6:Cm(14.5),9:Cm(11.5)}.get(index)
+        target_width={5:Cm(9.5),6:Cm(14.5),9:Cm(11.5),10:Cm(13.5)}.get(index)
         if target_width and shape.width>target_width:
             ratio=target_width/shape.width;shape.width=target_width;shape.height=int(shape.height*ratio)
         if shape.width>Cm(15.8):
             ratio=Cm(15.8)/shape.width;shape.width=Cm(15.8);shape.height=int(shape.height*ratio)
+    for p in doc.paragraphs:
+        if p.text.strip()=='十、参考文献':p.paragraph_format.page_break_before=True
     # Remove inherited page borders, including double rules from older templates.
     for e in list(doc._element.xpath('.//w:pgBorders|.//w:pBdr')):e.getparent().remove(e)
     # 首页身份信息遵循官方模板的封闭网格，不属于正文数据三线表。

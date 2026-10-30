@@ -16,22 +16,17 @@ def main():
     configure()
     plt.rcParams.update({'font.family': ['Times New Roman', 'SimSun'], 'font.size': 9,
                          'svg.hashsalt': 'competitive-dot-v1'})
-    fig, axes = plt.subplots(1, 2, figsize=(8.6, 3.3), sharey=True,
-                             gridspec_kw={'width_ratios': [1.1, 1]}, layout='constrained')
-    y = np.arange(4)
+    fig, ax = plt.subplots(figsize=(7.4, 3.9), layout='constrained')
     labels = ['旧主候选', '零代价', '1个百分点', '3个百分点']
     colors = ['#C94F4F', '#D8AD37', '#3076B5', '#38866A']
-    for ax, field, scale, xlabel, fmt, limit in [
-        (axes[0], 'latent_distance_reduction', 100, '潜空间距离下降 / %', '.2f', 67),
-        (axes[1], 'tripel_score', 1, '冻结判别器 Tripel 平均分数', '.4f', .107)]:
-        values = table[field].to_numpy() * scale
-        ax.hlines(y, 0, values, color='#DCE3E7', lw=1.0)
-        ax.scatter(values, y, c=colors, s=50, zorder=3)
-        for row, value in enumerate(values):
-            ax.text(value + limit*.018, row, format(value, fmt), va='center', fontsize=9)
-        ax.set_xlim(0, limit); ax.set_xlabel(xlabel); ax.set_yticks(y, labels)
-        ax.grid(axis='x', alpha=.35); ax.tick_params(axis='y', length=0)
-    axes[0].invert_yaxis()
+    x=table['latent_distance_reduction'].to_numpy()*100
+    y=table['tripel_score'].to_numpy()
+    for i,(xi,yi,label) in enumerate(zip(x,y,labels)):
+        ax.scatter(xi,yi,color=colors[i],marker=['o','s','D','^'][i],s=65,zorder=3)
+        ax.annotate(f'{label}  ({xi:.2f}%, {yi:.4f})',(xi,yi),xytext=[(-115,-16),(-115,8),(8,8),(8,8)][i],textcoords='offset points',fontsize=8.5)
+    ax.set_xlim(48.5,54.5);ax.set_ylim(.048,.092)
+    ax.set_xlabel('潜空间距离下降幅度 / %');ax.set_ylabel('Tripel 平均判别分数')
+    ax.grid(alpha=.3)
     out = folder / '图像/风格迁移取舍'
     fig.savefig(out.with_suffix('.png'), dpi=320, bbox_inches='tight', facecolor='white')
     fig.savefig(out.with_suffix('.svg'), bbox_inches='tight', metadata={'Date': None}, facecolor='white')

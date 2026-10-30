@@ -15,11 +15,11 @@ def 绘制等级准确率():
     fig,ax=plt.subplots(figsize=(6.8,3.5),layout='constrained')
     grade=grades.observed_panel_grade_0_6.to_numpy()
     values=100*grades.grade_accuracy.to_numpy()
-    bars=ax.barh(grade,values,height=.58,color='#3477B6',zorder=3)
+    bars=ax.bar(grade,values,width=.58,color='#3477B6',zorder=3)
     for bar,value in zip(bars,values):
-        ax.annotate(f'{value:.1f}%',(value,bar.get_y()+bar.get_height()/2),xytext=(6,0),textcoords='offset points',va='center',fontsize=10)
-    ax.set(yticks=grade,yticklabels=[f'{x}级' for x in grade],xlabel='等级准确率 / %',ylabel='真实品评均分等级',xlim=(0,100))
-    ax.invert_yaxis();ax.grid(axis='x',alpha=.32);ax.tick_params(axis='y',length=0)
+        ax.annotate(f'{value:.1f}%',(bar.get_x()+bar.get_width()/2,value),xytext=(0,4),textcoords='offset points',ha='center',fontsize=10)
+    ax.set(xticks=grade,xticklabels=[f'{x}级' for x in grade],ylabel='等级准确率 / %',xlabel='真实品评均分等级',ylim=(0,80))
+    ax.grid(axis='y',alpha=.32);ax.tick_params(axis='x',length=0)
     save_figure(fig,out,'原量表主误差与逐档命中')
 
 def main():

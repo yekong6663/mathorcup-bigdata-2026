@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "pages": 29,
-  "body_pages": 27,
+  "pages": 30,
+  "body_pages": 28,
   "abstract_and_keywords_only_page1": true,
   "first_page_bottom_pt": 767.85693359375,
   "first_page_usable_height_fill": 0.9761934572323266,
@@ -122,7 +122,7 @@
   "captions_centered": 31,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 216,
+  "prose_paragraphs_with_two_character_indent": 219,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
   "figures": 14,
@@ -144,9 +144,9 @@
     "八、问题三的建模与求解": {
       "physical_pages": [
         22,
-        28
+        29
       ],
-      "equivalent_text_area_pages": 6.628177710129984
+      "equivalent_text_area_pages": 6.864080577006267
     }
   },
   "preview_images_generated": false,
@@ -158,7 +158,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "fbc12abcff5a3f5135e367d095678fecd45b6ab3ebde794fada92dd8c5a03ad6",
-    "A2603529_排版修订稿.pdf": "9fcf318112310e7ac11989b312a6f575ec48b2f652c6a0097b1127969cb41ce0"
+    "A2603529_排版修订稿.docx": "e073f77d69e6daa048c6ec8858b4a788192e28d1f219e0ff89566caef0a8507b",
+    "A2603529_排版修订稿.pdf": "458938ca4f0497e1c7c1118dfce30aac025230561eff4ff4f10bc627ae5f4aa7"
   }
 }

@@ -75,7 +75,11 @@ def importance(path):
         (axes[0],overlap_counts,['0','1','2','3'],'两种排名的共同成分数'),
         (axes[1],rho_counts,labels,'Spearman排序相关区间')]:
         y=np.arange(len(counts))
-        ax.barh(y,counts,height=.58,color=COLORS['primary'],zorder=3)
+        from matplotlib.colors import LinearSegmentedColormap
+        cmap=LinearSegmentedColormap.from_list('bluegreen',['#346AAB','#4CBDA3'])
+        for yi,value in zip(y,counts):
+            if value:
+                ax.imshow(np.linspace(0,1,256)[None,:],extent=(0,value,yi-.29,yi+.29),cmap=cmap,aspect='auto',zorder=3,interpolation='bilinear')
         for yi,value in zip(y,counts):ax.annotate(str(value),(value,yi),xytext=(6,0),textcoords='offset points',va='center',fontsize=8.5)
         ax.set_yticks(y,categories);ax.invert_yaxis();ax.set_xlabel('感官目标数');ax.set_ylabel(ylabel)
         ax.set_xlim(0,max(counts)*1.3+1);ax.grid(axis='x',alpha=.35);ax.tick_params(axis='y',length=0)
