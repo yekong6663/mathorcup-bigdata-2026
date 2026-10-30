@@ -19,7 +19,7 @@
     "十、模型的评价、改进与推广",
     "参考文献"
   ],
-  "tables": 18,
+  "tables": 20,
   "table_details": [
     {
       "chapter": "四、符号说明",
@@ -110,6 +110,16 @@
       "chapter": "八、问题三的建模与求解",
       "columns": 5,
       "width_twips": 9072
+    },
+    {
+      "chapter": "八、问题三的建模与求解",
+      "columns": 3,
+      "width_twips": 9072
+    },
+    {
+      "chapter": "八、问题三的建模与求解",
+      "columns": 4,
+      "width_twips": 9072
     }
   ],
   "native_symbol_rows": 17,
@@ -120,10 +130,10 @@
     "j"
   ],
   "data_dictionary_prose_records": 2,
-  "captions_centered": 31,
+  "captions_centered": 33,
   "caption_font_pt": 9.5,
   "body_font_pt": 10.5,
-  "prose_paragraphs_with_two_character_indent": 240,
+  "prose_paragraphs_with_two_character_indent": 242,
   "table_text_horizontal_and_vertical_center": true,
   "analysis_mindmaps": 1,
   "figures": 14,
@@ -147,14 +157,14 @@
         22,
         29
       ],
-      "equivalent_text_area_pages": 6.517309025354859
+      "equivalent_text_area_pages": 6.866084665009628
     },
     "九、结论与建议": {
       "physical_pages": [
         29,
         29
       ],
-      "equivalent_text_area_pages": 0.35701151532153197
+      "equivalent_text_area_pages": 0.3569703009651903
     }
   },
   "preview_images_generated": false,
@@ -166,7 +176,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "0b2ce32614bf4db2acf312a36afa2b5a7e253f6474cfa9b8db3bfeb445846cd2",
-    "A2603529_排版修订稿.pdf": "63a7fa153608f14879828d2e61b2e006d5a7e2d2efc62dbc02a70f20d8ed8b51"
+    "A2603529_排版修订稿.docx": "b579b5480d78b43ec9aa16d2592fd9c2b47b3134dadc2e2fdcd43b2776f05a69",
+    "A2603529_排版修订稿.pdf": "ab7806d53d14e7d51b4ae8721fe4ac8987cb9b984760be1720f71cfa1d11658f"
   }
 }

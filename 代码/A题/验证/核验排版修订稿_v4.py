@@ -153,7 +153,7 @@ def main():
             if end-start>250:horizontal.append(end-start)
     assert horizontal and min(horizontal)>440,('窄表线',min(horizontal) if horizontal else None)
     figure_captions=[t for t in captions if t.startswith('图')]
-    assert len(figure_captions)==14 and table_count==18
+    assert len(figure_captions)==14 and table_count==20
     manuscript=(ROOT/'文档/04_写作与图表/论文排版内容_v4.md').read_text('utf8')
     dictionary=manuscript.split('## 5.1 数据字典',1)[1].split('## 5.2 缺失与异常',1)[0]
     records=[p for p in dictionary.split('\n\n') if p.strip()]

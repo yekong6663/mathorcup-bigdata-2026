@@ -467,6 +467,55 @@
         "较原方案余量提高",
         "模型约束通过"
       ]
+    },
+    {
+      "longest_content_widths_pt": [
+        112.5,
+        44.0,
+        48.8
+      ],
+      "assigned_widths_pt": [
+        248.55,
+        97.2,
+        107.85
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 19,
+      "headers": [
+        "指标",
+        "原预算",
+        "1.5倍预算"
+      ]
+    },
+    {
+      "longest_content_widths_pt": [
+        120.1,
+        84.8,
+        36.8,
+        122.0
+      ],
+      "assigned_widths_pt": [
+        149.75,
+        105.75,
+        45.85,
+        152.25
+      ],
+      "all_columns_single_line_fit_possible": true,
+      "predicted_wrapped_cells": 0,
+      "unchanged_font_pt": 9.5,
+      "cell_padding_each_side_pt": 2,
+      "measurement_safety_pt": 4,
+      "table": 20,
+      "headers": [
+        "缺陷项",
+        "条件性非恶化依据",
+        "待核实",
+        "主要条件或缺口"
+      ]
     }
   ],
   "table_width_twips": 9072,
