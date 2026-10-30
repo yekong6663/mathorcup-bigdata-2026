@@ -15,8 +15,11 @@ def 绘制等级准确率():
     fig,ax=plt.subplots(figsize=(6.8,3.5),layout='constrained')
     grade=grades.observed_panel_grade_0_6.to_numpy()
     values=100*grades.grade_accuracy.to_numpy()
-    bars=ax.bar(grade,values,width=.58,color='#3477B6',zorder=3)
+    from matplotlib.colors import LinearSegmentedColormap
+    cmap=LinearSegmentedColormap.from_list('bluegreen',['#285EA8','#159DA5'])
+    bars=ax.bar(grade,values,width=.58,color='none',zorder=3)
     for bar,value in zip(bars,values):
+        ax.imshow(np.linspace(0,1,256)[:,None],extent=(bar.get_x(),bar.get_x()+bar.get_width(),0,value),origin='lower',cmap=cmap,aspect='auto',zorder=3,interpolation='bilinear')
         ax.annotate(f'{value:.1f}%',(bar.get_x()+bar.get_width()/2,value),xytext=(0,4),textcoords='offset points',ha='center',fontsize=10)
     ax.set(xticks=grade,xticklabels=[f'{x}级' for x in grade],ylabel='等级准确率 / %',xlabel='真实品评均分等级',ylim=(0,80))
     ax.grid(axis='y',alpha=.32);ax.tick_params(axis='x',length=0)
