@@ -3,7 +3,7 @@
   "source_sha256": "6b833e9a0abf973e3a3f6db71da67d8e71f0200eee9ab5103b272f43c87a76a8",
   "markdown": "文档/04_写作与图表/论文排版内容_v4.md",
   "target": "结果/A题/05_论文交付/排版修订_v4/A2603529_排版修订稿.docx",
-  "abstract_characters": 691,
+  "abstract_characters": 860,
   "tables": 19,
   "images": 14,
   "body_font_pt": 10.5,
@@ -19,7 +19,7 @@
   "data_dictionary_prose_sha256": "2e3473e7b8170f34987ee8d76a85027153e46973a928139e6a47dde9be20c291",
   "table_width_allocator_sha256": "156212d7b4b7148c9be390f104e6bacee07756346e7fe65da6abc379ab028357",
   "final_artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "1ef9f4d056f017e1c5e7e817b8ecd4e653b1cbae247290f240975e6c15ec42d8",
-    "A2603529_排版修订稿.pdf": "a8cb4041527d15f0daca42a3fb26efb0bc4eaf1d082628c54408b6e86d568269"
+    "A2603529_排版修订稿.docx": "0b2ce32614bf4db2acf312a36afa2b5a7e253f6474cfa9b8db3bfeb445846cd2",
+    "A2603529_排版修订稿.pdf": "63a7fa153608f14879828d2e61b2e006d5a7e2d2efc62dbc02a70f20d8ed8b51"
   }
 }
