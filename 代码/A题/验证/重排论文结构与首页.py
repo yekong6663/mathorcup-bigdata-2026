@@ -815,7 +815,7 @@ L_{mk}\delta\leq 0.
     for heading,note in ai_notes:
         assert text.count(heading)==1,heading
         text=text.replace(heading,heading+'\n\n'+note,1)
-    text += '''\n\n[11] Codex，具体模型及使用日期待核实，OpenAI。\n\n[12] DeepSeek，具体版本及使用日期待核实，深度求索。\n\n## 人工智能工具使用声明\n\n本文使用Codex和DeepSeek辅助建模思路讨论、代码编写、数据分析、图表制作和文字整理；AI辅助内容在相应位置注明。工具版本、使用日期、关键交互及队员具体工作以支撑材料中的核实记录为准。\n'''
+    text += '''\n\n[11] Codex，模型待核实，OpenAI，2026-10-25、2026-10-27、2026-10-29。\n\n[12] DeepSeek，版本待核实，深度求索，2026-10-25、2026-10-27、2026-10-29。\n\n## 人工智能工具使用声明\n\n本文使用Codex和DeepSeek辅助建模思路讨论、代码编写、数据分析、图表制作和文字整理；AI辅助内容在相应位置注明。工具版本、关键交互及队员具体工作以支撑材料中的核实记录为准。\n'''
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_排版修订稿.docx'
