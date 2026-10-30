@@ -306,7 +306,7 @@ def main():
     middle=clean_middle(old[old.index('# 4 数据处理'):old.index('# 7 第三问')])
     references=old[old.index('# 参考文献'):old.index('# 附录A')].replace('# 参考文献','# 十、参考文献')
     references=re.sub(r'\n注：数据集发布日期.*','',references,flags=re.S)
-    front=FRONT.replace('OVERVIEW_DIAGRAM',(OUT/'思维导图/A题整体思维导图.png').as_posix())
+    front=FRONT.replace('OVERVIEW_DIAGRAM',(OUT/'思维导图/论文对应版/A题整体思维导图.png').as_posix())
     # Figure 1 is the unified overview; quantitative figures follow as 2—6.
     middle=re.sub(r'图\s*([1-5])(?!\d)',lambda m:'图'+str(int(m[1])+1),middle)
     abstract_markdown='\n\n'.join(ABSTRACT)
@@ -762,6 +762,13 @@ L_{mk}\delta\leq 0.
     marker='![图7]'
     assert marker in text
     text=text.replace(marker,analysis+'\n\n'+marker,1)
+    text=text.replace('围绕商用啤酒的化学测量与品评数据，\n','围绕商用啤酒的化学测量与品评数据，本文研究以下三个问题。\n',1)
+    text=text.replace('低值分位遮蔽10%和20%','低值遮蔽分位参数$q=0.10$和$q=0.20$',1)
+    text=text.replace('袋外MAE最大差为0.005194分','袋外MAE最大差为0.005194',1)
+    text=text.replace('其中，$t^*$为第一阶段可达到的最大最小竞争余量；','其中，$t^*$为第一阶段最大最小竞争余量的理论最优值；实际计算使用SLSQP得到的数值解，其结果未提供全局最优证书；',1)
+    marker='这​​一比较衡量生成谱的预测画像均值与同风格真实留出酒款品评均值的差异。'.replace('\u200b','')
+    assert marker in text
+    text=text.replace(marker,marker+'Kriek的六折画像均值误差均未优于训练侧真实均值参照，画像结果需结合这一对照解释。',1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
