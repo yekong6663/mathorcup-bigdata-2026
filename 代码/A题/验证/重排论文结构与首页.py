@@ -655,6 +655,8 @@ L_{mk}\delta\leq 0.
     text=text.replace(marker,addition+'\n\n'+marker,1)
     extra='在成分解释方面，可围绕入选频率较高且具有风味描述支持的候选，设计分浓度梯度的单体及组合试验，并将测量浓度与感官阈值统一到相同单位。对存在相关关系的成分，应同时考察共同变化对预测的影响，逐步区分统计关联与干预响应。生成模型则可在新增同风格样本后重新比较边缘分布、联合结构及感官画像，以检验现有方法在不同样本组成下的表现。'
     text=text.replace(marker,extra+'\n\n'+marker,1)
+    text=text.replace('固定Ridge标准化响应目标MAE改善、R²>0、频率≥0.6、符号一致率≥0.9、同规格折外置换平均误差增量>0且正增量折比例≥0.7','固定Ridge目标MAE改善、R²>0；频率≥0.6、符号一致率≥0.9；同规格折外置换平均误差增量>0、正增量折比例≥0.7')
+    text=text.replace('未达较充分，且固定Ridge标准化响应目标MAE改善、频率≥0.3、同规格置换平均误差增量>0','未达较充分，且固定Ridge目标MAE改善；频率≥0.3、同规格置换平均误差增量>0')
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
