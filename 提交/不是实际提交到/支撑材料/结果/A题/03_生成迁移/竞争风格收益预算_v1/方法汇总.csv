@@ -1,3 +1,0 @@
-﻿epsilon,units,unique_beers,hard_pass,geometric_improved,geometric_gain_mean,distance_reduction_mean,distance_loss_mean,cost_mean,tripel_score_mean,baseline_tripel_score_mean,margin_mean,margin_improved,margin_worse,tripel_classes,baseline_tripel_classes,target_support,solver_failed,accepted_for_full_display
-0.01,22,11,22,22,0.016314809359957348,0.5169265233143573,0.009999988237614412,0.036275019801088076,0.07088816463753465,0.054144162993686164,-0.5562263198064771,20,2,2,2,18,0,True
-0.03,22,11,22,22,0.028063281011333294,0.4969265354184998,0.029999976133471842,0.03627501980109576,0.08416479642346981,0.054144162993686164,-0.5049099756599476,21,1,2,2,18,0,True

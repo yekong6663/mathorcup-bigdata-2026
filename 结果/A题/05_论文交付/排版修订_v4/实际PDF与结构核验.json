@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "pages": 34,
+  "pages": 53,
   "body_pages": 29,
   "abstract_and_keywords_only_page1": true,
   "first_page_bottom_pt": 713.3809204101562,
@@ -177,7 +177,7 @@
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_引用修订稿.docx": "707e7a492efc709806ef3224f787e614adf3a0b71e75af875d95303a2df6d729",
-    "A2603529_引用修订稿.pdf": "9fec732afe03cdfcfc75bd9d7ed0bd48f5c52d6bcf6f52a361402af477b13e00"
+    "A2603529_引用修订稿.docx": "19f47194c992e6b7d03c1274cf61da8951960dd7be0f6788abddcd54a9bb1e60",
+    "A2603529_引用修订稿.pdf": "60be65bc98dab3d5b5fd9871163d7ca7bd89d878c4ffcf567ff45d5abc39d27d"
   }
 }

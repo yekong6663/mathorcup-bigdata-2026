@@ -826,22 +826,19 @@ L_{mk}\delta\leq 0.
         assert text.count(ending)==1,ending
         text=text.replace(ending,ending+'[11]',1)
     text += '''\n\n[11] Codex，6-Astra，OpenAI，2026-10-25、2026-10-27、2026-10-29、2026-10-30。\n\n[12] DeepSeek，DeepSeek-V4.1-Flash，深度求索，2026-10-25、2026-10-27、2026-10-29。\n'''
-    # 附件选取真实源码中的完整函数；片段用于阅读，完整代码见支撑材料。
-    import ast
+    # 附件直接收录核心源码全文，其余依赖及配置保留在支撑材料。
     appendix_specs=[
-        ('附件1　缺失情景构造','评分预测/缺失与尾部模型.py',['rules','scenarios']),
-        ('附件2　候选筛选与稳定性','图解释/关键因素.py',['top_three','jaccard']),
-        ('附件3　生成谱酸类关系修正','生成迁移/最小改动酸类修正.py',['minimally_repair']),
-        ('附件4　竞争风格约束迁移','生成迁移/竞争风格约束迁移.py',['solve']),
+        ('附件1　缺失增强与评分模型','评分预测/缺失与尾部模型.py'),
+        ('附件2　化合物关联网络','图解释/身份与图.py'),
+        ('附件3　候选筛选与稳定性','图解释/关键因素.py'),
+        ('附件4　风格条件生成','生成迁移/条件边缘生成.py'),
+        ('附件5　生成谱酸类关系修正','生成迁移/最小改动酸类修正.py'),
+        ('附件6　竞争风格约束迁移','生成迁移/竞争风格约束迁移.py'),
     ]
-    text+='\n\n# 附件\n\n以下摘录三问建模中具有代表性的核心函数。片段依赖项目中的其他函数、配置和数据；完整代码、环境说明与结果见支撑材料。\n'
-    for label,relative,names in appendix_specs:
+    text+='\n\n# 附件\n\n以下给出三问的核心程序，相关依赖、配置和结果见支撑材料。\n'
+    for label,relative in appendix_specs:
         source=(ROOT/'代码/A题'/relative).read_text(encoding='utf8')
-        tree=ast.parse(source)
-        functions={node.name:ast.get_source_segment(source,node) for node in tree.body if isinstance(node,(ast.FunctionDef,ast.AsyncFunctionDef))}
-        assert all(name in functions for name in names),(relative,names)
-        code='\n\n'.join(functions[name] for name in names)
-        text+='\n## '+label+'\n\n代码来源：`代码/A题/'+relative+'`。\n\n```python\n'+code+'\n```\n'
+        text+='\n### '+label+'\n\n```python\n'+source.rstrip()+'\n```\n'
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
     target=OUT/'A2603529_引用修订稿.docx'

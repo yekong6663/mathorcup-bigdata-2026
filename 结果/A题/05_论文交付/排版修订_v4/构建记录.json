@@ -10,7 +10,7 @@
   "caption_font_pt": 9.5,
   "table_width_twips": 9072,
   "status": "verified_after_actual_Word_render",
-  "pdf_pages": 34,
+  "pdf_pages": 53,
   "body_pages": 29,
   "preview_images_generated": false,
   "extension_sha256": "9ab81ad667ed1988a145b388d5379a165df1713015ebe2bd2ac2cc3899ed7333",
@@ -19,7 +19,7 @@
   "data_dictionary_prose_sha256": "2e3473e7b8170f34987ee8d76a85027153e46973a928139e6a47dde9be20c291",
   "table_width_allocator_sha256": "156212d7b4b7148c9be390f104e6bacee07756346e7fe65da6abc379ab028357",
   "final_artifacts_sha256": {
-    "A2603529_引用修订稿.docx": "707e7a492efc709806ef3224f787e614adf3a0b71e75af875d95303a2df6d729",
-    "A2603529_引用修订稿.pdf": "9fec732afe03cdfcfc75bd9d7ed0bd48f5c52d6bcf6f52a361402af477b13e00"
+    "A2603529_引用修订稿.docx": "19f47194c992e6b7d03c1274cf61da8951960dd7be0f6788abddcd54a9bb1e60",
+    "A2603529_引用修订稿.pdf": "60be65bc98dab3d5b5fd9871163d7ca7bd89d878c4ffcf567ff45d5abc39d27d"
   }
 }
