@@ -24,7 +24,7 @@ def main():
     body=root.find('w:body',NS)
     expected=['一、问题重述','二、问题分析','三、模型假设','四、符号说明','五、数据预处理',
         '六、问题一的建模与求解','七、问题二的建模与求解','八、问题三的建模与求解',
-        '九、模型的评价、改进与推广','十、参考文献']
+        '九、结论与建议','十、模型的评价、改进与推广','参考文献']
     heads=[];chapter='';table_count=0;captions=[];symbols=None;table_details=[];indented=0;analysis_drawings=0
     for e in body:
         if e.tag==W+'p':
@@ -54,7 +54,7 @@ def main():
                 for edge in ['top','bottom','left','right','insideH','insideV']:
                     assert borders.find('w:'+edge,NS).get(W+'val')=='single'
                 continue
-            assert chapter not in [expected[k] for k in [0,1,2,8,9]],chapter
+            assert chapter not in [expected[k] for k in [0,1,2,8,9,10]],chapter
             table_count+=1;pr=e.find('w:tblPr',NS);width=pr.find('w:tblW',NS)
             assert (width.get(W+'type')=='pct' and int(width.get(W+'w'))==5000) or (width.get(W+'type')=='dxa' and abs(int(width.get(W+'w'))-9072)<5)
             cols=e.findall('w:tblGrid/w:gridCol',NS)
@@ -163,7 +163,7 @@ def main():
     positions={}
     for i in range(2,len(d)):
         for label in ['六、问题一的建模与求解','七、问题二的建模与求解',
-                      '八、问题三的建模与求解','九、模型的评价、改进与推广']:
+                      '八、问题三的建模与求解','九、结论与建议','十、模型的评价、改进与推广']:
             found=d[i].search_for(label)
             if found and label not in positions:positions[label]=(i,found[0].y0)
     chapter_spans={}
@@ -171,7 +171,7 @@ def main():
     for left,right in zip(labels,labels[1:]):
         start,y0=positions[left];stop,y1=positions[right]
         equivalent=(stop-start)+(y1-y0)/(d[start].rect.height-113.4)
-        assert equivalent>=2,(left,equivalent)
+        if left.startswith(('六、','七、','八、')):assert equivalent>=2,(left,equivalent)
         chapter_spans[left]={'physical_pages':[start+1,stop+1],
                             'equivalent_text_area_pages':equivalent}
     # 用户要求停止生成核验预览；保留上面的实际PDF与结构检查。

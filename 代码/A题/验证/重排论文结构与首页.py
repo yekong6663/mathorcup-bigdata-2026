@@ -679,6 +679,21 @@ L_{mk}\delta\leq 0.
 
 '''+text[b:]
     text=text.replace('候选名单可为感官属性的成分解释提供线索，其中作用方向及单体效应仍需进一步验证。','候选名单可为感官属性的成分解释提供线索。',1)
+    for heading in ['### 7.1.1 相关关系与网络构建','### 7.2.1 化合物候选的筛选方法','### 7.3.1 稳定性与置换对照的计算']:
+        assert heading in text
+        text=text.replace(heading+'\n\n','',1)
+    old='# 九、模型的评价、改进与推广'
+    conclusion='''# 九、结论与建议
+
+针对缺失条件下的感官评分，PLS参照模型在45项主要属性上的折外平均绝对误差为0.456458分。缺失增强将低值$q=0.20$情景的误差由0.523288分降至0.457346分，4—6级精确命中率由13.46%提高至20.88%；5、6级的识别仍较弱，建议补充高等级品评及两项乙醛标签。
+
+化合物关联分析构建了231个节点、266条边的网络，并为50项感官属性筛选出150条候选关系。重采样集合两两平均Jaccard为0.190774，反映候选成员随样本变化。建议优先结合高频候选、化学描述和浓度信息设计后续验证。
+
+风格生成得到三种风格各700条候选谱及相应预测画像。迁移方案在22个源酒—划分评价单位上满足固定六模型的缺陷预测约束，潜空间目标距离平均下降51.69%；22类判别中有2个单位以Tripel胜出。化学缺陷核查的110项记录中，66项具有条件性依据、44项待核实。建议结合浓度检测、工艺试验和感官评价，进一步检验候选谱的实际表现。
+
+# 十、模型的评价、改进与推广'''
+    assert old in text
+    text=text.replace(old,conclusion,1).replace('## 9.1 模型评价','## 10.1 模型评价',1).replace('## 9.2 改进与推广','## 10.2 改进与推广',1).replace('# 十、参考文献','# 参考文献',1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
@@ -833,7 +848,7 @@ L_{mk}\delta\leq 0.
         if shape.width>Cm(15.8):
             ratio=Cm(15.8)/shape.width;shape.width=Cm(15.8);shape.height=int(shape.height*ratio)
     for p in doc.paragraphs:
-        if p.text.strip()=='十、参考文献':p.paragraph_format.page_break_before=True
+        if p.text.strip()=='参考文献':p.paragraph_format.page_break_before=True
     # Remove inherited page borders, including double rules from older templates.
     for e in list(doc._element.xpath('.//w:pgBorders|.//w:pBdr')):e.getparent().remove(e)
     # 首页身份信息遵循官方模板的封闭网格，不属于正文数据三线表。
