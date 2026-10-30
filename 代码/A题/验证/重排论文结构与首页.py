@@ -749,6 +749,12 @@ L_{mk}\delta\leq 0.
     for heading,intro in introductions:
         assert text.count(heading)==1
         text=text.replace(heading,heading+'\n\n'+intro,1)
+    explanation='将各感官维度两轮评价的平均绝对误差与训练侧中位数基线比较，50个维度中有40个误差降低、10个误差上升。图中蓝色表示误差降低，红色斜纹表示误差上升，误差变化幅度随感官属性而异。总体来看，化学测量信息改善了多数属性的预测，但部分属性仍未优于基线，因此需要结合逐维误差使用预测结果。'
+    assert explanation in text
+    text=text.replace(explanation,'',1)
+    marker='![图6]'
+    assert marker in text
+    text=text.replace(marker,explanation+'\n\n'+marker,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
