@@ -170,13 +170,13 @@
   "preview_images_generated": false,
   "abstract_bold_phrases": 14,
   "abstract_bold_characters": 125,
-  "abstract_bold_fraction": 0.14534883720930233,
+  "abstract_bold_fraction": 0.14602803738317757,
   "official_cover_separator": 1,
   "forbidden_phrases": 0,
   "horizontal_table_rule_min_pt": 453.6659927368164,
   "horizontal_table_rule_max_pt": 453.6760025024414,
   "artifacts_sha256": {
-    "A2603529_排版修订稿.docx": "b579b5480d78b43ec9aa16d2592fd9c2b47b3134dadc2e2fdcd43b2776f05a69",
-    "A2603529_排版修订稿.pdf": "ab7806d53d14e7d51b4ae8721fe4ac8987cb9b984760be1720f71cfa1d11658f"
+    "A2603529_排版修订稿.docx": "cf6d1254fbb2134a4b05e4d478a980334c76548139cd134c06cd53eec600cb9c",
+    "A2603529_排版修订稿.pdf": "a1de42b3d63569c7b881d27f7063408f79973f2494f502b60660fbb13a5c6dac"
   }
 }
