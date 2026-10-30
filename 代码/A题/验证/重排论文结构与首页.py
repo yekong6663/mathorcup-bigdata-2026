@@ -663,6 +663,11 @@ L_{mk}\delta\leq 0.
     image_marker='![重要性一致图]'
     assert image_marker in text
     text=text.replace(image_marker,explanation+'\n\n'+image_marker,1)
+    for heading,intro in [
+        ('## 7.4 化学合理性的量化与反例','回归排序与重采样结果反映了化学字段和感官属性之间的统计关系。为考察这些候选是否具有相应的风味或来源依据，本文逐条整理化合物描述及相关资料，并按证据与目标属性的对应程度分类。'),
+        ('## 7.5 候选解释的依据','候选排序、抽样频率和置换结果分别来自不同的计算过程，各自回答的问题也不同。为使候选解释与证据相对应，本文对三类结果的适用范围进行比较。')]:
+        assert text.count(heading)==1
+        text=text.replace(heading,heading+'\n\n'+intro,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
