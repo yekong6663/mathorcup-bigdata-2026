@@ -657,6 +657,12 @@ L_{mk}\delta\leq 0.
     text=text.replace(marker,extra+'\n\n'+marker,1)
     text=text.replace('固定Ridge标准化响应目标MAE改善、R²>0、频率≥0.6、符号一致率≥0.9、同规格折外置换平均误差增量>0且正增量折比例≥0.7','固定Ridge目标MAE改善、R²>0；频率≥0.6、符号一致率≥0.9；同规格折外置换平均误差增量>0、正增量折比例≥0.7')
     text=text.replace('未达较充分，且固定Ridge标准化响应目标MAE改善、频率≥0.3、同规格置换平均误差增量>0','未达较充分，且固定Ridge目标MAE改善；频率≥0.3、同规格置换平均误差增量>0')
+    explanation='左侧统计系数与置换两种方法前三项候选的共同成分数，50个目标中分别有1、8、28和13个目标共享0、1、2和3项。右侧字段排序Spearman中位数为0.628，集合Jaccard中位数为0.50。两种解释方法具有部分一致性，为候选提供交叉参照；仍有目标对重要性定义较敏感。该比较补充了方法依赖性的判断，其结果与重采样稳定性共同决定候选解释的可信程度。'
+    assert explanation in text
+    text=text.replace(explanation,'',1)
+    image_marker='![重要性一致图]'
+    assert image_marker in text
+    text=text.replace(image_marker,explanation+'\n\n'+image_marker,1)
     text=text.replace('[1,5]','[1][5]')
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
