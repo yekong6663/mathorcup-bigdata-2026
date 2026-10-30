@@ -16,7 +16,7 @@ def text(e):return ''.join(e.xpath('.//w:t/text()',namespaces=NS))
 
 
 def main():
-    docx=OUT/'A2603529_排版修订稿.docx';pdf=OUT/'A2603529_排版修订稿.pdf'
+    docx=OUT/'A2603529_引用修订稿.docx';pdf=OUT/'A2603529_引用修订稿.pdf'
     with ZipFile(docx) as z:
         root=E.fromstring(z.read('word/document.xml'))
         styles=E.fromstring(z.read('word/styles.xml'))

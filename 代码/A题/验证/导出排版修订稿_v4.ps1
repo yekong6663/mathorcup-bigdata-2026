@@ -2,7 +2,7 @@
 $ErrorActionPreference='Stop'
 $repoRoot=(Resolve-Path (Join-Path $PSScriptRoot '../../..')).Path
 $folder=Join-Path $repoRoot '结果/A题/05_论文交付/排版修订_v4'
-$docPath=Join-Path $folder 'A2603529_排版修订稿.docx'
+$docPath=Join-Path $folder 'A2603529_引用修订稿.docx'
 $pdfPath=[IO.Path]::ChangeExtension($docPath,'.pdf')
 $word=New-Object -ComObject Word.Application
 $word.Visible=$false

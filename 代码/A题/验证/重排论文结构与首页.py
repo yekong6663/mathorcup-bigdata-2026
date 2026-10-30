@@ -814,18 +814,21 @@ L_{mk}\delta\leq 0.
     ]
     for heading,note in ai_notes:
         assert text.count(heading)==1,heading
-        text=text.replace(heading,heading+'\n\n'+note,1)
+        start=text.index(heading)+len(heading)
+        end=text.index('\n\n',start+2)
+        citation='[11][12]' if '[12]' in note else '[11]'
+        text=text[:end]+citation+text[end:]
     for ending in [
         '上述结果体现了所考察数据及模拟缺失条件下的预测表现。',
         '结合入选频率与化学描述，候选名单可为感官属性的成分解释提供线索。',
         '由此得到的是向目标风格统计特征接近的候选谱，其实际风格与缺陷水平仍需通过实测确认。',
     ]:
         assert text.count(ending)==1,ending
-        text=text.replace(ending,ending+'（本段结论整理与文字优化使用Codex辅助[11]。）',1)
-    text += '''\n\n[11] Codex，6-Astra（另有GPT-6会话），OpenAI，2026-10-25、2026-10-27、2026-10-29、2026-10-30。\n\n[12] DeepSeek，DeepSeek-V4.1-Flash，深度求索，2026-10-25、2026-10-27、2026-10-29。\n'''
+        text=text.replace(ending,ending+'[11]',1)
+    text += '''\n\n[11] Codex，6-Astra，OpenAI，2026-10-25、2026-10-27、2026-10-29、2026-10-30。\n\n[12] DeepSeek，DeepSeek-V4.1-Flash，深度求索，2026-10-25、2026-10-27、2026-10-29。\n'''
     MD.write_text(text,encoding='utf8')
     template=ROOT/'结果/A题/05_论文交付/题名修订_v3/A2603529_题名修订稿.docx'
-    target=OUT/'A2603529_排版修订稿.docx'
+    target=OUT/'A2603529_引用修订稿.docx'
     pandoc=ROOT/'代码/.conda/envs/mathorcup2026-docs/Library/bin/pandoc.exe'
     subprocess.run([str(pandoc),str(MD),'-f','markdown+tex_math_single_backslash-implicit_figures','--reference-doc',str(template),'-o',str(target)],check=True)
     doc=Document(target)
