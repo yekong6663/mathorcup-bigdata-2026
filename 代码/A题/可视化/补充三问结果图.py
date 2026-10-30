@@ -76,7 +76,7 @@ def importance(path):
         (axes[1],rho_counts,labels,'Spearman排序相关区间')]:
         y=np.arange(len(counts))
         from matplotlib.colors import LinearSegmentedColormap
-        cmap=LinearSegmentedColormap.from_list('bluegreen',['#346AAB','#4CBDA3'])
+        cmap=LinearSegmentedColormap.from_list('bluegreen',['#285EA8','#159DA5'])
         for yi,value in zip(y,counts):
             if value:
                 ax.imshow(np.linspace(0,1,256)[None,:],extent=(0,value,yi-.29,yi+.29),cmap=cmap,aspect='auto',zorder=3,interpolation='bilinear')
