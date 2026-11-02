@@ -1,0 +1,131 @@
+{
+  "date": "2026-10-30",
+  "diagram_count": 1,
+  "style": "black_white_rectangular_boxes",
+  "embedded_title": false,
+  "nodes": [
+    {
+      "label": "化学测量与感官品评数据",
+      "x": 2.7,
+      "y": 8.95,
+      "width": 5.2,
+      "height": 0.7
+    },
+    {
+      "label": "酒款身份匹配 · 字段对齐与数据语义核验",
+      "x": 1.55,
+      "y": 7.65,
+      "width": 7.5,
+      "height": 0.8
+    },
+    {
+      "label": "问题一：感官评分",
+      "x": 0.30000000000000004,
+      "y": 6.1,
+      "width": 3.1,
+      "height": 0.7
+    },
+    {
+      "label": "原始评分重建\n逐人记录按酒款汇总",
+      "x": 0.30000000000000004,
+      "y": 4.4,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "缺失增强与多输出回归\n连续均分与整数等级",
+      "x": 0.30000000000000004,
+      "y": 2.7,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "嵌套交叉验证\n预测误差及分级表现",
+      "x": 0.30000000000000004,
+      "y": 1.0,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "问题二：化合物关联",
+      "x": 3.75,
+      "y": 6.1,
+      "width": 3.1,
+      "height": 0.7
+    },
+    {
+      "label": "秩相关共表达网络\n固定Ridge筛选Top-3",
+      "x": 3.75,
+      "y": 4.4,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "重采样稳定性\n系数与置换排序对照",
+      "x": 3.75,
+      "y": 2.7,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "候选证据分级\n风味描述与化学解释",
+      "x": 3.75,
+      "y": 1.0,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "问题三：风格生成与迁移",
+      "x": 7.2,
+      "y": 6.1,
+      "width": 3.1,
+      "height": 0.7
+    },
+    {
+      "label": "风格条件生成\n酸类经验关系修正",
+      "x": 7.2,
+      "y": 4.4,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "感官画像与约束迁移\n竞争风格目标及改动预算",
+      "x": 7.2,
+      "y": 2.7,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "生成分布与画像检验\n模型响应及缺陷条件核查",
+      "x": 7.2,
+      "y": 1.0,
+      "width": 3.1,
+      "height": 1.05
+    },
+    {
+      "label": "关联证据与风格候选的综合解释",
+      "x": 3.25,
+      "y": -0.95,
+      "width": 5.2,
+      "height": 0.75
+    }
+  ],
+  "figsize_inches": [
+    10.6,
+    8.3
+  ],
+  "png_dpi": 360,
+  "png_pixels": [
+    3816,
+    2988
+  ],
+  "relationships": [
+    "shared_data_preprocessing",
+    "Q1_method_refitted_for_Q3_portraits",
+    "Q2_association_evidence_and_Q3_candidates_joint_interpretation"
+  ],
+  "files": {
+    "A题整体思维导图.png": "b3ce6260877c6483ab0e4b9c6667d74f1176be91d55f2cc17a060c6e7886b84b",
+    "A题整体思维导图.svg": "8b0a4da4ad9a54f3cfb923f8d4788d6aafc4abae10eec872e0b5acdcc80ee3ca"
+  }
+}

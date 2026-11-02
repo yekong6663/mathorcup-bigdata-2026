@@ -1,0 +1,447 @@
+{
+  "date": "2026-10-26",
+  "passed": true,
+  "scope": "只复算已保存结果、来源哈希及文档链接；未重新训练、未重跑全部原独立检查器",
+  "q1_primary_targets": 45,
+  "q1_prediction_rows_checked": 75000,
+  "q1_primary_mae": 0.4564578585708896,
+  "q1_baseline_mae": 0.5167551890631769,
+  "q1_relative_mae_reduction": 0.1166845186433445,
+  "q1_grade_accuracy": 0.5768888888888889,
+  "q1_within_one": 0.9581333333333332,
+  "q1_grade_table": [
+    {
+      "observed_panel_grade_0_6": 0,
+      "cells": 9348,
+      "unique_beers": 250,
+      "accuracy": 0.6796106118955927
+    },
+    {
+      "observed_panel_grade_0_6": 1,
+      "cells": 7082,
+      "unique_beers": 250,
+      "accuracy": 0.59630048009037
+    },
+    {
+      "observed_panel_grade_0_6": 2,
+      "cells": 3582,
+      "unique_beers": 249,
+      "accuracy": 0.4667783361250698
+    },
+    {
+      "observed_panel_grade_0_6": 3,
+      "cells": 1760,
+      "unique_beers": 231,
+      "accuracy": 0.36022727272727273
+    },
+    {
+      "observed_panel_grade_0_6": 4,
+      "cells": 552,
+      "unique_beers": 135,
+      "accuracy": 0.1721014492753623
+    },
+    {
+      "observed_panel_grade_0_6": 5,
+      "cells": 158,
+      "unique_beers": 51,
+      "accuracy": 0.006329113924050633
+    },
+    {
+      "observed_panel_grade_0_6": 6,
+      "cells": 18,
+      "unique_beers": 5,
+      "accuracy": 0.1111111111111111
+    }
+  ],
+  "q2_rows": 150,
+  "q2_pairwise_jaccard_1000": 0.1907738058058058,
+  "q3_heldout_units": 22,
+  "q3_unique_beers": 11,
+  "q3_baseline_reduction": 0.5743839556253002,
+  "q3_equal_cost_reduction": 0.6553176579233431,
+  "q3_gain_percentage_points": 8.093370229804284,
+  "q3_improved_units": 19,
+  "q3_improved_beers": 10,
+  "source_sha256": {
+    "结果/A题/01_感官评分/原始量表_v1/各模型原始量表折外预测.csv": "e6815a081783dbddf99d795344af934eaac008ce9f75a2f7d7ab9fcaf8646fa7",
+    "结果/A题/01_感官评分/原始量表_v1/模型汇总.csv": "f2ba375d068087a3a0cfe8b53c37c383ad44bcf016fa88fd5125ce686e9d5e08",
+    "结果/A题/01_感官评分/原始量表_v1/主范围各真实等级表现.csv": "57bf97fa2ae696bee462a9b72803e8231c4584bd9c6787ecf6369985b6b35d52",
+    "结果/A题/02_化合物风味分析/审查统一_v1/逐维Top3_当前统一交付.csv": "bb2fd62dec7b31ddea83fe72216449e562d2805e3ecbd14b2cacb31512c41bf6",
+    "结果/A题/03_生成迁移/延续创新_v2/等代价逐源对照.csv": "046bf6ee39ab59df9094cf83433a6cbd1ab61fe9fbf400aac39b437d4cb94c29",
+    "结果/A题/03_生成迁移/延续创新_v2/等代价汇总.csv": "d71881bd3edec8692302c21ae5d237e38ecfbb9e4ee309ccbc0a2eb49b884a2a",
+    "结果/A题/03_生成迁移/延续创新_v2/方法对照.csv": "47be0fbc3f5197199db72809eefd3141e4d79d8ae2436859bd1b169a530cc067"
+  },
+  "learning_json_full_read": [
+    {
+      "path": "学习/00_来源与官方资料/仓库状态.json",
+      "sha256": "439371cfccdc737256502331823b83a4218577083d3b8ed1c409d6bd3290e052",
+      "type": "dict",
+      "items": 5,
+      "top_keys": [
+        "full_name",
+        "html_url",
+        "clone_url",
+        "private",
+        "visibility"
+      ]
+    },
+    {
+      "path": "学习/00_来源与官方资料/官方来源索引.json",
+      "sha256": "afdb639c8a462cf605d91e9a2957bc96dc60d0941dbe6570a5afc935721b4143",
+      "type": "dict",
+      "items": 6,
+      "top_keys": [
+        "2026赛事主页",
+        "2026优秀论文发布",
+        "2026历年赛题发布",
+        "2026论文格式及模板发布",
+        "2026AI使用规定",
+        "2026模拟题发布"
+      ]
+    },
+    {
+      "path": "学习/00_来源与官方资料/早年论文文件校验.json",
+      "sha256": "3e328bf07cd2d440837a53cc638f517b1f492353711de5b34d2c9a14f1f2d89d",
+      "type": "list",
+      "items": 16,
+      "top_keys": null
+    },
+    {
+      "path": "学习/00_来源与官方资料/获奖名单/名单来源.json",
+      "sha256": "3d1edc94b194d35f768783e3c64cedc95b21c40a7c0773aefaf5155cbdaf1428",
+      "type": "list",
+      "items": 18,
+      "top_keys": null
+    },
+    {
+      "path": "学习/00_来源与官方资料/论文压缩包目录.json",
+      "sha256": "c95c85e86b0b27b7b424075092a702ef28dc7d997163aac6b20adb5fbe51661a",
+      "type": "list",
+      "items": 45,
+      "top_keys": null
+    },
+    {
+      "path": "学习/00_来源与官方资料/论文文件校验.json",
+      "sha256": "f63514181c85adfa697fc2e52175794880843275c71b3413c0e07a820733f97e",
+      "type": "list",
+      "items": 24,
+      "top_keys": null
+    },
+    {
+      "path": "学习/00_来源与官方资料/资料校验报告.json",
+      "sha256": "4f0d18eca426348b97673ef986fa6e0f4db496ee4ad96d7aad9bf5d0229c74d4",
+      "type": "dict",
+      "items": 11,
+      "top_keys": [
+        "date",
+        "papers",
+        "notes",
+        "recent",
+        "earlier",
+        "priority_award_teams",
+        "hashes_checked",
+        "by_year",
+        "remote_private_record",
+        "errors",
+        "passed"
+      ]
+    },
+    {
+      "path": "学习/10_论文写作风格模型/文档校验报告.json",
+      "sha256": "1de5e19dbde692eddb115032b3445ae86bf38985ff8acb740ebdf2f87f88fad7",
+      "type": "dict",
+      "items": 4,
+      "top_keys": [
+        "核查日期",
+        "通过",
+        "文档",
+        "限制"
+      ]
+    },
+    {
+      "path": "学习/10_论文写作风格模型/语料分析记录.json",
+      "sha256": "0cdfdf70a58064d6d338f82e0ee1a798aca7e937ef88b69f28119c12a78222c3",
+      "type": "dict",
+      "items": 9,
+      "top_keys": [
+        "date",
+        "root_pdf_count_at_start",
+        "root_docx_count_at_start",
+        "paper_count",
+        "representative_pdf_count",
+        "analysis_scope",
+        "keyword_document_hits",
+        "inventory",
+        "evidence"
+      ]
+    },
+    {
+      "path": "学习/10_论文写作风格模型/迁移演练结果.json",
+      "sha256": "a4e65c58ee1e1e07e938c13795e1ec56b99b355872912815c7dfccb57ec23eb6",
+      "type": "dict",
+      "items": 5,
+      "top_keys": [
+        "性质",
+        "分布不能证明个体预测",
+        "整体准确率不能证明少数类召回",
+        "可行性不能证明全局最优",
+        "检查通过"
+      ]
+    },
+    {
+      "path": "学习/11_扩展论文学习/00_来源/压缩包论文清单.json",
+      "sha256": "1b9264a1a59051d43b62a33ae447565da7e55b84caf5d06b1350a9ad7d570aa1",
+      "type": "list",
+      "items": 59,
+      "top_keys": null
+    },
+    {
+      "path": "学习/11_扩展论文学习/00_来源/来源记录.json",
+      "sha256": "b413a6d0a48510674d4e897c461eb784cd578d75dad160284743fdb9bbd735b2",
+      "type": "list",
+      "items": 3,
+      "top_keys": null
+    },
+    {
+      "path": "学习/11_扩展论文学习/关键页核读记录.json",
+      "sha256": "6e251e1512276577385830c436e2bff8eedffe8b3718ffb06f19f0457ed83080",
+      "type": "list",
+      "items": 12,
+      "top_keys": null
+    },
+    {
+      "path": "学习/11_扩展论文学习/方法推演结果.json",
+      "sha256": "24b47af17a894b50203ea5405b4c837252ecf7a6812975b561f299205bb18092",
+      "type": "dict",
+      "items": 4,
+      "top_keys": [
+        "date",
+        "scope",
+        "passed",
+        "checks"
+      ]
+    },
+    {
+      "path": "学习/11_扩展论文学习/论文索引.json",
+      "sha256": "38235a96d7dd2c76a08d10b9ee2484e6dc96dbd6748b257a9f98cf9cfc5e03a0",
+      "type": "list",
+      "items": 59,
+      "top_keys": null
+    },
+    {
+      "path": "学习/11_扩展论文学习/资料与学习校验报告.json",
+      "sha256": "a667593f7b5542748504d2387dc7040ee8eb956ff16fdfc6f308503fb35c4098",
+      "type": "dict",
+      "items": 12,
+      "top_keys": [
+        "date",
+        "passed",
+        "new_papers",
+        "new_hashes_checked",
+        "total_papers",
+        "distinct_hashes",
+        "new_papers_by_competition",
+        "focused_notes",
+        "formula_probes",
+        "focused_papers_with_full_real_data_reproduction",
+        "text_mapping_issue_papers",
+        "scope"
+      ]
+    },
+    {
+      "path": "学习/12_赛题资料核对/本地文件核对记录.json",
+      "sha256": "356c39322d4a0ff56cc9fce69973b924bf6e242748660ca3c833f88277417202",
+      "type": "dict",
+      "items": 4,
+      "top_keys": [
+        "checked_at",
+        "scope",
+        "file_count",
+        "files"
+      ]
+    },
+    {
+      "path": "学习/12_赛题资料核对/核对成果校验.json",
+      "sha256": "8abac411004a27a1a43677d7168125ff8acc88da8e22d06b47e289c1649a0f00",
+      "type": "dict",
+      "items": 9,
+      "top_keys": [
+        "checked_at",
+        "original_files_unchanged",
+        "official_format_hash_matches",
+        "zip_crc_passed",
+        "rar_full_stream_read_passed",
+        "markdown_local_links_exist",
+        "new_scripts_parse",
+        "new_charter_file",
+        "limits"
+      ]
+    },
+    {
+      "path": "学习/12_赛题资料核对/附件内容与官方版本核验.json",
+      "sha256": "d5ef5d468edba9f165399a692082383fda89730c952d5c42cd5b3637074e8960",
+      "type": "dict",
+      "items": 6,
+      "top_keys": [
+        "checked_at",
+        "A_tables",
+        "B_archives",
+        "official_versions",
+        "A_join_check",
+        "charter_attachment"
+      ]
+    },
+    {
+      "path": "学习/13_选题获奖潜力分析/分析校验记录.json",
+      "sha256": "4a4b839fb81d183bb5ac0c6a344fee7446ae0ecbf1af6ccec03b1bd637f1aa39",
+      "type": "dict",
+      "items": 11,
+      "top_keys": [
+        "checked_at",
+        "case_teams_matched",
+        "official_pdf_versions_matched",
+        "medal_images_checked",
+        "evaluation_years_compared",
+        "selected_sample_size",
+        "award_probability_estimate",
+        "paper_hashes_unchanged",
+        "local_report_links_exist",
+        "scripts_syntax_valid",
+        "report_sha256"
+      ]
+    },
+    {
+      "path": "学习/13_选题获奖潜力分析/官方案例与评测要求核验.json",
+      "sha256": "b0be6f2d3207222c1422029672e5ad78cb7ed0149de84652e8f02281f1fbe281",
+      "type": "dict",
+      "items": 9,
+      "top_keys": [
+        "checked_at",
+        "scope",
+        "sample",
+        "case_count",
+        "cases",
+        "medal_checks",
+        "rules",
+        "award_probability_estimate",
+        "rating_basis"
+      ]
+    },
+    {
+      "path": "学习/A题原始数据核验/2026_v4原始品评/来源记录.json",
+      "sha256": "5e757f87adc888a0e8d4d12955c865cf6cfaaa4a61d0a68c00cf54dfaa47ef40",
+      "type": "dict",
+      "items": 8,
+      "top_keys": [
+        "record",
+        "source_url",
+        "published",
+        "downloaded",
+        "md5",
+        "sha256",
+        "bytes",
+        "purpose"
+      ]
+    },
+    {
+      "path": "学习/A题原始数据核验/来源记录.json",
+      "sha256": "de7ba51c87f9d6ee89070dd310f73169c48268ee44a2bb58f36320d27c85b72d",
+      "type": "dict",
+      "items": 10,
+      "top_keys": [
+        "source_url",
+        "record",
+        "article",
+        "published_year",
+        "downloaded_at",
+        "bytes",
+        "md5",
+        "sha256",
+        "purpose",
+        "rights"
+      ]
+    },
+    {
+      "path": "学习/代码/09_文档工具/bin/Debug/net8.0/WritingDocs.deps.json",
+      "sha256": "80381dd8129aec6fb5a69b4fa54e8974864667437ffb7046e72c66a4932cd529",
+      "type": "dict",
+      "items": 4,
+      "top_keys": [
+        "runtimeTarget",
+        "compilationOptions",
+        "targets",
+        "libraries"
+      ]
+    },
+    {
+      "path": "学习/代码/09_文档工具/bin/Debug/net8.0/WritingDocs.runtimeconfig.json",
+      "sha256": "162d81f468bec570ec15e527433f4de5d5729ffe338ab79b22671f38760d34bd",
+      "type": "dict",
+      "items": 1,
+      "top_keys": [
+        "runtimeOptions"
+      ]
+    },
+    {
+      "path": "学习/代码/09_文档工具/obj/Debug/net8.0/WritingDocs.sourcelink.json",
+      "sha256": "8c53ce9341091854aec70722d62bee9a9cb9f7c4c77693492f23a014f3497c7f",
+      "type": "dict",
+      "items": 1,
+      "top_keys": [
+        "documents"
+      ]
+    },
+    {
+      "path": "学习/代码/09_文档工具/obj/project.assets.json",
+      "sha256": "a330c442e14a4cb427e5ba5b1124b179e019289f1f19596812c54108670d98bd",
+      "type": "dict",
+      "items": 6,
+      "top_keys": [
+        "version",
+        "targets",
+        "libraries",
+        "projectFileDependencyGroups",
+        "packageFolders",
+        "project"
+      ]
+    },
+    {
+      "path": "学习/代码/09_文档工具/obj/WritingDocs.csproj.nuget.dgspec.json",
+      "sha256": "a030278ac37ff5b29b2de322c91579a093e8b0ac32856743e7e2ca75de10d634",
+      "type": "dict",
+      "items": 3,
+      "top_keys": [
+        "format",
+        "restore",
+        "projects"
+      ]
+    },
+    {
+      "path": "学习/方法推演结果.json",
+      "sha256": "4ee2df117788a4c34b7b50e628c1cfb176e270b40c64c461832818ef4ae07147",
+      "type": "dict",
+      "items": 3,
+      "top_keys": [
+        "scope",
+        "passed",
+        "results"
+      ]
+    },
+    {
+      "path": "学习/早年论文索引.json",
+      "sha256": "c6c07e288debda396e26a7a31104d9df7c38ea13a00f2569775a175ac7d79598",
+      "type": "list",
+      "items": 16,
+      "top_keys": null
+    },
+    {
+      "path": "学习/论文索引.json",
+      "sha256": "5a46fb6bdde9965e18e1975c2de022cd4e4be6aa523ffdecafc84f34bc915573",
+      "type": "list",
+      "items": 24,
+      "top_keys": null
+    }
+  ],
+  "local_links_checked": 248,
+  "broken_links": []
+}

@@ -1,0 +1,103 @@
+{
+  "date": "2026-10-27",
+  "scope": "保存结果的汇总与恒等式复算；未重训、未复跑全部检查器",
+  "q2": {
+    "fixed_Ridge1000": {
+      "targets": 50,
+      "jaccard_median": 0.5,
+      "jaccard_mean": 0.572
+    },
+    "original_mixed_pipeline": {
+      "targets": 50,
+      "jaccard_median": 0.2,
+      "jaccard_mean": 0.34400000000000003
+    },
+    "fixed_evidence_counts": {
+      "较充分": 23,
+      "探索性/低稳定": 78,
+      "有限": 49
+    },
+    "single_bootstrap_jaccard": 0.19077380580580583,
+    "group_bootstrap_jaccard": 0.19484474341007677
+  },
+  "q3": {
+    "continuous": {
+      "units": 22,
+      "unique_beers": 11,
+      "full_relative_mean": 0.06252356094301358,
+      "latent_relative_mean": 0.3536831047912139,
+      "center_reduction_mean": 0.6578475323803114,
+      "support_pass": 22
+    },
+    "local_tree": {
+      "units": 22,
+      "unique_beers": 11,
+      "full_relative_mean": 0.05059789394600974,
+      "latent_relative_mean": 0.2921179087918085,
+      "center_reduction_mean": 0.5703507813344003,
+      "support_pass": 22
+    }
+  },
+  "q1": {
+    "models": [
+      "baseline",
+      "selected"
+    ],
+    "baseline": {
+      "high_grade_units": 728,
+      "exact_hits": 98,
+      "by_grade": {
+        "4": {
+          "n": 552,
+          "hits": 95,
+          "bias": -1.1495038939952018
+        },
+        "5": {
+          "n": 158,
+          "hits": 1,
+          "bias": -1.852697393610189
+        },
+        "6": {
+          "n": 18,
+          "hits": 2,
+          "bias": -2.4980228500967794
+        }
+      },
+      "ge5_targets": 21,
+      "ge5_macro_auc": 0.8396526866505368,
+      "ge5_macro_ap": 0.23494652578252695
+    },
+    "selected": {
+      "high_grade_units": 728,
+      "exact_hits": 152,
+      "by_grade": {
+        "4": {
+          "n": 552,
+          "hits": 141,
+          "bias": -1.073060050592062
+        },
+        "5": {
+          "n": 158,
+          "hits": 9,
+          "bias": -1.7089568424222894
+        },
+        "6": {
+          "n": 18,
+          "hits": 2,
+          "bias": -2.3394981652354545
+        }
+      },
+      "ge5_targets": 21,
+      "ge5_macro_auc": 0.8432089613985383,
+      "ge5_macro_ap": 0.22977074511529202
+    }
+  },
+  "source_sha256": {
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/两种重要性口径对照.csv": "21b1f053e686acdc0e6466056a38593a196b71a927623f13f10d37d6ed800f24",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/同规格Ridge证据卡_不改排名.csv": "a2083e3562c93eaa62d658e6732a997024f8b07ef522857f368223b8510918e3",
+    "结果/A题/02_化合物风味分析/双建议诊断_v1/单体与相关组稳定性.csv": "a3f9e260efd0f20e9b5d15760caab026840fb735f469dcb980c6cc9490e420fd",
+    "结果/A题/03_生成迁移/共同评价与识别界_v1/两版逐源共同评价.csv": "099aecdd47a5544f6fc4b9a8efcc8733ed71b8e59c27a93998ce2bf3c118d316",
+    "结果/A题/01_感官评分/尾部区分诊断_v1/逐真实等级连续偏差.csv": "b35ead3b4b3583a31fcfafb69dee2a2a985f3e357cc28340f0c5eda5ed0d089b",
+    "结果/A题/01_感官评分/尾部区分诊断_v1/逐目标尾部排序.csv": "f1e29191aa0de871f4f8f27112db7e2fb311dde6acfe746f7ab7f747a1103152"
+  }
+}

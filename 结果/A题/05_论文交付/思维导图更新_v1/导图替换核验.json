@@ -1,0 +1,17 @@
+{
+  "source": "结果\\A题\\05_论文交付\\排版修订_v4\\A2603529_排版修订稿.docx",
+  "source_sha256": "ea3e0a11a037eef75789f2a0183bce9fd0a42f4ca2e04605b47139ffb28e1e82",
+  "output": "结果\\A题\\05_论文交付\\思维导图更新_v1\\A2603529_思维导图更新稿.docx",
+  "output_sha256": "9c453d54cd217a06f0a3fc2551c0108da32993370372fab407082bfb9ab62e21",
+  "replaced_part": "word/media/rId46.png",
+  "changed_package_parts": [
+    "word/media/rId46.png"
+  ],
+  "image_pixels": [
+    3816,
+    2988
+  ],
+  "new_image_sha256": "b3ce6260877c6483ab0e4b9c6667d74f1176be91d55f2cc17a060c6e7886b84b",
+  "source_unchanged": true,
+  "document_xml_unchanged": true
+}
